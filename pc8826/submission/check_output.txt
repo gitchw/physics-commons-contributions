@@ -1,0 +1,5 @@
+period-2 endpoints s=+/-1/2
+one-flight length = 2.598076211353316
+DT^2 trace = 4.25 determinant = 1.0000000000000004
+multipliers = 4, 1/4
+physical-time limsup bound = 0.533584948379086
