@@ -1,0 +1,24 @@
+$ python -B -I verify.py
+Cubic, signs and two tail ratios: PASS
+Compact inequalities: PASS, 935 intervals
+Adjacent exclusions: PASS, 547 intervals
+Caps / 1000 (441, 398, 379, 367, 360, 355) cut margins >= / 10^6 [633, 1141, 1822, 952, 1333, 1086]
+Caps / 1000 (410, 365, 344, 333, 326, 321) cut margins >= / 10^6 [545, 2359, 2297, 4097, 4358, 2048]
+Caps / 1000 (402, 357, 337, 326, 320, 316) cut margins >= / 10^6 [714, 2470, 2885, 1710, 3603, 3256]
+Caps / 1000 (401, 355, 336, 325, 319, 316) cut margins >= / 10^6 [1511, 1294, 3990, 2301, 3251, 10227]
+Caps / 1000 (400, 355, 335, 325, 319, 316) cut margins >= / 10^6 [649, 1716, 764, 2801, 3701, 10598]
+Edge surplus >= / 10^6 248
+Location: PASS, 756 intervals, starts / 1000 [976, 976, 976, 1276, 1611, 1966, 2366]
+Row bounds >= / 10^6 [54595, 62463, 329327]
+Numerical lemmas only: PASS
+
+$ python -B -I test_verify.py
+Independent inverse-cubic Taylor checks: PASS (8 sites)
+Rejected: reversed interval
+Rejected: division through zero
+Rejected: negative abscissa
+Rejected: overstated first cap .390
+Rejected: only three inward labels
+Rejected: unsupported edge lower bound .293
+Rejected: false force ceiling .01634 at the peak
+Negative tests: PASS (7 expected rejections)
