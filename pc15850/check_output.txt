@@ -1,0 +1,6 @@
+PASS exact norm nonzero on 1680 integer pairs
+PASS all rational bounds for |I| < 1/(200 epsilon)
+REJECT resonant frequency mutation
+REJECT unsafe radius mutation
+REJECT wrong twist sign mutation
+PASS all negative controls
