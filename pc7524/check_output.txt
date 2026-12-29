@@ -1,0 +1,6 @@
+PASS  two-parameter suspension, 8 rational jets, 2 bad lifts rejected
+PASS  Moser and radial signs, reversed choices rejected
+PASS  n=3, a/R=1/2, p6=6/7, p7=1, strict endpoints distinguished
+PASS  n=3, a/R=3/5, p12=48/49, p13=1
+PASS  168 scaled shell thresholds and last deficits
+Scope: finite algebraic checks only. See proof.md for the geometry.
