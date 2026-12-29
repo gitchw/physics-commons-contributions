@@ -1,0 +1,51 @@
+calibration passed: conjugated nonlinear map, D = [[2,1],[1,-3]]
+rejected zero twist determinant
+rejected symplectic defect
+rejected fourth-order resonance
+rejected double eigenvalue
+rejected false shooting residual
+rejected wide Jacobian
+rejected different orbit
+rejected oversized integration step
+rejected underresolved flow
+rejected collision
+rejected bad ball
+PASS: calibration and 11 negative controls
+flow 0 N 194 bits 608 steps 333 clearance > 0.004 max weighted velocity error [2.8762e-131 +/- 4.70e-136]
+syzygies 2123123213212312321231232132123123
+flow 1 N 112 bits 384 steps 333 clearance > 0.004 max weighted velocity error [1.8363e-74 +/- 3.68e-79]
+center residual [2.761e-99 +/- 4.76e-103] [-3.298e-99 +/- 3.85e-103] [3.864e-99 +/- 1.38e-103]
+shooting contraction < 1e-20, image radius about center < 1e-86
+Jacobian determinant [-126.082234460884 +/- 3.70e-13]
+period [20.74906500893344501968952686 +/- 3.76e-27] scaled [49.63006055168278598274276411 +/- 3.52e-27]
+energy [-1.788535298463655141631980 +/- 2.07e-25] event derivative [2.57440103496778911 +/- 2.41e-18]
+flow 3 N 126 bits 352 steps 333 clearance > 0.004 max weighted velocity error [3.7166e-84 +/- 4.88e-89]
+reflected half-period map
+cosines [-0.8594981695526734187732 +/- 4.97e-23] [0.9999911166217667377963 +/- 3.41e-23]
+signed angles (turns) [-0.414611900022712251830 +/- 3.33e-22] [0.000670848615544799194644 +/- 3.41e-25]
+lower endpoint for minimum chordal gap [0.0042150630442 +/- 6.67e-15]
+D (turns/action) [-0.9991369975935095 +/- 3.12e-17] [-0.1518771337594057 +/- 3.12e-17] [-0.1518771337594057 +/- 3.12e-17] [-92.94658064869467 +/- 3.99e-15]
+det D [92.84330086216081764 +/- 3.12e-19]
+full-period map
+cosines [0.4774742069287922885732 +/- 9.07e-24] [0.9999644666448957688555 +/- 4.27e-23]
+signed angles (turns) [0.170776199954575496339 +/- 3.36e-22] [0.00134169723108959838929 +/- 1.32e-24]
+lower endpoint for minimum chordal gap [0.0084301073664 +/- 3.38e-14]
+D (turns/action) [-1.998273995187019 +/- 6.24e-17] [-0.3037542675188113 +/- 3.78e-17] [-0.3037542675188113 +/- 3.78e-17] [-185.8931612973893 +/- 4.80e-14]
+det D [371.3732034486432706 +/- 3.88e-17]
+PASS: full twist is negative definite, det in 371.37320344864327 +/- 1e-12
+independent mesh and rotated axes
+flow 3 N 120 bits 416 steps 374 clearance > 0.004 max weighted velocity error [3.4549e-86 +/- 4.98e-91]
+reflected half-period map
+cosines [-0.8594981695526734187732 +/- 4.97e-23] [0.9999911166217667377963 +/- 3.41e-23]
+signed angles (turns) [-0.414611900022712251830 +/- 3.33e-22] [0.000670848615544799194644 +/- 3.41e-25]
+lower endpoint for minimum chordal gap [0.0042150630442 +/- 6.67e-15]
+D (turns/action) [-0.9991369975935095 +/- 3.12e-17] [-0.1518771337594057 +/- 3.12e-17] [-0.1518771337594057 +/- 3.12e-17] [-92.94658064869467 +/- 3.99e-15]
+det D [92.84330086216081764 +/- 3.12e-19]
+full-period map
+cosines [0.4774742069287922885732 +/- 9.07e-24] [0.9999644666448957688555 +/- 4.27e-23]
+signed angles (turns) [0.170776199954575496339 +/- 3.36e-22] [0.00134169723108959838929 +/- 1.32e-24]
+lower endpoint for minimum chordal gap [0.0084301073664 +/- 3.38e-14]
+D (turns/action) [-1.998273995187019 +/- 6.24e-17] [-0.3037542675188113 +/- 3.78e-17] [-0.3037542675188113 +/- 3.78e-17] [-185.8931612973893 +/- 4.80e-14]
+det D [371.3732034486432706 +/- 3.88e-17]
+PASS: full twist is negative definite, det in 371.37320344864327 +/- 1e-12
+PASS: both enclosures overlap entrywise and in determinant
