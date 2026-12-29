@@ -1,0 +1,5 @@
+PASS  C5 and both C8 identities by exact polynomial interpolation
+PASS  gradient ratio factorization and endpoint inequalities
+PASS  four negative controls (three mutations and a lower level)
+PASS  long-ramp counterexample to a short-strip anchor
+Scope: algebra only. The continuum arguments require review.
