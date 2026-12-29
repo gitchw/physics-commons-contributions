@@ -1,0 +1,7 @@
+size=8 n=4 cuts=[8766, 766] strict_swaps=[3772, 386] doubles=70 negative_one_vertex_transfer=328
+size=8 n=5 cuts=[5544, 448] strict_swaps=[1661, 150] doubles=56 negative_one_vertex_transfer=116
+size=8 n=6 cuts=[1302, 70] strict_swaps=[249, 15] doubles=28 negative_one_vertex_transfer=18
+flat_gain_exponent=15/4 relative_n_powers=-1/4,0
+negative controls: beta=1/2 loses strict gain, beta=1/4 loses uniform decay
+support_modes=273 reversed weights rejected on all nonzero modes
+PASS: exact finite checks only. The continuum arguments are in proof.md.
