@@ -1,0 +1,19 @@
+# Sources and scope of the comparison
+
+## Problem and prior work
+
+* Physics Commons, [PC-12924 at the checked upstream revision](https://github.com/OpenRSI-Foundation/OpenRSI-Physics/blob/21b081842e942896f5f3a68501123a91d2b6aa58/commons/p/PC-012924/index.html). The founding record has numerical field 12924 and padded identifier PC-012924. It specifies expert review. No experiment or gated checker was used.
+* **[FMS]** Rupert L. Frank, Konstantin Merz and Heinz Siedentop, [The Scott conjecture for large Coulomb systems: a review, arXiv:2204.10081v1](https://arxiv.org/pdf/2204.10081v1). Section 5(5c) asks about monotonicity and §5(5a) asks for the origin power law. The one-particle definitions and spectrum are in §§4.1.1–4.1.2, especially (4.2), (4.28)–(4.37), (4.41)–(4.50), and the spectral paragraphs on pp. 35–36, 38 and 41–42. We use the distinguished-domain property, the discrete level list and absence of additional bound states as standard spectral inputs as stated there. The historical references cited in that review are not claimed as separately verified. Theorem 3.11 gives the nonrelativistic comparison. We derive our needed derivative estimate in §5 of the proof.
+* **[MS]** Konstantin Merz and Heinz Siedentop, [Proof of the Strong Scott Conjecture for Heavy Atoms: the Furry Picture, arXiv:2007.03895v1](https://arxiv.org/pdf/2007.03895v1). Equations (13)–(14), Lemma 1 with (23), (28) and Appendix A cross-check the projection, the exceptional sign at radial index zero, and the radial operator. Theorem 3, the discussion following it and its proof in §4.2 give pointwise upper bounds. They do not supply the derivative estimate (1), the limit (12), or the moving-interval comparison (2).
+
+Our new claims are the estimates in the proof. The Coulomb spectrum, normalized orbitals and the qualitative nonrelativistic monotonicity are background. The evidence for distinctness is limited to the sources and searches described here and in the log. It cannot establish priority over all work.
+
+## New bound checked during deduplication
+
+* **Frank–Merz 2026**, [Sharp upper bounds for the density of relativistic atoms: Noninteracting case, arXiv:2604.04010v1](https://arxiv.org/pdf/2604.04010v1), Theorems 1.1 and 1.3, Remark 1.4. It proves optimal-order pointwise upper bounds for the complete negative-energy Chandrasekhar density and the complete [0,1) Dirac/Furry density, including the near-origin powers and the far-field $r^{-3/2}$ bound. Remark 1.4 attributes the earlier far-field bound for subcritical Dirac coupling to [MS22] and says the new result supplies the near-origin bound. It does not prove radial monotonicity, a sign for the derivative, or the two-term expansion and $N^{-2}$ truncation statement proved here.
+
+## Exploration and limits of provenance
+
+Two additional arXiv papers were inspected during the discarded numerical parametrization, [Silbar and Goldman, arXiv:1001.2514v2, §III](https://arxiv.org/pdf/1001.2514v2) and [Filippin, Godefroid and Baye, arXiv:1512.02815v2, Appendix A](https://arxiv.org/pdf/1512.02815v2). Neither provides a premise of the proofs. An early unrestricted search also led to inspection of Felix Nendzig's hydrogen-atom notes outside the requested source set. That trial was discarded after normalization problems. The submitted formulas are derived and checked from (3), with no use of that parametrization. This is a workflow limitation disclosed for transparency.
+
+The scoped search checked the exact problem identifier, the FMS and MS arXiv identifiers, the new Frank–Merz 2026 identifier, and combinations of hydrogenic density, Furry, Scott, monotonicity and Coulomb terms. The checked source snapshot and the current problem page listed no accepted result for PC-12924. No earlier Physics Commons submission is used.

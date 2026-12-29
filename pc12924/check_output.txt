@@ -1,0 +1,10 @@
+> python -I -B verify.py
+PASS exact radial and paired polynomial checks: 190 parameter triples
+PASS exact nonrelativistic principal shells: N=1,...,12
+PASS all-k arithmetic majorant in (9): 21773/31680 < 3/4
+Auxiliary checks only. The analytic proofs require expert review.
+> python -I -B verify.py --negative
+PASS rejected radial-sign: first radial equation
+PASS rejected slope-sign: spatial slope identity (5)
+PASS rejected double-zero: axis versus signed shell density
+PASS rejected overclaim: ground-state comparison
