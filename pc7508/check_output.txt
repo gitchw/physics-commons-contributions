@@ -1,0 +1,18 @@
+all four substitutions: lengths, orientation, seams and directed words PASS
+negative test: reversed split rejected
+negative test: wrong child handedness rejected
+negative test: singular ungauged system rejected
+n   A tiles   O tiles   enclosure of 4*pi times the edge slope
+0         1         1   [1.294868, 2.316839]
+1         2         3   [1.520621, 2.316839]
+2         5         8   [1.674827, 2.314336]
+3        13        21   [1.814121, 2.222488]
+4        34        55   [1.892456, 2.160522]
+5        89       144   [1.962813, 2.122342]
+6       233       377   [2.005290, 2.102329]
+7       610       987   [2.030519, 2.091148]
+8      1597      2584   [2.046415, 2.084038]
+reflected cells, reversed edge order and changed gauge through n=5 PASS
+negative test: lower bound rounded inward rejected
+negative test: upper bound rounded inward rejected
+exact finite cell checks PASS
