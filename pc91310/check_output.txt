@@ -1,0 +1,22 @@
+Auxiliary diagnostic only. No official checker or numerical proof.
+dps=40, k=q=5, h=1, a^2=5/7
+  load = 0.000816368020183332411
+  side = -0.00507051333408821504
+  axis = 0.00425414531390488263
+  PASS |residual| < 1e-32
+  rejected (omit axis), |residual| = 0.0042541453139
+  rejected (reverse field term), |residual| = 0.00163273604037
+  rejected (use q=4 with the k=5 field), |residual| = 0.0178681905886
+  PASS centered strip: contour = -0.08739444846368929, |sum| < 1e-32, reversed sign rejected
+  PASS centered derivative: contour = 0.05543743006131837, |sum| < 1e-32, reversed sign rejected
+dps=65, k=q=5, h=1, a^2=5/7
+  load = 0.000816368020183332411
+  side = -0.00507051333408821504
+  axis = 0.00425414531390488263
+  PASS |residual| < 1e-57
+  rejected (omit axis), |residual| = 0.0042541453139
+  rejected (reverse field term), |residual| = 0.00163273604037
+  rejected (use q=4 with the k=5 field), |residual| = 0.0178681905886
+  PASS centered strip: contour = -0.08739444846368929, |sum| < 1e-57, reversed sign rejected
+  PASS centered derivative: contour = 0.05543743006131837, |sum| < 1e-57, reversed sign rejected
+PASS. These checks test two identities on specified analytic fields only.
