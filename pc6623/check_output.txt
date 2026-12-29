@@ -1,0 +1,5 @@
+PASS  run bounds, energy identity, q0 endpoint and three-cycle
+PASS  inversion conjugacy for both signs and |b| above/below one
+PASS  1022 exact sign-word returns at q=3/10, lengths 1 to 9
+PASS  negative control: q=1/3 has an extra endpoint three-cycle
+All exact auxiliary checks passed. The theorem proof is analytic.
