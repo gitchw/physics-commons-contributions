@@ -1,0 +1,13 @@
+REJECT reversed signed area
+REJECT wrong wing edge sign
+PASS signed area, sample Q, 64 sign pairs at r=1
+REJECT missing shared moment
+PASS both triangle rows, moment, projection and phase identities
+REJECT A replaced by Delta
+REJECT omitted inertia term
+PASS exact cubic jet for symbolic triangle data
+PASS 8 non-real test cases (phase, square-root sign, cross sign)
+PASS Q kernel and parameter-independent constant-mode determinant
+REJECT dropped w residual in gauge
+PASS full chain rule, translations, gauge projections, sharp witness
+PASS all companion checks; six deliberate mutations rejected
