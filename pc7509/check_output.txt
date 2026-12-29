@@ -1,0 +1,5 @@
+M^2 = ((1, 2, 1, 1), (1, 2, 2, 3), (1, 1, 1, 2), (2, 3, 1, 2))
+primitive_matrix_square = PASS
+negative_test_M_not_positive = PASS
+epsilon_formula_tests = PASS
+all_checks = PASS
