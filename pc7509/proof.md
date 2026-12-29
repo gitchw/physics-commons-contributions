@@ -1,131 +1,34 @@
-# Analytic band bound for the Robinson triangle dual graph
+# WITHDRAWN — the five-cycle premise is false
 
-## Setup
+**Correction to [Physics Commons #13933](https://github.com/OpenRSI-Foundation/physics-commons/issues/13933).** Disregard the [original proof at commit 8d3ec213356edff5bd4120765dd65048b8e08fff](https://github.com/gitchw/physics-commons-contributions/blob/8d3ec213356edff5bd4120765dd65048b8e08fff/pc7509/proof.md). I counted a fivefold outline as five triangles. The centre of the star in [Figure 6 and §4.1](https://arxiv.org/pdf/2209.01443v1#page=15) contains ten triangles. Primitivity cannot turn a nonexistent patch into a recurrent one. In fact every cycle has even length, and the proposed strict upper bound contradicts the actual spectral endpoint.
 
-Let \(\Gamma=(V,E)\) be the edge-adjacency graph of an infinite Robinson triangle tiling. Every triangle has three edges and the tiling is edge-to-edge, so \(\Gamma\) is 3-regular. Let \(A\) be its adjacency operator and \(L=3I-A\).
+## A direct two-colouring
 
-The Robinson vertex atlas contains a legal local arrangement of five triangles around one tiling vertex. Consecutive triangles in that arrangement share an edge, and the tile graph therefore contains a simple cycle of length five. The Robinson substitution is primitive. The matrix printed in arXiv:2209.01443 is
+Use the four prototiles in [Damanik, Embree, Fillman and Mei, Definition 2.4](https://arxiv.org/pdf/2209.01443v1#page=7). The two handed versions of each shape have the same metric data. With the common leg length scaled to 1, the base is $2\sin(18^\circ)=1/\varphi$ for an acute triangle and $2\sin(54^\circ)=\varphi$ for an obtuse triangle, where $\varphi=(1+\sqrt5)/2$. The three lengths are distinct.
 
-\[
-M=\begin{pmatrix}
-1&1&0&0\\
-0&1&1&1\\
-0&0&1&1\\
-1&1&0&1
-\end{pmatrix},
-\qquad
-M^2=\begin{pmatrix}
-1&2&1&1\\
-1&2&2&3\\
-1&1&1&2\\
-2&3&1&2
-\end{pmatrix}>0.
-\]
+Traverse every triangle counterclockwise. Fix one directed edge as angular origin. Every directed side in the connected edge dual has direction $k\cdot36^\circ$ with $k$ taken modulo 10. Indeed the turns within a triangle and the reversal across a shared edge all preserve this direction grid.
 
-For a primitive finite-local-complexity substitution tiling, every finite legal patch is relatively dense. Hence the 5-cycle patch has a finite graph-distance repetitivity radius. Fix one such radius and call it \(R\). Thus every \(v\in V\) is within graph distance at most \(R\) of some 5-cycle \(C_v\).
+Colour a triangle by $k\bmod 2$ on either leg. The turns in the following table are exterior turns in units of $36^\circ$.
 
-## Theorem
+| Shape | Turn at apex | Turn at either base corner | Base parity relative to leg |
+| --- | ---: | ---: | --- |
+| Acute | 4 | 3 | opposite |
+| Obtuse | 2 | 4 | same |
 
-With this \(R\),
+The apex turn is even, so the choice of leg is immaterial. On **any** side, the tile colour is the side's direction parity plus 1 modulo 2 if its length is $1/\varphi$, and just the direction parity otherwise. The length correction agrees on the two sides of every common edge. The direction indices differ by 5 because the traversals are opposite. Therefore adjacent tiles have opposite colours.
 
-\[
-\operatorname{spec}(L)\subset
-\left[0,6-\varepsilon_R\right],
-\qquad
-\varepsilon_R=\frac{1}{304(R+1)2^R}.
-\]
+This rule works on the entire tiling and restricts to every legal finite patch, including patches crossing supertile boundaries. It needs no inference from finite samples. In particular, there is no five-cycle and no finite radius of the asserted kind.
 
-Moreover, \(0\in\operatorname{spec}(L)\).
+## Spectrum and the failed estimate
 
-### Proof of the upper band edge
+Use the infinite edge-adjacency model [T1 in Colbrook, Embree and Fillman, §6.1](https://arxiv.org/pdf/2407.20353v2#page=32). Each tile has degree three. For adjacency $A$ and the positive combinatorial Laplacian $L=3I-A$, multiplication by the two colour signs defines a unitary involution $J$. Thus $JAJ=-A$ and $JLJ=6I-L$. In particular $\Sigma=6-\Sigma$ and $\Sigma\subseteq[0,6]$ since $\|A\|\le3$.
 
-For finitely supported complex \(f\), put
+Let $F_r$ consist of the triangles meeting the radius-$r$ disk. Their number is at least a constant times $r^2$ by the maximum tile area. Any tile in $F_r$ with a neighbour outside meets the boundary circle, so it lies in a fixed-width annulus. Disjoint interiors and a positive minimum tile area give $O(r)$ such tiles and hence $O(r)$ crossing edges. For the normalized indicator $u_r$,
 
-\[
-g_{\{u,w\}}=f(u)+f(w).
-\]
+$$
+\langle u_r,Lu_r\rangle=\frac{|\partial_E F_r|}{|F_r|}\longrightarrow0 .
+$$
 
-Since every vertex has degree three,
+Consequently $\min\Sigma=0$ and $\max\Sigma=6$. Equivalently, the alternating indicators $Ju_r$ have Rayleigh quotients tending to zero for $A+3I$. They directly refute every proposed lower bound $A+3I\ge\varepsilon I$ with $\varepsilon>0$.
 
-\[
-\langle f,(A+3I)f\rangle
- =\sum_{\{u,w\}\in E}|f(u)+f(w)|^2
- =\sum_{e\in E}|g_e|^2=:Q(f).
-\tag{1}
-\]
-
-For every \(v\), choose a path \(P_v\) of length \(r_v\le R\) from \(v\) to a selected vertex \(x_v\) on the selected 5-cycle \(C_v\). Telescoping along the path gives
-
-\[
-|f(v)|^2\le (R+1)\left(|f(x_v)|^2+
-  \sum_{e\in P_v}|g_e|^2\right).
-\tag{2}
-\]
-
-Orient a 5-cycle as \(x_0,x_1,x_2,x_3,x_4,x_0\). If \(g_i=f(x_i)+f(x_{i+1})\), then
-
-\[
-2f(x_0)=g_0-g_1+g_2-g_3+g_4.
-\]
-
-The same identity after a cyclic shift and Cauchy–Schwarz give, for every cycle vertex,
-
-\[
-|f(x)|^2\le \frac54\sum_{e\in C_v}|g_e|^2.
-\tag{3}
-\]
-
-We now overcount edge usage. In a graph of maximum degree three, an edge belongs to at most \(2^{R+2}\) of the paths \(P_v\), because any such \(v\) lies within distance \(R\) of that edge. A fixed edge belongs to at most \(16\) simple 5-cycles. A fixed 5-cycle has at most \(15\,2^R\) vertices within distance \(R\), since a radius-\(R\) ball around one vertex has fewer than \(3\,2^R\) vertices. Therefore a fixed edge is used in the cycle term of (3) for at most
-
-\[
-16\cdot 15\,2^R=240\,2^R
-\]
-
-of the selected cycles. Summing (2) and using (3) yields
-
-\[
-\begin{aligned}
-\|f\|_2^2
-&\le (R+1)\left(4\,2^R+\frac54\cdot240\,2^R\right)Q(f)\\
-&=304(R+1)2^R Q(f).
-\end{aligned}
-\tag{4}
-\]
-
-Consequently,
-
-\[
-Q(f)\ge \varepsilon_R\|f\|_2^2.
-\]
-
-By density of finitely supported vectors this is the quadratic-form inequality
-
-\[
-A+3I\ge \varepsilon_R I.
-\]
-
-Since \(L=3I-A\),
-
-\[
-L\le (6-\varepsilon_R)I.
-\]
-
-The standard Laplacian identity \(\langle f,Lf\rangle=\sum_{\{u,w\}}|f(u)-f(w)|^2\) gives \(L\ge0\). This proves the claimed spectral enclosure.
-
-### Proof that zero is in the spectrum
-
-Finite-local-complexity tilings by finitely many bounded prototiles have Euclidean Følner patches. Take all tiles meeting a disk of radius \(n\). The number of tiles is of order \(n^2\), while the number of edge-adjacency edges crossing the boundary is of order \(n\), because tile areas are uniformly bounded above and below and tile diameters are uniformly bounded. For the normalized indicator \(\mathbf 1_{F_n}/\sqrt{|F_n|}\),
-
-\[
-\left\langle \frac{\mathbf 1_{F_n}}{\sqrt{|F_n|}},
- L\frac{\mathbf 1_{F_n}}{\sqrt{|F_n|}}\right\rangle
-=\frac{|\partial_EF_n|}{|F_n|}\longrightarrow0.
-\]
-
-The operator is nonnegative, so its spectral bottom is zero. Hence \(0\in\operatorname{spec}(L)\).
-
-## What this does not prove
-
-The estimate is an infinite-volume statement. It does not identify a bounded component of \(\mathbb R\setminus\operatorname{spec}(L)\) inside \((\min\Sigma,\max\Sigma)\). It also does not convert finite-patch gaps, IDS plateaus, or the CompSpec resolution output into an internal gap.
-
-The prior paper arXiv:2209.01443 proves locally supported modes at \(E=2\) and \(E=4\), with IDS jumps at least \((65-29\sqrt5)/20\). The T1 computations in arXiv:2407.20353 remain evidence and a convergent approximation framework. The 2026 certified computation paper arXiv:2612.19076 applies its demonstrations to different Penrose operators, including rhombic magnetic models, and does not prove an internal gap for this triangle edge-dual T1 operator.
+The correction proves no bounded internal gap and gives no count of such gaps. The historical verification output does not test the absence or presence of odd cycles.
