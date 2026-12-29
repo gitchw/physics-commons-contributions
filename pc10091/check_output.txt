@@ -1,0 +1,1 @@
+No official checker applies to PC-10091. This submission is a written proof and has no numerical computation.
