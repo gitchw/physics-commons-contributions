@@ -1,4 +1,4 @@
-# Physical-time stable-strip bound
+# Corrected physical-time stable-strip bound
 
 ## Statement
 
@@ -6,130 +6,201 @@ For the unit-speed cardioid
 \[
  \gamma(\phi)=(1+\cos\phi)(\cos\phi,\sin\phi),\quad -\pi<\phi<\pi,
 \]
-use the normalized boundary coordinate \(s\in[-1,1]\), with \(s=0\) at
+use normalized boundary arclength \(s\in[-1,1]\), with \(s=0\) at
 \(\phi=0\), and \(p=\sin\theta\). Let \(T\) be the collision map and let
-\(H_{s_0}=\{|s-s_0|\le 0.1,\ |p|\le0.2\}\), with the boundary coordinate
-understood modulo the perimeter. Let \(P_{s_0,\rho}(t)\) be the mass surviving
-to physical time \(t\) from a smooth strictly positive collision density
-\(\rho\).
+\[
+ H_{s_0}=\{|s-s_0|\le 0.1,\ |p|\le0.2\}
+\]
+with the boundary coordinate understood modulo the perimeter. Let
+\(P_{s_0,\rho}(t)\) be the mass surviving to physical time \(t\) from a smooth
+strictly positive collision density \(\rho\).
 
 For every \(s_0\in(-0.4,0.4)\),
 \[
  \limsup_{t\to\infty}-t^{-1}\log P_{s_0,\rho}(t)
- \le \frac{2\log4}{3\sqrt3}.
+ \le \frac{\log4}{3\sqrt3}
+ =0.266792474189543\ldots .
  \tag{1}
 \]
-Thus the PC-8826 limit, whenever it exists, obeys the same upper bound.
+If the PC-8826 escape-rate limit exists, it obeys the same bound.
 
-## Geometry of the period-2 orbit
+The previous public version stated \(2\log4/(3\sqrt3)\). That value was a
+factor-of-two bookkeeping error, not a deliberate relaxation. The multiplier
+4 is the unstable multiplier of the two-flight return \(F=T^2\), and the
+corresponding return time is two one-flight lengths.
+
+## Exact period-2 geometry and the normalized derivative
 
 The boundary arclength satisfies
 \[
  \frac{d\ell}{d\phi}
  =\sqrt{(1+\cos\phi)^2+\sin^2\phi}
- =2\cos(\phi/2),
- \qquad
+ =2\cos(\phi/2),\qquad
  s=\frac{\ell}{4}=\sin(\phi/2).
 \]
 At \(\phi_\pm=\pm\pi/3\),
 \[
  q_\pm=\left(\frac34,\ \pm\frac{3\sqrt3}{4}\right),\qquad
- s_\pm=\pm\frac12.
+ s_\pm=\pm\frac12 .
 \]
-The segment \(q_+q_-\) is vertical and has length
+The segment \(q_+q_-\) is vertical and has one-flight length
 \[
- L=|q_+-q_-|=\frac{3\sqrt3}{2}.
+ L=\frac{3\sqrt3}{2}.
 \]
 The tangent is horizontal at both endpoints, so the segment is normal to the
-boundary and specular reflection sends \(q_+\) to \(q_-\) and back. Its
-collision coordinates are therefore \(z_\pm=(\pm1/2,0)\).
+boundary and specular reflection gives the period-2 orbit
+\(z_\pm=(\pm1/2,0)\).
 
-The curvature formula for a polar curve gives
+Let \(r=4s\) be physical boundary arclength and
+\(\mathcal L(r,r')=|\gamma(r)-\gamma(r')|\). At this perpendicular chord, the
+generating-function convention \(p=-\partial_r\mathcal L\),
+\(p'=\partial_{r'}\mathcal L\) gives
 \[
- \kappa(\phi)
- =\frac{r^2+2(r')^2-r r''}{(r^2+(r')^2)^{3/2}},
- \quad r=1+\cos\phi.
+ \mathcal L_{12}=\frac1L,\qquad
+ \mathcal L_{11}=\mathcal L_{22}=\frac1L-\kappa,
+ \qquad \kappa=\frac{\sqrt3}{2}.
 \]
-At \(\phi=\pm\pi/3\), this is \(\sqrt3/2\). Direct differentiation of the
-chord and reflection equations in the \((s,p)\) coordinates gives the
-one-leg derivative at the orbit
+The curvature value follows from
 \[
- A=
+ \kappa(\phi)=
+ \frac{r^2+2(r')^2-r r''}{(r^2+(r')^2)^{3/2}}
+\]
+at \(\phi=\pm\pi/3\).
+
+Solving the two differential generating equations gives the derivative in
+physical arclength coordinates
+\[
+ \widetilde A=
+ \begin{pmatrix}
+ -\mathcal L_{11}/\mathcal L_{12} & -1/\mathcal L_{12}\\
+ \mathcal L_{12}-\mathcal L_{22}\mathcal L_{11}/\mathcal L_{12}
+ &-\mathcal L_{22}/\mathcal L_{12}
+ \end{pmatrix}
+ =
+ \begin{pmatrix}
+ 5/4&-3\sqrt3/2\\
+ -\sqrt3/8&5/4
+ \end{pmatrix}.
+\]
+The coordinate conversion is essential. Since \(r=4s\),
+\[
+ A=\operatorname{diag}(1/4,1)\,\widetilde A\,\operatorname{diag}(4,1)
+ =
  \begin{pmatrix}
  5/4&-3\sqrt3/8\\
  -\sqrt3/2&5/4
  \end{pmatrix}.
+ \tag{2}
 \]
-This is the usual billiard linearization with flight length \(L\), normal
-component \(1\), and curvature \(\sqrt3/2\). Hence
+Thus the non-diagonal factors in normalized arclength and in \(p\) are fixed
+explicitly, rather than inferred from a numerical finite difference.
+
+Squaring (2) gives the two-flight return derivative
 \[
- DT^2(z_+)=A^2=
+ DF(z_+)=A^2=
  \begin{pmatrix}
  17/8&-15\sqrt3/16\\
  -5\sqrt3/4&17/8
  \end{pmatrix},
+ \qquad F=T^2.
 \]
-whose characteristic polynomial is
+Its determinant is one and its characteristic polynomial is
 \[
  \lambda^2-\frac{17}{4}\lambda+1
  =(\lambda-4)(\lambda-\tfrac14).
- \tag{2}
-\]
-The orbit is a regular hyperbolic saddle. Both points are a positive distance
-from the cusp and from grazing, so \(T^2\) is \(C^2\) on a neighborhood of
-\(z_+\).
-
-## Local stable-strip lemma
-
-Let \(F\) be a \(C^2\) diffeomorphism with a hyperbolic fixed point whose
-unstable multiplier is \(\Lambda>1\). For every \(\eta>0\), there is a
-neighborhood \(U\) of the fixed point and \(c_U>0\) such that
-\[
- \operatorname{Leb}\{x\in U:F^j x\in U,\ 0\le j<m\}
- \ge c_U(\Lambda+\eta)^{-m}.
  \tag{3}
 \]
-For completeness, choose stable and unstable coordinates at the fixed point.
-After shrinking \(U\), the derivative maps the unstable cone by at most
-\(\Lambda+\eta\), while the stable cone contracts and its graph transform
-stays inside \(U\). The set of points whose unstable coordinate is in an
-interval of width \(C(\Lambda+\eta)^{-m}\) and whose stable coordinate lies
-in a fixed subinterval remains in \(U\) for \(m\) iterates. The Jacobian of this
-coordinate chart is bounded above and below, which gives (3). This is the
-standard local hyperbolic-strip estimate and uses only \(C^2\) regularity near
-the displayed regular orbit.
+The return multiplier 4 therefore belongs to two flights.
 
-Apply (3) to \(F=T^2\), \(z_+\), and \(\Lambda=4\). If
-\(|s_0|<0.4\), then both \(s=1/2\) and \(s=-1/2\) lie strictly outside the
-s-projection of \(H_{s_0}\). Shrink \(U\) so that \(U\) and \(T(U)\) are
-disjoint from \(H_{s_0}\), and so that every flight roof in \(U\cup T(U)\)
-lies in \((L-\delta,L+\delta)\). A smooth strictly positive density has a
-positive minimum on the compact closure of \(U\). Thus, for a constant
-\(C_{\rho,U}>0\),
+## A nonlinear stable strip with an explicit lower bound
+
+The orbit is away from the cusp and grazing set, so \(F\) is \(C^2\) near
+\(z_+\). By the local stable-manifold theorem, choose \(C^2\) coordinates
+\((u,v)\) on a box \(B=[-a,a]\times[-b,b]\), with the local stable and
+unstable manifolds as the coordinate axes. In these coordinates
 \[
- P_{s_0,\rho}\bigl(2m(L-\delta)\bigr)
- \ge C_{\rho,U}(4+\eta)^{-m}.
+ u_1=u\bigl(\tfrac14+\alpha(u,v)\bigr),\qquad
+ v_1=v\bigl(4+\beta(u,v)\bigr),
  \tag{4}
 \]
-Indeed, every point counted on the right survives the first \(2m\)
-collisions, and the accumulated physical time is at least
-\(2m(L-\delta)\).
+where \(\alpha(0,0)=\beta(0,0)=0\). Shrink \(a,b\) so that
+\[
+ |\alpha(u,v)|+|\beta(u,v)|
+ \le C(|u|+|v|)\quad\text{on }B,
+ \qquad
+ \tfrac14+|\alpha|\le q<1.
+ \tag{5}
+\]
 
-For arbitrary \(t\), take
-\(m=\lceil t/[2(L-\delta)]\rceil\) in (4). Taking logarithms gives
+There are constants \(a_0\in(0,a]\), \(b_0\in(0,b]\), and \(K\ge1\),
+independent of \(m\), such that
+\[
+ |u_0|\le a_0,\qquad |v_0|\le b_0K^{-1}4^{-m}
+ \tag{6}
+\]
+implies \(F^j(u_0,v_0)\in B\) for \(0\le j\le m\). Here is the
+nonlinear estimate. Bootstrap (4)-(5) gives
+\[
+ |u_j|\le q^j a_0,\qquad
+ |v_j|\le |v_0|\,4^j
+ \prod_{i<j}\left(1+\frac{|\beta(u_i,v_i)|}{4}\right).
+\]
+Choose \(a_0,b_0\) small enough that the bootstrap sum
+\(\sum_{i\ge0}(|u_i|+|v_i|)\) is bounded by a fixed \(S\). Then
+the product is at most \(K=\exp(CS/4)\), uniformly in \(m\). Formula (6)
+therefore keeps \(v_j\le b_0\), while \(u_j\le a_0\), closing the bootstrap.
+
+Let \(J_->0\) be the minimum absolute Jacobian of the coordinate chart on
+the smaller box. The set in (6) has Lebesgue mass at least
+\[
+ \operatorname{Leb}(E_m)
+ \ge 4a_0b_0J_-K^{-1}\,4^{-m}
+ =:C_{\rm strip}\,4^{-m}.
+ \tag{7}
+\]
+This is a genuine nonlinear strip bound with a constant independent of
+\(m\), rather than a linearized interval with an unquantified asymptotic.
+
+## Hole avoidance and physical time
+
+For \(|s_0|<0.4\), both \(s=\pm1/2\) have positive distance from the
+s-projection of \(H_{s_0}\). Shrink the box so that \(U\) around \(z_+\) and
+\(T(U)\) around \(z_-\) are disjoint from \(H_{s_0}\). The p-radius can also be
+chosen below \(0.2\). Every point of \(E_m\) therefore survives the first
+\(2m\) collisions.
+
+Let \(\tau(x)\) be the one-flight roof and
+\[
+ \tau_2(x)=\tau(x)+\tau(Tx).
+\]
+It is continuous on \(U\), and
+\[
+ \tau_2(z_+)=2L=3\sqrt3.
+\]
+For any \(\delta>0\), shrink \(U\) so that
+\[
+ |\tau_2(x)-3\sqrt3|<\delta\qquad(x\in U).
+ \tag{8}
+\]
+A smooth strictly positive density has a positive minimum \(\rho_*>0\) on
+the compact closure of \(U\). Combining (7) and (8),
+\[
+ P_{s_0,\rho}\bigl(m(3\sqrt3-\delta)\bigr)
+ \ge \rho_* C_{\rm strip}\,4^{-m}.
+ \tag{9}
+\]
+For \(t>0\), take
+\(m=\lceil t/(3\sqrt3-\delta)\rceil\). Then (9) implies
 \[
  \limsup_{t\to\infty}-\frac1t\log P_{s_0,\rho}(t)
- \le \frac{\log(4+\eta)}{2(L-\delta)}.
+ \le \frac{\log4}{3\sqrt3-\delta}.
 \]
-Letting \(\eta\downarrow0\) and \(\delta\downarrow0\), and substituting
-\(L=3\sqrt3/2\), proves (1).
+Letting \(\delta\downarrow0\) proves (1).
 
-## Scope and falsifiability
+## Scope and correction record
 
-The proof is an upper bound on a limsup. It does not assert that the escape
-rate limit exists, that the bound is sharp, or that the bound holds outside
-\((-0.4,0.4)\). It can be falsified by a direct check of the exact orbit,
-the derivative matrix in (2), or the local stable-strip estimate. The included
-submission/check.py checks the exact algebraic identities and the numerical
-constant. It is not a replacement for a proof of the local hyperbolic lemma.
-
+The result is only a limsup upper bound on the original interval
+\((-0.4,0.4)\). It does not assert existence, sharpness, a lower bound, or
+continuity of \(s_0\mapsto\kappa(s_0)\). The correction addresses the
+factor-of-two time conversion identified in the review comment. No additional
+reviewer extensions are used.

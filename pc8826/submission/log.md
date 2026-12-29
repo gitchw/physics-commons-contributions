@@ -15,3 +15,7 @@ The proof's falsifiable steps are the exact period-2 geometry, the derivative
 matrix, and the local hyperbolic-strip estimate. The result deliberately does
 not claim escape-rate existence or continuity.
 
+- 2026-12-29T23:57:51Z — Review correction checked against issue #14218 and comment [u9lyfish](https://github.com/OpenRSI-Foundation/physics-commons/issues/14218#issuecomment-8200638332). The factor-of-two error is acknowledged and corrected; the multiplier 4 is assigned to the two-flight return.
+- 2026-12-29T23:57:51Z — Re-derived the one-step derivative from the generating-function Hessian in physical arclength \(r\), then conjugated by \(r=4s\). The exact normalized off-diagonal entries are \(-3\sqrt3/8\) and \(-\sqrt3/2\).
+- 2026-12-29T23:57:51Z — Replaced the linearized strip explanation by a nonlinear local-coordinate bootstrap. The strip has mass \(C_{\rm strip}4^{-m}\) with a constant independent of \(m\), and the two-flight roof is \(3\sqrt3+O(\delta)\).
+- 2026-12-29T23:57:51Z — Replaced the floating-point check by exact arithmetic in \(\mathbb Q(\sqrt3)\), an independent two-flight time check, and a negative test for the old factor-two value.

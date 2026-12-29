@@ -1,5 +1,8 @@
-period-2 endpoints s=+/-1/2
-one-flight length = 2.598076211353316
-DT^2 trace = 4.25 determinant = 1.0000000000000004
-multipliers = 4, 1/4
-physical-time limsup bound = 0.533584948379086
+exact field: Q(sqrt(3))
+endpoints: s=+/-1/2, p=0
+one-flight length: 3*sqrt(3)/2
+two-flight return time: 3*sqrt(3)
+normalized one-step matrix: [[5/4,-3*sqrt(3)/8],[-sqrt(3)/2,5/4]]
+return trace=17/4, determinant=1, multipliers=4 and 1/4
+corrected bound: 0.266792474189543
+negative test: old factor-two value gives 0.533584948379086
