@@ -1,0 +1,19 @@
+Floating-point diagnostics only. No global or finite-speed certificate.
+Angular versus Carlson forces, max relative error < 1e-10
+   q       1/h    drift error     split error     log width error
+0.400000   200    1.72595e-01     1.47413e-02     1.37638e-01
+0.400000   600    4.97559e-02     4.70947e-03     5.07379e-02
+0.400000  1200    2.41267e-02     2.33376e-03     2.60305e-02
+0.577350   200    1.54772e-01     1.05523e-02     8.92454e-04
+0.577350   600    4.58209e-02     3.38735e-03     2.08930e-03
+0.577350  1200    2.23304e-02     1.67980e-03     1.24717e-03
+0.780000   200    2.31373e-01     9.00991e-03     5.64492e-02
+0.780000   600    6.54073e-02     2.84691e-03     1.51712e-02
+0.780000  1200    3.16394e-02     1.40772e-03     7.25292e-03
+Quadrature and later-stop comparison passed at 1/h=1200
+Rejected: omitted exponent correction
+Rejected: reversed exponent correction
+Rejected: missing prefactor 4
+Rejected: negative short radius
+Fixed-q split samples strictly ordered and odd
+PASS
