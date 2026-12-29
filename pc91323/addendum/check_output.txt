@@ -1,0 +1,8 @@
+Rejected truncation, damaged border, equal words and interior mutation
+order 6 length 85 P(-1) 64 matching counts 126
+order 7 length 166 P(-1) 128 matching counts 254
+order 8 length 333 P(-1) 256 matching counts 510
+order 9 length 662 P(-1) 512 matching counts 1022
+order 10 length 1325 P(-1) 1024 matching counts 2046
+order 11 length 2646 P(-1) 2048 matching counts 4094
+PASS: seed and finite checks. The proved recurrence gives 31/24
