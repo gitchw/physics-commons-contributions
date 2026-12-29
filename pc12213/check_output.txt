@@ -1,0 +1,6 @@
+No official checker exists for PC-12213. The problem record specifies expert review. No numerical calculation or executable certificate is part of this result.
+
+Local QA on 2026-12-29 UTC
+- The proof, README and work log were checked for source links and scope consistency.
+- `git diff --check` was run after the release repository was initialized.
+- The singular-target example is explicitly labeled a logical obstruction, not an Euler counterexample.
