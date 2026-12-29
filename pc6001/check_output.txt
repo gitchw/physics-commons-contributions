@@ -1,0 +1,34 @@
+$ python -B verify.py
+constant lower numerators, denominator 1000000000000000 : 1414213562373095 1732050807568877 3141592653589793 1230959417340774
+boxes, twins considered: 10593 120
+boxes, twins with >=56 sites: 10331 99
+below 352: ((3, 3, 3, 5), 7) (56, 146, 92, 6, 30) [349.5801665098, 349.5801665099]
+below 352: ((3, 3, 4, 4), 6) (56, 146, 92, 6, 30) [349.5801665098, 349.5801665099]
+below 352: ((2, 3, 4, 7), 7) (56, 136, 96, 12, 24) [351.1583222377, 351.1583222378]
+below 352: ((2, 4, 4, 6), 6) (56, 136, 96, 12, 24) [351.1583222377, 351.1583222378]
+((3, 3, 3, 5), 7) pairs 1540, contacts 222 diameter^2 88
+norm upper bounds for Q, LQ columns (millionths): 615260 4111397
+((3, 3, 4, 4), 6) pairs 1540, contacts 222 diameter^2 80
+norm upper bounds for Q, LQ columns (millionths): 605922 4112896
+PASS: finite comparisons, distances, left inverses and stability constants
+
+$ python -B test_verify.py
+test_all_box_scores_by_cells (__main__.Checks.test_all_box_scores_by_cells) ... ok
+test_all_twin_scores_by_cells (__main__.Checks.test_all_twin_scores_by_cells) ... ok
+test_contact_stars_by_explicit_mesh (__main__.Checks.test_contact_stars_by_explicit_mesh) ... ok
+test_duplicate_rejected (__main__.Checks.test_duplicate_rejected) ... ok
+test_isolated_site_cannot_have_left_inverse (__main__.Checks.test_isolated_site_cannot_have_left_inverse) ... ok
+test_one_corrupt_entry_rejected (__main__.Checks.test_one_corrupt_entry_rejected) ... ok
+test_small_known_cells (__main__.Checks.test_small_known_cells) ... ok
+test_wrong_site_count_rejected (__main__.Checks.test_wrong_site_count_rejected) ... ok
+test_wrong_slice_rejected (__main__.Checks.test_wrong_slice_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.947s
+
+OK
+
+$ python -B compare_sources.py winners_exact_ties.npz TT56_Truncated_Tetrahedron_56_particles.html
+w_n56_0.npy exact ((3, 3, 4, 4), 6)
+w_n56_1.npy exact ((3, 3, 3, 5), 7)
+TT56 rounded-coordinate identification ((3, 3, 4, 4), 6)
