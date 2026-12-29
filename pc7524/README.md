@@ -7,7 +7,7 @@
 
 In real dimension $2n\ge6$, put $S=\{a<\pi\|(z,w)\|^2<R\}$ with $z\in\mathbb C^{n-1}$ and $w\in\mathbb C$. Delete a set $E$ relatively closed in the open outer ball, disjoint from the closed inner ball, and invariant under separate rotations of the first $n-1$ coordinates.
 
-A simple sufficient condition is that at **each** fixed vector of first actions $p_j=\pi|z_j|^2$ with $\sum p_j<R$, the deleted part of the last disk has zero area, leaves the disk connected and avoids its center. [Theorem 1](proof.md#1-the-result) allows a continuous choice of centers subject to the core condition and proves an equivalence for embeddings preserving all first actions.
+A simple sufficient condition is that, at each fixed vector of first actions $p_j=\pi|z_j|^2$ with $\sum p_j<R$, the remaining slice $Y_p$ has the full disk area $A(p)=R-\sum p_j$, stays connected, and contains $w=0$. Then the continuous section is $\sigma(p)=0$. More generally, [Theorem 1](proof.md#1-the-result) requires a continuous section subject to the core condition and gives an exact equivalence for embeddings preserving all first actions.
 
 There is a single exact symplectic embedding of the outer open ball into its complement of $E$, equal to the identity near the closed core. Consequently $U=S\setminus E$ has precisely the same feasible ball lists as $S$ for all $0<a<R$. For $R/2\le a<R$, the clean-shell construction in the proofs of [OpenAI, Propositions 5.3 and 6.7](https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/Symplectic-Ball-Packings-in-Higher-Dimensions-September-23-2026/paper.pdf) gives
 
@@ -23,7 +23,7 @@ This is a **partial result**. It excludes a class of rough targets from the requ
 
 1. Check Section 2 of [proof.md](proof.md) for support of the relative Moser flow, preservation of the old disks, and local stabilization of the nested maps. The fibers need not form a locally trivial bundle.
 2. Check Section 3 for the exact angular correction, the axes and the role of the continuous selection. The condition is deliberately stated as a sufficient local hypothesis. The packing law itself is unrestricted.
-3. Check pp. 30 and 41 of the linked preprint for the standard **location** of the reserved ball. The clean-shell argument in Section 4 needs this extra information. Section 5 tests the hypotheses against a full-dimensional null deletion and explains why fiber area alone is not the stated hypothesis.
+3. Check pp. 30 and 41 of the linked preprint for the standard **location** of the reserved ball. The clean-shell argument in Section 4 needs this extra information. Section 5 tests the hypotheses against a full-dimensional null deletion. It does not add a selection-failure example or a new cutoff.
 
 The official problem uses expert review. No official checker or problem-specific data are required. The mathematical argument does not depend on numerical evidence.
 

@@ -24,9 +24,9 @@ the allowed planar slice $Y_p=\{w:(z,w)\in B(R)\setminus E\}$ depends only on $p
 **Theorem 1 (relative avoidance).** The following two conditions are equivalent.
 
 1. There is a symplectic embedding $B(R)\to B(R)\setminus E$ preserving each $p_j$ and equal to the identity on a neighborhood of $\overline B(a)$.
-2. For **every** $p\in P$, $Y_p$ is connected and has area $A(p)$. There is a continuous function $\sigma:P\to\mathbb C$ with $\sigma(p)\in Y_p$ and $\sigma(p)=0$ for $s\le a$.
+2. For **every** $p\in P$, the remaining slice $Y_p\subset D(A(p))$ is connected and has the full area $A(p)$. There is a continuous function $\sigma:P\to\mathbb C$ with $\sigma(p)\in Y_p$ and $\sigma(p)=0$ for $s\le a$.
 
-In the sufficient direction the map is exact and equivariant for the indicated rotations. In particular, a usable special case is that the deleted sets in the disks have area zero, do not disconnect them, and miss $w=0$. They can appear, merge or disappear as $p$ varies. The conclusion gives one embedding on the **whole** open ball, fixing the core.
+In the sufficient direction the map is exact and equivariant for the indicated rotations. In particular, a usable special case is that the deleted sets in the disks have area zero, the remaining slices stay connected, and $w=0$ remains allowed. Then the section is $\sigma(p)=0$. They can appear, merge or disappear as $p$ varies. The conclusion gives one embedding on the **whole** open ball, fixing the core.
 
 **Theorem 2 (packing).** Under condition 2, $U=S\setminus E$ is bounded, connected and open. It admits symplectic embeddings in both directions with $S$. For $n\ge3$ and $R/2\le a<R$, a nonempty finite list of positive capacities $c_i$ packs into $U$ if and only if
 
@@ -42,7 +42,7 @@ p_k(U)=\min\left\{1,\frac{k(R-a)^n}{R^n-a^n}\right\},\qquad
 k_{\rm stab}(U)=\left\lceil\frac{R^n-a^n}{(R-a)^n}\right\rceil .} \tag{2}
 $$
 
-The second quantity is the first count from which every packing fraction is one. We prove the avoidance theorem below. The numerical law for the clean shell uses the **proofs** of two propositions of the September 2026 ball-packing preprint [1]. The new assertion is preservation under the stated family of deletions, together with the exact criterion for a relative embedding that preserves the actions. Section 5 gives a deleted set of Hausdorff dimension $2n$ and a separate example showing why the selection condition matters.
+The second quantity is the first count from which every packing fraction is one. We prove the avoidance theorem below. The numerical law for the clean shell uses the **proofs** of two propositions of the September 2026 ball-packing preprint [1]. The new assertion is preservation under the stated family of deletions, together with the exact criterion for a relative embedding that preserves the actions. Section 5 gives a deleted set of Hausdorff dimension $2n$. It does not claim a separate selection-failure example. The continuous-section condition is a sufficient hypothesis for unrestricted packing, while the equivalence in Theorem 1 is exact for embeddings preserving all first actions.
 
 ## 2. Constructing the planar maps
 
