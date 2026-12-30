@@ -1,0 +1,5 @@
+PASS oriented link incidence | rejected altered sign
+PASS K4 characteristic polynomial | rejected altered sign
+PASS polar boundary identity | rejected altered sign
+PASS flux and potential coefficient | rejected altered sign
+Auxiliary algebra only. No numerical threshold or theorem verdict.

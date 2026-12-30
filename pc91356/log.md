@@ -1,0 +1,14 @@
+# Research log for PC-91356
+
+Times are UTC. This is a public methods log.
+
+- 2026-12-30 03:34:44Z. Read the project instructions and scoped work to PC-91356.
+- 2026-12-30 03:35:46Z. The pinned catalogue (c9fe246061b2e17c458dd824e4f29b7a149fd4e8) has one Founding entry at no 91356, no own-problem match and no accepted solution with problem PC-91356. Used Python -B to read the JSON. The GitHub search API found the proposal. The direct issue API returned 403, so the public issue and its two comments were read on GitHub.
+- 2026-12-30 03:36:07Z. Verified the online six-digit problem route and the issue form by HTTPS GET. All-state GitHub searches for the short and padded labels and for the hyperbolic triple bubble returned only #13198 in total. Expert review, no checker. No separate material was linked in the proposal.
+- 2026-12-30 03:39:08Z. Checked the Euclidean classification, the improved convergence theorem in dimension three and the scope of known infinitesimal stability. The next test is the kernel on six spherical faces, including its behavior at both vertices.
+- 2026-12-30 03:43:26Z. Checked Wang, arXiv:2611.01367, Section 3. The standard-family volume theorem already covers dimension three. Checked Remark 12.8 of arXiv:2611.00252 and the scopes of the December comparison papers. Set up the angular problem on the tetrahedral graph and a perimeter comparison by flux, with a distance penalty for measurable partitions.
+- 2026-12-30 03:49:04Z. Derived the form on the six spherical lunes. The link spectrum has first positive frequency one. Checked the endpoint cancellation at this frequency, the edge cancellation for the trace-free Hessian and the six-dimensional kernel. Read the displayed equations back from the proof file.
+- 2026-12-30 03:57:04Z. Completed and reread the perimeter expansion, selection for measurable partitions, removal of the conformal weight in the local comparison and the no-splitting argument by Euclidean classification. A section misplaced during text insertion was restored to numerical order. Checked the versioned papers. The argument is local for arbitrary volumes and global only at small scale on compact sets of proportions.
+- 2026-12-30 03:57:40Z. Ran python -B check.py. All four exact algebra checks passed and four sign alterations were rejected. Compactness, regularity and the spectral argument require analytic review.
+- 2026-12-30 03:59:04Z. Rechecked the face-extension step in Leonardi and Maggi, Section 5, against the supporting spheres and planes. Rechecked the outward conormal formula and the fixed paper versions.
+- 2026-12-30 04:01:37Z. Repeated all-state searches with both label formats and hyperbolic bubble keywords. Only the original proposal appeared. No general-volume conclusion follows from the small-scale compactness argument.
