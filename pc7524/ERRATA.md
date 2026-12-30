@@ -6,4 +6,4 @@ In Theorem 1, condition 2 concerns the **remaining** last-coordinate slice `Y_p`
 
 Section 5 supplies the full-dimensional, fiberwise null deletion example. It does not claim a separate selection-failure example or a new quantitative cutoff. The additional examples and cutoff in the review comment are review material and are not part of this submission.
 
-This clarification follows the minor wording issue identified in [the review comment on Issue #14278](https://github.com/OpenRSI-Foundation/physics-commons/issues/14278#issuecomment-8202461701). The original issue and its pinned materials remain unchanged.
+This clarification follows the minor wording issue identified in [the review comment on Issue #14278](https://github.com/OpenRSI-Foundation/physics-commons/issues/14278#issuecomment-8202461701). The original fixed version remains available for traceability. This erratum clarifies the condition on the remaining slices.
