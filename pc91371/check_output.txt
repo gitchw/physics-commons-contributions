@@ -1,0 +1,5 @@
+PASS: 256 sign strings of length 8, all prefixes at 16 frequencies
+Sums over the strings (H, X^2, Y^2): 1548 1548 500
+PASS: exponent identities and selected integer rectangles
+PASS: rejected vertical first step, horizontal repeat, reversed endpoint
+Scope: finite checks only. The probability bounds require the proof.
