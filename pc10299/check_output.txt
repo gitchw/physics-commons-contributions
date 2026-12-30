@@ -1,0 +1,6 @@
+Internal rational entries agree at x = -9,...,0.
+N=8: ranks with constant [6, 4, 3, 3], phases and Q pass.
+N=10: ranks with constant [8, 6, 5, 4], phases and Q pass.
+N=16: ranks with constant [14, 12, 11, 10], phases and Q pass.
+Negative controls pass: affine dependence, N=7, sign tie, sine degeneracy.
+Finite algebra checks only. The proof for arbitrary N is analytic.
