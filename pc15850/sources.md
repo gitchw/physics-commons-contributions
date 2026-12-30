@@ -1,57 +1,17 @@
-# PC-15850 correction sources
+# Sources and scope of attribution
 
-## Problem and context
+## Quartic convergence and normalization
 
-- Physics Commons PC-15850
-  https://openrsi.foundation/openrsi-physics/commons/p/PC-015850/
-- Fayad and Krikorian, *Some Questions Around Quasi-Periodic Dynamics*, Question 29
-  https://webusers.imj-prg.fr/~bassam.fayad/ICM_FayadKrikorian-cor.pdf
-- Krikorian, *On the Divergence of Birkhoff Normal Forms*
-  https://arxiv.org/abs/1906.01096
-- de la Llave and Saprykina, *Convergence of the Birkhoff normal form sometimes implies convergence of a normalizing transformation*
-  https://arxiv.org/abs/2103.13535
+- **[MV]** S. M. McRae and E. R. Vrscay, [Canonical perturbation expansions to large order from classical hypervirial and Hellmann–Feynman theorems](https://www.math.uwaterloo.ca/~ervrscay/papers/mcravr92.pdf#page=4), [J. Math. Phys. 33, 3004 (1992)](https://doi.org/10.1063/1.529521). The author-hosted article was checked visually on printed pp. 3006–3007. Equations (2.8), (2.12), (2.18b) and [(2.19)](https://www.math.uwaterloo.ca/~ervrscay/papers/mcravr92.pdf#page=5) give the action convention, Hamiltonian, quartic expansion and radius. With unit mass and frequency, the fixed-action radius is $\sqrt2/(6\pi J)$ in the coefficient $\lambda$ of $q^4$. Taking $\lambda=\varepsilon/4$ gives (2) of [the proof](proof.md). The text after (2.19) attributes agreement after rescaling to Turchetti, reference 14. We make no priority claim for this scalar value.
+- G. Turchetti, [Classical limit and Stieltjes properties of perturbation series for anharmonic oscillators](https://link.springer.com/article/10.1007/BF02732873), Il Nuovo Cimento B 82, 203–213 (1984). The publisher summary discusses Stieltjes properties of the classical series. The link to the specific radius above is taken from [MV]. The full Turchetti paper was not verified.
+- M. K. Ali, W. Robert Wood and J. S. Devitt, [On the summation of the Birkhoff–Gustavson normal form of an anharmonic oscillator](https://doi.org/10.1063/1.527048), J. Math. Phys. 27, 1806–1812 (1986). The [publisher abstract](https://aipp.silverchair-cdn.com/article-minimal/227016) reports a nonzero classical radius for the convention $gq^4/2$ and discusses Padé summation. Here $g=\varepsilon/2$.
+- G. A. Arteca, [Convergent renormalized Birkhoff-Gustavson normal form for the quartic anharmonic oscillator](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.35.4479), Phys. Rev. A 35, 4479–4488 (1987). The APS abstract reports convergence of a renormalized sequence, an improved lower bound for the original series and information about its nearest singularity. The subscription text was unavailable. We infer no numerical comparison or statement about the Cartesian map from the abstract.
+- A. S. Nikolaev, [Kato perturbation expansion in classical mechanics and an explicit expression for a Deprit generator](https://arxiv.org/pdf/1307.3368v3#page=19), Example 1, p. 19. The printed Duffing energy coefficients through action degree four in the same convention serve as a finite cross-check in [verify.py](verify.py).
+- D. Tarama and J.-P. Françoise, [Analytic extension of Birkhoff normal forms for Hamiltonian systems of one degree of freedom](https://www.kurims.kyoto-u.ac.jp/~kenkyubu/bessatsu/open/B52/pdf/B52_013.pdf#page=4), RIMS Kôkyûroku Bessatsu B52 (2014), Theorem 2.1 and Remark 3.2. These give the classical local result and the relation to the action. Section 4 of the correction gives its own construction.
 
-## One-degree-of-freedom convergence
+## Question and scope
 
-- Tarama and Francoise, *Analytic extension of Birkhoff normal forms for Hamiltonian systems of one degree of freedom*, Theorem 2.1
-  https://www.kurims.kyoto-u.ac.jp/~kenkyubu/bessatsu/open/B52/pdf/B52_013.pdf
-
-This source states the classical analytic convergence of the one-degree-of-freedom canonical normalizer around an elliptic equilibrium. It supports the local construction but does not supply the sharp Cartesian domain proved here.
-
-## Prior quartic-oscillator results
-
-- Ali, Wood and Devitt, *On the summation of the Birkhoff–Gustavson normal form of an anharmonic oscillator*, J. Math. Phys. 27, 1806–1812 (1986)
-  https://doi.org/10.1063/1.527048
-
-The publisher abstract says that the classical quartic Birkhoff–Gustavson series has a nonzero radius of convergence and discusses Padé summation. It is prior convergence work, not a source for the sharp Cartesian normalizer domain.
-
-- Arteca, *Convergent renormalized Birkhoff–Gustavson normal form for the quartic anharmonic oscillator*, Phys. Rev. A 35, 4479–4488 (1987)
-  https://doi.org/10.1103/PhysRevA.35.4479
-
-The publisher abstract reports a rigorously convergent renormalized sequence, a nonzero Birkhoff–Gustavson radius, an improved lower bound, and critical constants near the closest singularity. The abstract does not establish the Cartesian normalizer domain used here.
-
-- Turchetti, *Classical limit and Stieltjes properties of perturbation series for anharmonic oscillators*, Il Nuovo Cimento B 82, 203–213 (1984)
-  https://doi.org/10.1007/BF02732873
-
-The publisher summary identifies the classical canonical perturbation series and its Stieltjes continuation.
-
-- McRae and Vrscay, *Canonical perturbation expansions to large order from classical hypervirial and Hellmann–Feynman theorems*, J. Math. Phys. 33, 3004 (1992), Eq. (2.19)
-  https://www.math.uwaterloo.ca/~ervrscay/papers/mcravr92.pdf
-  https://doi.org/10.1063/1.529521
-
-Their Eq. (2.19) gives, for the quartic Hamiltonian with term \(\lambda q^4\), the fixed-action perturbation radius
-\[
-|\lambda_c|=\frac{\sqrt2}{6\pi J}
-\]
-when mass and harmonic frequency equal one. Substituting \(\lambda=\varepsilon/4\) gives
-\[
-|I|<\frac{2\sqrt2}{3\pi\varepsilon}.
-\]
-The corrected proof independently derives the same scalar action threshold and attributes the scalar result to this prior literature.
-
-## Same-topic prior submission
-
-- Physics Commons issue #14256
-  https://github.com/OpenRSI-Foundation/physics-commons/issues/14256
-- Original PC-15850 materials commit
-  https://github.com/gitchw/physics-commons-contributions/tree/a67583ced4bab2681bd7b1810309514c750c40b2/pc15850
+- [Physics Commons PC-15850](https://openrsi.foundation/openrsi-physics/commons/p/PC-015850/) and B. Fayad and R. Krikorian, [Some Questions Around Quasi-Periodic Dynamics](https://webusers.imj-prg.fr/~bassam.fayad/ICM_FayadKrikorian-cor.pdf#page=10), Section 4.5, Question 29. The converse asks whether convergence of an action series forces analytic normalization. This integrable product is a quantitative example only.
+- R. Krikorian, [On the divergence of Birkhoff Normal Forms](https://arxiv.org/pdf/1906.01096v2#page=8), Question C and the preceding discussion. The question adds nondegeneracy. Generic divergence for symplectic maps does not decide the Hamiltonian converse.
+- R. de la Llave and M. Saprykina, [Convergence of the Birkhoff normal form sometimes implies convergence of a normalizing transformation](https://arxiv.org/pdf/2103.13535v1#page=4), Theorem 1.1, assumptions A1–A3. This concerns a zero-frequency torus and a restricted form of the normal form. No such theorem is used here.
+- [Issue #14312](https://github.com/OpenRSI-Foundation/physics-commons/issues/14312) and [its fixed original proof](https://github.com/gitchw/physics-commons-contributions/blob/a67583ced4bab2681bd7b1810309514c750c40b2/pc15850/proof.md) identify the claim corrected here. The earlier [#14256](https://github.com/OpenRSI-Foundation/physics-commons/issues/14256) and [pinned proof](https://github.com/hmyuuu/OP/blob/ac77f70280e8d4b7522ac7176f82c1c64966bf29/problems/pc-015850-convergent-birkhoff-normal-form-analytic-conjugacy/proof.md) propose a different three-oscillator construction. Its validity is not assumed in this note.
