@@ -1,0 +1,19 @@
+d=2  y=1/40  2*zeta-z=5/8
+d=3  y=1/20  2*zeta-z=1/4
+REJECT remove longitudinal density curvature
+REJECT field-dependent curvature in this test
+PASS d=2  15 modes, coupled periodic variation, zero mass drift
+PASS d=3  45 modes, coupled periodic variation, zero mass drift
+REJECT leak axial gradient into transverse pressure
+PASS real-bracket contraction, including rank one
+REJECT reverse lambda3 sign in second bracket
+PASS d=3 exact equilibrium and charpoly = (3*w + 2)*(8*w + 7)*(20*w + 7)**2*(80*w + 7)*(1280*w + 63)/983040000
+REJECT freeze running advection/compressibility ratio
+REJECT TL conjugated denominator
+REJECT LT conjugated denominator
+PASS both real-frequency integrals
+J = -0.29319694181132
+H=  8  finite-shell / leading term = 0.947875793936
+H= 32  finite-shell / leading term = 0.996142258983
+H=128  finite-shell / leading term = 0.999741669849
+PASS all checks (numerical diagnostics do not certify the limits)
