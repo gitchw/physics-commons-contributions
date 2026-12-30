@@ -1,0 +1,13 @@
+PASS Machin bounds, fourth coefficient, discriminant < -1/50, high-mode gap
+PASS I1 inside (89/200, 223/500)
+PASS I4 inside (11/125, 89/1000)
+PASS I8 inside (3/200, 2/125)
+PASS D4 inside (43/100, 431/1000)
+PASS D8 inside (13/20, 651/1000)
+PASS three exact scale stress cases, including rho = 1 - 10^(-50)
+PASS rejected discriminant
+PASS rejected multipole
+PASS rejected time ratio
+PASS rejected gap ratios
+PASS rejected transfer degree
+PASS arithmetic only. Analytic estimates and the PDE limit require review.
