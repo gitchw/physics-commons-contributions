@@ -1,0 +1,6 @@
+n=5  F=8  ranks=[4, 5]  first degree=4  gcd=unit
+  negative controls: changed cubic breaks order 2, wrong curvature breaks order 1
+n=6  F=27  ranks=[4, 5, 6]  first degree=5  gcd=unit
+  negative controls: changed cubic breaks order 2, wrong curvature breaks order 1
+negative control: symmetric split duplicates a projective direction
+PASS (exact arithmetic, illustrative instances only)
