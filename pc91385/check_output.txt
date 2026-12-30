@@ -1,0 +1,8 @@
+Local identity tests only. No official checker.
+PASS grazing expansion and jets r=0,2,4,10,32
+PASS negative control rejects the opposite curvature sign
+PASS angular differentiation and centering in five degree pairs
+PASS pole counts N=1..100, m=1..50 and simple-pole residue
+PASS negative control detects the counting gap at m=1, even N
+PASS ellipse reflection and constant half-perimeter symmetry
+PASS negative control for the shifted ellipse integral 0 -> -16

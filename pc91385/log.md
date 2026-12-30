@@ -1,0 +1,17 @@
+# PC-91385 research log (UTC)
+
+- 2026-12-30 02:19:49Z Read the project instructions. Parsed the three catalogues at c8363062a32ff7132e354b8bd31f252edeb681d0 with Python json. Found one founding problem with no = 91385, expert review, no corresponding own task, and no matching solutions by problem field. Opened the proposal, project page and the four listed arXiv records.
+
+- 2026-12-30 02:20:46Z GitHub issue search for "PC-91385" in title, body and comments in all states found #13621 only. Read both comments via GitHub HTML after the API rate limit. No 91385 in the records index. Read the four background papers at 2602.12896v1, 2408.03279v2, 2411.13214v2 and 2612.22621v1. Essential-curve assumptions do not follow from dense-open regularity.
+
+- 2026-12-30 02:23:19Z Confirmed the static page /commons/p/PC-091385/ matches the snapshot, with no checker, cutoff or package. An independent all-state GitHub search for pensive also returned just #13621. Examined the free-flight class polynomial in direction components and signed line moment. The incoming and outgoing Fourier coefficients in arclength differ by a translation phase. Its powers have unbounded rational degree for nonconstant slide, so only finitely many modes can occur in a polynomial invariant.
+
+- 2026-12-30 02:24:30Z Developed a grazing-jet test. For J(s,alpha)=a(s) alpha^r + b(s) alpha^(r+1)+..., the chord relation gives b = rho a' - (r/3)rho' a, with rho the curvature radius. Comparing translated jets gives a constraint on rho(s)+rho(s+d). Studying the highest angular harmonic t^N Q(w) as a Laurent polynomial in exp(i s) provides a way to test the complex extension, including the case of constant tangent value.
+
+- 2026-12-30 02:26:11Z Outlined a preliminary polynomial argument. In the constant-tangent case the support function is algebraic in tangent direction. The short-chord differential equation relates the difference of algebraic branches to a Laurent polynomial, forcing a rational curvature radius. Successively differentiating the top angular coefficient, subtracting the rotation term at each step, makes t(w-b) rational. The preliminary root count for a finite pole required a separate check of equality, recorded below. No numerical result is needed.
+
+- 2026-12-30 02:44:09Z Proof audit at a finite pole of order m gives (m+1)j >= mN. For m=1 only equality j=N/2 may follow, so counting rotated roots alone is insufficient. The conjugate rational function U makes z meromorphic there, ruling out the simple pole by its nonzero derivative residue. Added the general smooth grazing-end test and a slope-coordinate proof covering position-dependent velocity polynomials.
+
+- 2026-12-30 02:45:26Z Ran python -B verify.py with Python 3.13.9 and SymPy 1.14.0. The symbolic short-chord checks, differentiation identities, finite pole counts, simple-pole residue and ellipse controls passed. For axes 5,3 and slide (P/4) sin(alpha) the chosen normal orbit changes the focal product from 0 to -16. These are local cross-checks, with the all-degree proof independent of them.
+
+- 2026-12-30 02:46:55Z Repeated all-state GitHub issue searches by PC number and pensive, checked the current problem page and searched for later rigidity or polynomial results. Each issue search returned #13621 alone with two comments. No matching prior solution was located. Reviewed the distinction between a polynomial on free flights and one prescribed only on the outgoing section. Added the interior analytic quotient consequence with analytic table hypothesis.
