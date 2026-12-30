@@ -1,0 +1,5 @@
+Rational periodic quadrature, N = 2048, derivative order = 24
+0.022288361236347016663240 < C < 0.022288361236347016663241
+Internal enclosure width < 10^-30
+Six incorrect intervals rejected. Bump center and edge checked.
+Coefficient check only. The infinite-length estimates are analytical.
