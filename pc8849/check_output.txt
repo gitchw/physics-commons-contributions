@@ -1,0 +1,8 @@
+PASS (12) squared bounds: 1/10 7/3240 37657/96768
+PASS rational upper sum: 988/1000 < 1
+PASS odd-order rows and residue checks: 172 10890
+PASS midpoint triples: 27
+PASS averaged correction, antipodal deficit, width jets and zero orders
+PASS saddle signs and weight ratios: 140
+PASS negative controls (4 bad bounds and 5 even orders): 9
+Finite arithmetic only. The analytic arguments require review.
