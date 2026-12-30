@@ -1,0 +1,15 @@
+projection A N=2 states=24 two-row cases=384
+  p=1/3 stationary delay=613/843 reference=7/15 drift=366/1405
+projection F N=2 states=12 two-row cases=192
+  p=1/3 stationary delay=5/9 reference=7/15 drift=4/45
+projection A N=3 states=260 two-row cases=16640
+projection F N=3 states=104 two-row cases=6656
+covariance N=2 t=3 p=1/3 exact=52/75
+covariance N=3 t=2 p=2/5 exact=100836/235225
+paths N=2 t=4 histories=256 strict certificates=48 false positives with weak inequality=16
+planted N=3 t=5 all endpoint scores equal one
+paths N=3 t=3 histories=512 strict certificates=0 false positives with weak inequality=69
+variation N=3 cases=5000
+bridges n=1..7 words=4706 both thresholds passed
+negative controls passed: brake below top speed (A,F), restart, rise bit
+PASS: finite diagnostics only. The growing-ring limit uses proof.md.
