@@ -1,0 +1,13 @@
+phase triple (24, 23, 25) exact rational upper bound on 1-cos(s): 26552873015672832/202071140542244575
+120 harmonic tests passed
+27 midpoint jets, both endpoints, and averaged coefficient passed
+34 scaling checks passed, including nonintegral label ratios
+7 normalized Hessian checks passed
+rejected: coincident divisors
+rejected: all upper extrema
+rejected: compatible parity
+rejected: insufficient trial bound
+rejected: wrong normal correction
+rejected: wrong turn exponent
+rejected: wrong energy exponent
+PASS: finite algebra only. No official checker.
