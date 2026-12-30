@@ -1,0 +1,10 @@
+angle(lo) >= 5001522/10000000
+angle(hi) <= 4996436/10000000
+centered(lo) >= 12926/10000000
+third(hi) >= 3002884/10000000
+pressure margin >= 107/125000
+ratio margin >= 6517/198500
+3.342812 < contact pressure < 3.342814
+0.819468 < contact area / pi < 0.819470
+four equality controls and one invalid series range rejected
+PASS
