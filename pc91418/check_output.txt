@@ -1,0 +1,36 @@
+python -B -I -S check.py
+PC-91418. Interval reports and derivative/height bounds in units of 1e-7.
+height range 106/125 to 213/250
+uniform lower bounds for M_e, (N-5M/2)_e, Y 5260816 4045387 4565029
+b,e 233/100 0 M [-131899,-56738] N [-602286,-602214]
+b,e 231/100 1/20 M [111016,205241] N [940145,964094]
+b,e 231/100 13/500 M [-92235,-7978] N [30924,42760]
+b,e 233/100 77/5000 M [3547,85081] N [-43556,-36442]
+at a = 17/20
+b,e 232043/100000 51319/2500000 M [-5,-4] N [24,25]
+b,e 58011/25000 513/25000 M [22,23] N [-100,-99]
+lower X,Y,M,N [23631686,23631693] [5135960,5136085] [-33757,-33503] [-12913,-12813]
+lower cap height and total N at 1 [38665,38959] [-6190,-6038]
+lower cap height and total N at 2 [29816,30043] [26336,26734]
+rejected zero inverse inertia as a plate - finite positive lower input
+rejected wrong cap geometry - lower geometry
+rejected no inertia sign change - inertia sign change
+rejected incomplete cover - missing inverse inertias
+rejected insufficient cap multiplier - cap comparison
+rejected reversed chord sign - chord signs
+rejected nonpositive divisor - interval divisor
+rejected negative square root - negative radicand
+PASS: chord tests over [0.848,0.852] and 2.32043 < b*(17/20) < 2.32044
+
+python -B -S certificates.py
+Generic inner test, b=463/200, centered N in units of 1e-7 [-2122,-1939] [5473,5668]
+Generic upper test, b=47/20, excluded
+Coarse outer test at the feasible endpoint correctly inconclusive
+rejected join - concavity
+rejected width - width
+rejected centering - centering
+rejected inertia - inertia
+checked arc geometry and radial identity - zero inverse inertia
+checked arc geometry and radial identity - past vertical
+checked arc geometry and radial identity - past pi
+PASS: finite certificate examples
