@@ -1,0 +1,6 @@
+q=12, N=4, direct cycle elimination = Fourier coefficient
+u = 0, pi/12, pi/6: 170/3, 790/3, 170/3
+Negative controls rejected: reversed quadratic gain, missing area correction
+Odd reversal: 3 steps antipodal, 6 steps closed, doubled action
+Window constants: rational lower bounds pass
+Finite identities only. No test of the general rigidity assertions.
