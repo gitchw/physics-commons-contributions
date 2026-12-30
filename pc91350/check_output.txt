@@ -1,0 +1,16 @@
+density implication (4): 33 rational cases
+D=4 t=2: premise at equality, rho = 2/5 old bound = 1/3
+REJECTED: dropping -1 from the denominator in (4)
+one-site 35237946177505547042520755/79496847203390844133441536
+crossing 360655568903125555447945/828092158368654626390016
+product 14152775583425406265955355877466873842816731431963407757475799381315506473351561599219212188389989304175/39939223824273992215667642551956428337968885602521915290518994217942463316460321327052965050967304175616
+REJECTED: independent replacement of the square law
+singleton capacity 13/23
+REJECTED: missing square in capacity increment
+pair capacity 323219/404539
+separated capacity 26/27
+elbow capacity 8567/8722
+enclosed vacancy capacity 13/10
+full interior capacity 41/24
+REJECTED: positive escape at all sites
+PASS: finite exact checks only
