@@ -1,0 +1,4 @@
+PASS exact trial n=24 m=2 delta=1/4, two missed moments and total flux
+PASS contact, denominator, integration by parts and log recurrence
+PASS 4 negative controls: flux, missed moment, contact, boundary sign
+Scope: exact algebra checks only. The asymptotic claims use proof.md.
