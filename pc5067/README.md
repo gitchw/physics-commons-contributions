@@ -2,7 +2,7 @@
 
 This package gives an independent validated computation for the fifth numbered initial condition in the Hristov–Hristova–Tanikawa catalogue.
 
-    vx = 0.411292690947576969234661601816552934128406294947...
+    vx = 0.411292690947576969234661601816552934...
     vy = 0.260755101359907991684430692695897915434744370619...
     T  = 20.7490650089334450196895268637554188770176889978...
     syzygy word = 2123123213212312321231232132123123
@@ -47,9 +47,9 @@ On a POSIX system with FLINT headers and libraries
     python3 -B tests.py
     python3 -B verify.py --replay
 
-On Windows, wheel_abi.h supplies the small ABI declaration set used with the python-flint wheel. The wheel DLLs are intentionally omitted from this source release. Use a local environment and keep its cache outside this repository.
+On Windows, wheel_abi.h supplies the small ABI declaration set used with the python-flint wheel. The successful local replay used a private work directory under research/pc5067. Copy the five DLLs distributed by python-flint 0.9.0 into that work directory beside the executable. Keep the names of libgcc_s_seh, libgmp-10, libmpfr-6 and libwinpthread unchanged, and name the FLINT DLL libflint.24.0.0.dll. Compile with g++ -std=c++11 -O3 -Wall -Wextra -static-libstdc++ -static-libgcc flow.cpp libflint.24.0.0.dll -o flow.exe. Set PYTHONPATH to the local python-flint target directory, then run python -B tests.py and python -B verify.py --replay.
 
-The recorded output is in check_output.txt. Catalogue inputs were read from the public sources listed below and are not redistributed in this repository.
+The recorded output is in check_output.txt. The complete Hristov download tables are not redistributed here because the fetched data page provides no explicit licence notice. The verifier retains only the row-5 literals needed for the computation and links to the public table below.
 
 ## Evidence classes
 
