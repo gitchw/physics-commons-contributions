@@ -1,0 +1,4 @@
+PASS 16 moments, rectangular and degenerate bands, bad weights rejected
+PASS derivatives, correction and prefix identity, four mutations rejected
+PASS multiset rank, simultaneous sweep, unhalved trace norm, two controls
+PASS finite checks only. The uniform bound is proved analytically.
