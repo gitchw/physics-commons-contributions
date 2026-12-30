@@ -1,0 +1,2 @@
+integral sech(r)^4: 4/3 PASS
+single-wall energy: 8*s^3/3 = ell^3/3 PASS

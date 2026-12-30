@@ -35,3 +35,7 @@ The script uses SymPy only for exact polynomial and trigonometric simplification
 ## Limits
 
 The concentration input is a 26 December 2026 arXiv preprint. The derivation here is a lower-bound and entropy-envelope result. The non-BV limsup construction remains outside the scope of this submission.
+
+## Erratum
+
+`ERRATA.md` supersedes the normalization paragraph in `proof.md`. It defines normalization by the universal local lower-bound property required by PC-10308 and proves its equivalence with the chord condition `C(Phi) <= 1` using a single-jump recovery profile and the concentration theorem. It also separates the jump set from the cubic jump measure and withdraws the earlier unproved finite-family minimax constants.

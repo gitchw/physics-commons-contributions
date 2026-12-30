@@ -27,22 +27,24 @@ For a jump triple \(z^-,z^+,n\in\mathbb S^1\) with
  \frac{3\,|n\cdot(\Phi(z^+)-\Phi(z^-))|}
  {|z^+-z^-|^3},
 \]
-where the supremum is over distinct admissible triples. Call \(\Phi\) normalized when
-\(C(\Phi)\le1\).
+where the supremum is over distinct admissible triples. The universal sequence-based
+normalization is defined in `ERRATA.md`. The equivalence with `C(\Phi)\le1` is proved
+there and is not assumed in this proof. In this file, normalized means membership in that
+universal class.
 
-Let
+Let `S_m` denote the approximate jump set of `m`, and let
 \[
  \mu_\Phi=\operatorname{div}\Phi(m),\qquad
- J_m=\frac13 |m^+-m^-|^3\,\mathcal H^1\llcornerJ_m.
+ \mathscr J_m:=\frac13 |m^+-m^-|^3\,\mathcal H^1\!\restriction S_m.
 \]
 Let \(E_m\) be the least positive Radon measure dominating \(|\mu_\Phi|\) for every
 normalized circle entropy. Then
 \[
- \boxed{E_m=J_m.}
+ \boxed{E_m=\mathscr J_m.}
 \]
 Consequently, for every \(U\Subset\Omega\),
 \[
- J_m(U)\le \liminf_{k\to\infty}F_{\varepsilon_k}(u_k;U). \tag{1}
+ \mathscr J_m(U)\le \liminf_{k\to\infty}F_{\varepsilon_k}(u_k;U). \tag{1}
 \]
 This proves the entropy lower-bound part of PC-10308 once the concentration theorem
 quoted below is available. It does not prove a recovery sequence at a non-\(BV\) limit,
@@ -148,12 +150,12 @@ The calculation uses
 
 The current version of Tan, Wang and Wu, arXiv:2612.40268v2, proves the following
 concentration theorem. If the two fixed Jin–Kohn entropy productions are locally finite
-Radon measures, then \(J_m\) is countably one-rectifiable and every \(C^{1,1}\) circle
+Radon measures, then \(S_m\) is countably one-rectifiable and every \(C^{1,1}\) circle
 entropy satisfies
 \[
  \mu_\Phi
  =n\cdot\bigl(\Phi(m^+)-\Phi(m^-)\bigr)
-   \,\mathcal H^1\llcornerJ_m. \tag{10}
+   \,\mathcal H^1\!\restriction S_m. \tag{10}
 \]
 It also proves that the productions of the two fixed Jin–Kohn entropies are finite
 under the hypotheses inherited from bounded Aviles–Giga energy. The calibration estimate
@@ -161,25 +163,25 @@ above supplies the same finiteness directly for the present sequence.
 
 For a normalized \(\Phi\), (10) and the definition of \(C(\Phi)\) give
 \[
- |\mu_\Phi|\le J_m. \tag{11}
+ |\mu_\Phi|\le \mathscr J_m. \tag{11}
 \]
-This proves \(E_m\le J_m\).
+This proves \(E_m\le \mathscr J_m\).
 
 Conversely, take a countable dense set of frame angles \(\alpha\). At
-\(\mathcal H^1\)-almost every point of \(J_m\), (9) and density of the angles imply
+\(\mathcal H^1\)-almost every point of \(S_m\), (9) and density of the angles imply
 \[
  \sup_{\alpha\in\mathbb Q\pi}
  \left|n\cdot\bigl(\Phi_\alpha(m^+)-\Phi_\alpha(m^-)\bigr)\right|
  =\frac13|m^+-m^-|^3.
 \]
-The countable supremum of the measures \(|\mu_{\Phi_\alpha}|\) therefore equals \(J_m\).
-Since each calibration is normalized, \(E_m\ge J_m\). Together with (11),
+The countable supremum of the measures \(|\mu_{\Phi_\alpha}|\) therefore equals \(\mathscr J_m\).
+Since each calibration is normalized, \(E_m\ge \mathscr J_m\). Together with (11),
 \[
- E_m=J_m.
+ E_m=\mathscr J_m.
 \]
 
 Finally, (7) holds for every calibration. Taking the countable supremum and using
-\(E_m=J_m\) gives (1). The argument is local, so no boundary trace is used. The same
+\(E_m=\mathscr J_m\) gives (1). The argument is local, so no boundary trace is used. The same
 proof applies in a periodic cell whenever the compact set is kept away from the cell
 boundary.
 
@@ -189,7 +191,7 @@ The proof identifies the exact entropy lower-bound measure after the concentrati
 It does not construct \(u_\varepsilon\) with
 \[
  \limsup_{\varepsilon\downarrow0}F_\varepsilon(u_\varepsilon)
- \le J_m(\Omega)
+ \le \mathscr J_m(\Omega)
 \]
 for a non-\(BV\) limit. Conti and De Lellis prove this recovery inequality under
 \(\nabla u\in BV\). Ambrosio, De Lellis and Mantegazza provide non-\(BV\) finite-energy
