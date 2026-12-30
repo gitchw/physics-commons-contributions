@@ -1,0 +1,5 @@
+PASS  ellipse, orientation, chord, two excluded ends and perturbed chord
+PASS  diagonal coefficient and deliberately reversed sign
+PASS  subquadratic obstruction and quadratic contact control
+PASS  Laurent symmetry with equal and unequal exponents
+These finite checks supplement the proof. No official checker applies.
