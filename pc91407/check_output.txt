@@ -1,0 +1,16 @@
+cleared polynomial identities: PASS
+endpoint bounds: PASS
+largest Bernstein coefficient: -17427729/2000000
+B' < -1/100 on [7/8,29/20] (32 cells)
+W' > 1/10 on [7/5,2] (4 cells)
+1.43080616746633 < h0 < 1.43080616746634
+0.04849597716042 < C* < 0.04849597716045
+direct two-way coupling and BMV comparisons: PASS (4 depths)
+negative control rejected: algebra
+negative control rejected: resonance signs
+negative control rejected: nonpositive divisor
+negative control rejected: derivative bound
+negative control rejected: crossing signs
+negative control rejected: constant bounds
+negative control rejected: coefficient cross-check
+PASS: scalar certificate and seven negative controls
