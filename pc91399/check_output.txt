@@ -1,0 +1,10 @@
+Root certified by a contraction on radius 10^-40.
+0.74736336186027887816530693817908914997 < F_block < 0.74736336186027887816530693817908914998
+4 < 16 F_block^4 < 5. Bell gap < 0.000311029.
+Dual verified for 504 rank allocations in 19 orbits.
+Direct 256-word center check passed for profiles, Parseval and gradient.
+Hessian positive on 130 real and 129 imaginary directions (16 blocks).
+Outside weight > 1/25 if F >= 0.7476 in any rank-five preparation.
+Rejected perturbed root, incomplete table, bad multiplier, false bracket
+and a request for strict positivity including symmetry directions.
+PASS. No unrestricted endpoint decision.
