@@ -1,0 +1,20 @@
+PASS equilibrium, energy upper bound, simple top eigenvalue and gap
+PASS projection, tangent range, spectral correction, local surplus > 0.007 rho^2 for rho > 0
+PASS exact 5-gap cover, relative volume = 1
+nodes 6531, splits 3265, local 7, supported 3259, max depth 85
+floor of minimum supported excess over E_HI in units of 1e-15 = 8651
+PASS uniform modulus constants and N=6 certificate
+PASS separate audit: 7 local boxes, 3259 centered matrices, 104288 corner inequalities, full volume
+PASS rejected displaced anchor (axial residual)
+PASS rejected coordinate mode (Rayleigh)
+PASS rejected zero projection witness (projection residual)
+PASS rejected singular matrix (nonpositive pivot)
+PASS rejected indefinite matrix (nonpositive pivot)
+PASS rejected local tag at root (local inclusion)
+PASS rejected pruned final leaf (missing nodes)
+PASS rejected extra node (trailing nodes)
+PASS rejected negative tangent (tangent format)
+PASS rejected float tangent (tangent format)
+PASS rejected excess curvature (nonpositive pivot)
+PASS rejected weak support (axial lower bound)
+PASS 12 negative controls
