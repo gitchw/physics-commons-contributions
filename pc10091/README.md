@@ -8,13 +8,13 @@ W_d/\sqrt{\operatorname{Area}}\leq \sqrt{\pi}/2.
 \]
 Equality holds only for the round sphere up to scale.
 
-The statement is proved in [submission/proof.md](submission/proof.md). It combines the sharp systolic inequality for spheres of revolution of Abbondandolo--Bramham--Hryniewicz--Salomão with Montezuma--Ribeiro's sweepout bound \(W_d\leq L(\beta)/2\), then uses the Zoll rigidity theorem of Ambrozio--Miranda--Montezuma.
+The [proof](submission/proof.md) uses the short orbit selected in §5 of the ABHS proof. Its simplicity follows from the first-return and winding formulas, with the equator and meridian handled separately. In the non-Zoll case this permits the two-sided construction in Montezuma–Ribeiro's Lemma 2.6. In the Zoll case the common prime length and AMM Theorem E give the bound and rigidity.
 
 ## Relation to PC-10091
 
 This is a partial result for the rotationally symmetric embedded-surface subclass. It leaves open whether the same constant holds for arbitrary smooth two-spheres without stable closed geodesics.
 
-The proof uses the stability convention in the cited distance-width paper, where stable means Morse index zero. The exact source papers are preprints, and PC-10091 has no official checker.
+The proof uses the stability convention in the cited distance-width paper, where stable means Morse index zero. PC-10091 has no official checker.
 
 ## Reproduction
 
@@ -26,11 +26,11 @@ The source links and the work log are included in this directory. `check_output.
 
 ## Sources
 
-- Montezuma--Ribeiro, arXiv:2611.05315, https://arxiv.org/abs/2611.05315
-- Abbondandolo--Bramham--Hryniewicz--Salomão, arXiv:1808.06995, https://arxiv.org/abs/1808.06995
-- Montezuma--Ribeiro, arXiv:2503.12477, https://arxiv.org/abs/2503.12477
-- Ambrozio--Miranda--Montezuma, arXiv:2607.12979, https://arxiv.org/abs/2607.12979
+- [Abbondandolo, Bramham, Hryniewicz and Salomão, *Sharp systolic inequalities for Riemannian and Finsler spheres of revolution*](https://arxiv.org/abs/1808.06995v1), Theorem 1, §§1–5.
+- [Montezuma and Ribeiro, stability convention](https://arxiv.org/pdf/2503.12477v2#page=5).
+- Montezuma and Ribeiro, [Lemma 2.6](https://arxiv.org/pdf/2611.05315v1#page=6) and [equation (3.1), p. 13](https://arxiv.org/pdf/2611.05315v1#page=13).
+- [Ambrozio, Miranda and Montezuma, Theorem E](https://arxiv.org/pdf/2607.12979v2#page=6).
 
 ## Attribution
 
-The result is an independent combination of the cited statements. It does not reuse the separate three-arc estimate submitted for adjacent PC-10092.
+Thanks to [u9lyfish](https://github.com/OpenRSI-Foundation/physics-commons/issues/14126#issuecomment-8199685383) for the citation corrections and the question about simplicity. The reviewer's broader result is separate. This proof keeps the hypotheses of the [original contribution](https://github.com/gitchw/physics-commons-contributions/blob/2d3fb4010f8a36792afbb0d70b7777a20022971d/pc10091/submission/proof.md) and does not use the three-arc estimate for PC-10092.
