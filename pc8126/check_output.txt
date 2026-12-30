@@ -1,0 +1,10 @@
+SymPy 1.14.0
+REJECT opposite drift sign
+REJECT wrong momentum weight
+REJECT quarter-turn denominator H+h
+PASS exact drift, quarter-turn equality, graph and twist margins
+REJECT zero triangle factor
+PASS rotation 1/3 at x=pi/4, nonzero cyclic drift for axes 2,1
+REJECT omit subleading mixed terms
+PASS 39 Laurent coefficient checks, frequencies 2 through 8
+PASS all supplemental checks
