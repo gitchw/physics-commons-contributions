@@ -1,0 +1,6 @@
+m=2  pairs=64  ranks_by_area_residue=[22, 6]  least_square_factor=2
+order-eight coupons=512  corner_checks=16384
+m=3  pairs=729  ranks_by_area_residue=[105, 24, 24]  least_square_factor=3
+m=4  pairs=4096  ranks_by_area_residue=[400, 48, 144, 48]  least_square_factor=2
+one-way edge test passed
+PASS: finite diagnostics only
