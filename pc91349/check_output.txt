@@ -1,0 +1,6 @@
+PASS actual change rates for 128 local states and two tie mutations
+PASS 12 prefix schedules including zero changes and both signs
+PASS rejected the illegal center-first sweep
+PASS 40 supported faces, 40 fail without support
+PASS sample integer inequalities for M in {16,17,32,101}
+Finite checks only. The theorem requires the argument in proof.md.
