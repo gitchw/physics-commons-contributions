@@ -1,0 +1,6 @@
+c_* in [8005382143399/50000000000000, 16010764286799/100000000000000]
+squared leading constant = 32 < 8*pi^2
+4 exact midpoint grids passed
+6 synthetic flux budgets passed, including equality at two
+5 changed inputs rejected
+Arithmetic checks only. The asymptotic argument is in proof.md.
