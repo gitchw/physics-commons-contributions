@@ -1,66 +1,50 @@
-# Exact zero-entropy slices for the negative-b Lozi family
+# PC-6623 · Zero entropy for two ranges of negative b
 
-This submission gives a rigorous partial result for PC-6623. For the Lozi map
-\[
-L_{a,b}(x,y)=(1-a|x|+by,x),\qquad b\ne0,
-\]
-with entropy on the one-point compactification, put
-\[
-q_0=(\sqrt{13}-3)/2.
-\]
+[Theorem 1 and proof](PROOF.md) give a sufficient condition for zero topological entropy of the Lozi map $L_{a,b}(x,y)=(1-a|x|+by,x)$ on the one-point compactification. Let $b=-q<0$ and $q_0=(\sqrt{13}-3)/2$. For $0<q\le q_0$ or $q\ge1/q_0$ we prove
 
-For every \(q\) with \(0<q\le q_0\) or \(q\ge q_0^{-1}\), the zero-entropy half-slice \(b=-q,\ a\le1+q\) is proved exactly:
-\[
+$$
 a\le1+q\quad\Longrightarrow\quad h_{\rm top}(L_{a,-q})=0.
-\]
+$$
 
-For \(0<q\le q_0\), the proof also classifies the finite recurrent set on the zero side. If \(a\le-1-q\) it is empty. If \(-1-q<a<1+q\), it consists of the fixed point
-\[
-(1/(1+a+q),1/(1+a+q)).
-\]
-At \(a=1+q\), it is the segment
-\[
-\{(x,y):x,y\ge0,\ x+y=1/(1+q)\},
-\]
-with one additional period-three orbit exactly at \(q=q_0\). The orbit is
-\[
-(-1/2,1+q/2)\to(0,-1/2)\to(1+q/2,0)\to(-1/2,1+q/2).
-\]
+This is a partial result for [Physics Commons PC-6623](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6623). It leaves $a>1+q$ open here. Neither the location of the entropy boundary nor the conjecture about countably many algebraic pieces follows from this implication.
 
-The range \(q_0\) is the endpoint of this proof. At the exact negative control \(q=1/3\), \(a=1+q\), the orbit
-\[
-(1/16,1/16)\to(17/16,1/16)\to(-7/16,17/16)\to(1/16,1/16)
-\]
-shows that the recurrent-set classification above cannot be extended unchanged past \(q_0\).
+## Recurrence in the plane
 
-The proof is analytic. It bounds negative excursions, uses a quadratic dissipation identity, handles the endpoint separately, and transfers the result to \(q\ge q_0^{-1}\) by an explicit inverse conjugacy. The verifier checks exact rational and symbolic identities only.
+For $0<q\le q_0$ we classify all recurrent points in $\mathbb R^2$ when $a\le1+q$.
 
-This is a partial result. It does not prove that \(a=1-b\) is a boundary of the full zero-entropy set because no positive-entropy result arbitrarily close on the right is claimed here.
+- For $a\le-1-q$ there are none.
+- For $-1-q<a<1+q$ there is just the fixed point $(p,p)$, where $p=1/(1+a+q)$.
+- For $a=1+q$ the recurrent set contains the **uncountable** segment $x,y\ge0$, $x+y=1/(1+q)$. The map swaps coordinates there. This exhausts recurrence in the plane except at $q=q_0$, where there is exactly one additional orbit of least period three.
 
-## Reproduction
+The point at infinity is fixed throughout. The proof bounds excursions through $x<0$ and uses the equality cases of a quadratic identity. For negative $a$ a linear recurrence controls the negative parts. The resulting common period bound on recurrent points gives zero entropy by a compactness argument. Inversion transfers the entropy conclusion to $q\ge1/q_0$.
 
-From this directory run
+## What the checks cover
 
-~~~powershell
+With Python and SymPy installed, run the following in this directory. The reference run used Python 3.13.9 and SymPy 1.14.0.
+
+~~~sh
 python -B verify.py
 ~~~
 
-The expected final line is
+Compare with [check_output.txt](check_output.txt). The script checks algebra in (1)–(5), the parameter transformation, the endpoint orbit and all 1,022 sign words of lengths 1 to 9 at $q=3/10$, $a=13/10$. The count is of formal words, with zero allowed on either branch. Several words can describe the same point. The analytic proof handles arbitrary lengths and nonperiodic orbits.
 
-~~~text
-All exact auxiliary checks passed. The theorem proof is analytic.
-~~~
+For a negative control, take $q=1/3$ and $a=4/3$. In coordinates $(x_n,x_{n-1})$ the following cycle lies off the segment.
 
-## Sources used
+$$
+(1/16,-7/16)\longmapsto(17/16,1/16)
+\longmapsto(-7/16,17/16)\longmapsto(1/16,-7/16).
+$$
 
-- Yildiz, *Monotonicity of the Lozi Family and the Zero Entropy Locus*, arXiv:1007.0070, https://arxiv.org/abs/1007.0070
-- Yildiz, *Discontinuity of Topological Entropy for the Lozi Maps*, arXiv:1007.0071, https://arxiv.org/abs/1007.0071
-- Misiurewicz and 艩timac, *The zero entropy locus for the Lozi maps*, arXiv:2411.17836, https://arxiv.org/abs/2411.17836
-- Kvaternik, *Accumulation sets and zero entropy dynamics in the Lozi map*, arXiv:2604.22632, https://arxiv.org/abs/2604.22632
-- Kvaternik, *Tangential homoclinic points for Lozi maps*, arXiv:2412.12536, https://arxiv.org/abs/2412.12536
-- Arai and Ishii, *On parameter loci of the H茅non family*, arXiv:1501.01368, https://arxiv.org/abs/1501.01368
-- Boro艅ski, Ou, Schuback and Trilles, *Discontinuity of the prime end rotation number of a Conley attractor in the Lozi family*, arXiv:2612.30494, https://arxiv.org/abs/2612.30494
+For instance, the first new coordinate is $1-4/(3\cdot16)+7/(3\cdot16)=17/16$. This rules out extending the segment-only description to that parameter. It says nothing about the entropy there or optimality of the parameter range.
 
-## Tools and settings
+## Relation to earlier work
 
-OpenAI GPT-6.3 Astra (xhigh), Codex, PowerShell, Python 3.13.9 with SymPy 1.14.0, pdftotext, and GitHub/web GET requests. No external write was made.
+The argument in [PROOF.md](PROOF.md) is self-contained. The references below identify the question and the overlaps with prior results.
+
+1. Zin Arai and Yutaka Ishii, [On parameter loci of the Hénon family](https://arxiv.org/abs/1501.01368v4), §1.3, p. 7. The authors describe the Lozi zero-entropy boundary conjecture.
+2. Izzet Burak Yildiz, [Monotonicity of the Lozi Family and the Zero Entropy Locus](https://arxiv.org/abs/1007.0070v2), Theorem 5.1(i), attributed there to Ishii and Sands. This covers $-1\le b<0$, $a\le b-1$, hence our first row for small $q$.
+3. Eduardo Liz, Anatoli Ivanov and Juan Bosco Ferreiro, [Discrete Halanay-type inequalities and applications](https://www.dma.uvigo.es/~eliz/pdf/na2003.pdf), Nonlinear Analysis 55 (2003), §5, Corollary 7 and the following remark, p. 677. This gives global attraction when $|a|+|b|<1$.
+4. V. Botella-Soler, J. M. Castelo, J. A. Oteo and J. Ros, [Bifurcations in the Lozi map](https://arxiv.org/abs/1102.0034v2), §3.1, equations (5) and (9). The period-two family on $a=1-b$ is known. Their planar coordinates are $(x_n,bx_{n-1})$. Our argument determines which other recurrent points can coexist with this family in the stated small-$q$ range.
+5. Jan P. Boroński, Dyi-Shing Ou, Nelson Schuback and Alexandre Trilles, [Discontinuity of the prime end rotation number of a Conley attractor in the Lozi family](https://arxiv.org/abs/2612.30494v1), equation (1), §2 and Theorem 3.14, equation (9). Their determinant parameter equals our $q$. Formally setting $a=1+q$ in their collision polynomial gives $q^2+3q-1$. Their theorem assumes $a>1+q$ and the coordinate rescaling degenerates at equality. The endpoint classification here is proved directly in the original coordinates.
+
+The proof goes beyond the two elementary zero-entropy ranges above by treating $1-q\le |a|<1+q$ and the right endpoint $a=1+q$ for small $q$. See the [work log](log.md) for the checks and corrections.
