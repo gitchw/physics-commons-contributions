@@ -1,0 +1,17 @@
+H3,H4,H5 ranks 4,4,6. H3 268A rank 4. H4 ten unions rank 4.
+H4 ranks with 25 in the order 157 149 379 36A 48A: 3 4 4 4 4
+CEG rays, edges, bases, extra edges, bases-only colorable: 29 151 16 25 False
+PW rays, edges, bases, extra edges, bases-only colorable: 29 151 16 25 False
+PASS: 58 deletions, loose-cap KS control, duplicate and support tests.
+rays bases patterns direct nodes impossible protected
+20 6 611 554 1017 367 44
+20 7 4463 4247 430 225 3
+20 8 3229 3156 98 76 1
+20 9 207 207 0 0 0
+20 10 0 0 0 0 0
+21 6 519 439 1682 357 126
+21 7 7429 7131 1171 390 43
+21 8 14688 14331 662 391 10
+21 9 1620 1581 86 35 12
+21 10 0 0 0 0 0
+PASS: no unresolved incidence pattern at maximum degree at most 8.
