@@ -1,0 +1,13 @@
+Taylor order 35 decimal places 42
+period [754325941267507,754325941267508] / 10^14
+trace [-1086944347,-1086944346] / 10^9 S [1367318432,1367318433] / 10^9 [49704387,49704388] / 10^9 [731358530,731358531] / 10^9
+twist [75808258466,75808258467] / 10^9 cubic norm <= 173
+even divisor lower 9317 / 10^6
+propagator 0 (139, 607, 864, 1608) units 1/100
+propagator 1 (180, 745, 396, 1928) units 1/100
+first upward return cells OK
+selected scalar inequalities OK
+negative test rejected: twist
+negative test rejected: reciprocal
+negative test rejected: downward
+PASS: local certificate checks only
