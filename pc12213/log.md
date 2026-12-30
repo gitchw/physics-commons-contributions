@@ -6,16 +6,17 @@
 - 2026-12-29 UTC. Opened Haziot–Wheeler, arXiv:2110.04901 v1, including the irrotational specialization of sections 2, 5 and 7. Theorem 7.1(iii) gives invertibility on the small-amplitude branch, while Theorem 7.8 gives global continuation without asserting invertibility at every point.
 - 2026-12-29 UTC. Opened Kozlov–Lokharu–Wheeler, arXiv:2001.10447 v1, for the finite-depth supercritical and monotonicity conditions. Opened Chen–Walsh–Wheeler, arXiv:1907.04370 v1, for the linearization/reduction mechanism used by Haziot–Wheeler.
 - 2026-12-29 UTC. Formulated and checked the regular-target theorem. Periodization of an exponentially decaying conformal profile has exponentially small nonlinear residual. A contradiction argument using tail barriers and local Schauder estimates yields a uniform inverse for the periodic linearization when the even line linearization is invertible. The periodic implicit-function theorem then gives the convergent periodic waves.
-- 2026-12-29 UTC. Added the physical normalization argument for mean depth and bed-current convention. Added the scalar Lyapunov–Schmidt obstruction p(z)=z², p_T(z)=z²+exp(−T), explicitly labeled as a logical obstruction rather than an Euler counterexample.
+- 2026-12-29 UTC. Added the physical normalization argument for mean depth and bed-current convention. Included a scalar perturbation example. The correction below narrows its interpretation to a fixed-parameter illustration.
 
 No KdV, deep-water, shallow-water, or unverified numerical approximation was used. No official checker exists for this expert-review problem.
 
+## Correction review, UTC
+
+- 2026-12-29 23:50–2026-12-30 00:04. Compared the [pinned proof](https://github.com/gitchw/physics-commons-contributions/blob/9277e463b022ee0104e4c1ce3673cead5e798dab/pc12213/proof.md) with [u9lyfish's review](https://github.com/OpenRSI-Foundation/physics-commons/issues/14252#issuecomment-8201815726) and the conformal equations of Haziot and Wheeler. Checked the separate reference to Ramadan and Walsh, (3.22) and Lemma 3.6. The correction retains the regular-target scope.
+- 2026-12-30 00:07–00:09. Rechecked physical units. In the flat strip the relative horizontal velocity must be minus the solitary speed for every depth. An extra depth factor in the gradient fails this check. On a slope the relative velocity must have zero dot product with the surface normal. The inverse Jacobian gives both tests. Verified the published volume, year and article number of Haziot and Wheeler against the publisher.
+- 00:09–00:11. Checked the two-ended inequality (C) with its forcing terms. The flat test function $v=y$ has top datum $1-a$, so a decay conclusion for arbitrary bounded data would be false. At $a=1$ the same function becomes a nonzero bounded flat kernel vector. This checks the strict threshold. In the periodic contradiction only an escaping sequence is recentered. Translating near the core by an arbitrary offset would lose evenness.
+- 00:11–00:12. Checked the finite-codimension argument after (F). A lower bound on a complement alone does not prove surjectivity. The index proof permits nontrivial kernels at intermediate parameters, then (4) removes the kernel for large periods. Checked the uniform nonlinear contraction, the bed integral with physical length measure and the least-period argument using the concentration of all maxima. The scalar two-parameter example in §6 tests the earlier overstatement about singular waves.
+
 ## Reproduction
 
-Open the six source links listed in README.md, then inspect proof.md. The local text QA used these checks:
-
-```powershell
-Get-Content proof.md -Raw | Select-String 'regular-target subclass|Explicit obstruction|Periodization and persistence'
-Get-FileHash proof.md,README.md,log.md,check_output.txt -Algorithm SHA256
-```
-- 2026-12-30T00:04:12.1025520Z. The release proof and README were updated in an ordinary working-tree change. The original commit remains the first parent and is not amended.
+The [README](README.md) gives the source links, the file comparison commands and a guide to reviewing the corrected proof. All checks of the mathematics above are analytical. There is no numerical certificate or official checker.

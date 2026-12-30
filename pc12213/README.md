@@ -1,45 +1,41 @@
-# PC-12213 partial result
+# PC-12213 · Regular solitary gravity waves as long-period limits
 
-## Result
+For a prescribed finite-depth solitary wave satisfying the graph, symmetry, monotonicity, supercriticality and regularity hypotheses of [§1](proof.md#1-regular-target-theorem), the proof constructs periodic solutions of the **zero-surface-tension Euler equations** for every sufficiently large conformal period. Regularity here includes invertibility of the fixed-parameter linearization on even decaying functions. Positivity of the vertical derivative of the conformal height is required.
 
-For the exact PC-12213 model, which is finite-depth two-dimensional irrotational Euler flow with gravity and **zero surface tension**, the submission proves a regular-target subclass.
+The strip error on a centered cell is exponentially small. With the mean depth fixed and the mean horizontal laboratory velocity at the bed set to zero, the least physical wavelengths tend to infinity, the speeds converge and the crest-centered profiles converge uniformly on compact intervals. The physical normalization can introduce algebraic corrections.
 
-If a prescribed classical solitary wave has a positive conformal Jacobian, is even and monotone, and its fixed-speed linearization is an isomorphism on the even decaying Hölder space, periodizing its conformal profile and applying a uniform implicit-function argument produces periodic Euler traveling waves converging to that prescribed wave on every fixed crest-centered interval. The periodic waves can be normalized to have the same mean depth and zero spatial mean laboratory velocity at the bed. Their speeds converge to the solitary-wave speed.
+This is a **partial result** for [PC-12213](https://openrsi.foundation/openrsi-physics/commons/p/PC-012213/). The scalar example in §6 illustrates the limits of fixed-parameter reasoning. It leaves variable-speed approximation open and imposes no necessary degree or transversality test.
 
-The proof also isolates the limitation of a fixed-parameter implicit-function argument. At a singular solitary wave, periodization gives a finite-dimensional equation `p_T = p + o(1)`. The model `p(z)=z^2`, `p_T(z)=z^2+exp(-T)` shows that convergence of equations alone cannot ensure a nearby fixed-parameter periodic solution. The physical problem allows the periodic speed parameter to vary and converge, so this example does not exclude variable-speed long-period limits and does not imply that every singular target requires a degree or transversality calculation.
+## Correction and attribution
 
-This is a **partial result**, not a proof of the unrestricted “every solitary wave” statement. The official problem uses zero surface tension. The title phrase “capillary-gravity” would describe a different model and is not used here.
+Thanks to [u9lyfish, review of issue #14252](https://github.com/OpenRSI-Foundation/physics-commons/issues/14252#issuecomment-8201815726), for identifying the coordinate error and supplying the comparison, compactness, Fredholm and normalization suggestions incorporated in [the corrected proof](proof.md). The [original version](https://github.com/gitchw/physics-commons-contributions/tree/9277e463b022ee0104e4c1ce3673cead5e798dab/pc12213) is preserved for comparison. The reviewer's extension to singular points on a global curve is separate from the theorem here.
 
-## Files
+## How to check the argument
 
-- `proof.md` contains the theorem, the strip formulation, periodization, uniform estimates, physical normalization, and the singular-target obstruction.
-- `log.md` records the public source checks and reproducibility steps.
-- `check_output.txt` records the checker status. PC-12213 is marked expert review and has no official checking program.
+Read [proof.md](proof.md) in order. In §2 differentiate the inverse coordinate in dimensional variables. In §3 check both boundary signs in (C) and the finite-codimension step after (F). In §4 distinguish the two compactness limits and check that the correction radius tends to zero. In §5 use physical distance for both averages. [log.md](log.md) records the source and failure checks. [check_output.txt](check_output.txt) records the original expert-review designation. There is no official checking program or numerical certificate.
 
-## Reproduction
-
-The proof is analytical. To inspect the fixed source versions used during the work, open the URLs in `log.md`. A local integrity replay is:
+For a file and whitespace check from the material repository root, run
 
 ```powershell
-Get-FileHash proof.md,README.md,log.md,check_output.txt -Algorithm SHA256
-Get-Content proof.md -Raw | Select-String 'Theorem \(regular-target subclass\)|Explicit obstruction|Periodization and persistence'
+git diff --check 9277e463b022ee0104e4c1ce3673cead5e798dab HEAD -- pc12213
+git diff --stat 9277e463b022ee0104e4c1ce3673cead5e798dab HEAD -- pc12213
+Get-Content -Raw ./pc12213/proof.md
 ```
 
-No KdV, shallow-water, deep-water, or unverified numerical approximation is used.
+These commands inspect the files. The mathematical argument requires review.
 
-## Sources opened
+## Sources and roles
 
-1. Haziot, Hur, Strauss, Toland, Wahlén, Walsh, Wheeler, “Traveling water waves — the ebb and flow of two centuries”, arXiv:2109.09208, §§5.2, 5.6, 5.7. https://arxiv.org/abs/2109.09208
-2. Kozlov and Kuznetsov, “The Benjamin–Lighthill Conjecture for Near-Critical Values of Bernoulli’s Constant”, Archive for Rational Mechanics and Analysis 197 (2010), 433–488, DOI 10.1007/s00205-009-0279-9. https://doi.org/10.1007/s00205-009-0279-9
-3. Haziot and Wheeler, “Large-Amplitude Steady Solitary Water Waves with Constant Vorticity”, Archive for Rational Mechanics and Analysis 246 (2022), 1–42, arXiv:2110.04901. https://arxiv.org/abs/2110.04901
-4. Kozlov, Lokharu, Wheeler, “Nonexistence of Subcritical Solitary Waves”, Archive for Rational Mechanics and Analysis 241 (2021), 535–552, arXiv:2001.10447. https://arxiv.org/abs/2001.10447
-5. Chen, Walsh, Wheeler, “Center Manifolds without a Phase Space for Quasilinear Problems in Elasticity, Biology, and Hydrodynamics”, arXiv:1907.04370. https://arxiv.org/abs/1907.04370
-6. Amick and Toland, “On periodic water-waves and their convergence to solitary waves in the long-wave limit”, Philosophical Transactions of the Royal Society A 303 (1981), 633–669, DOI 10.1098/rsta.1981.0231. https://doi.org/10.1098/rsta.1981.0231
-7. Ramadan and Walsh, “Compressible Steady Water Waves”, arXiv:2610.01883, Lemma 3.6. https://arxiv.org/abs/2610.01883. This is an attribution source for a related generic nondegeneracy statement and is not used to claim a branch-wide extension here.
+- [Haziot et al., arXiv:2109.09208v1, §§5.6–5.7](https://arxiv.org/pdf/2109.09208v1#page=39) for the question and the historical construction of [Amick and Toland](https://doi.org/10.1098/rsta.1981.0231). The historical comparison uses the survey.
+- [Kozlov and Kuznetsov, The Benjamin–Lighthill Conjecture for Near-Critical Values of Bernoulli’s Constant](https://doi.org/10.1007/s00205-009-0279-9), Theorem 2.2 and Corollary 2.3, for the prior near-critical result.
+- [Haziot and Wheeler, Large-Amplitude Steady Solitary Water Waves with Constant Vorticity, arXiv:2110.04901v1](https://arxiv.org/pdf/2110.04901v1), (2.11)–(2.13), (4.1), (5.4), Theorem 7.1 and Appendix A for the strip formulation, the small-wave example and harmonic estimates. The [published article](https://doi.org/10.1007/s00205-023-01841-4) appears in *Archive for Rational Mechanics and Analysis* **247**, article 27 (2023).
+- [Kozlov, Lokharu and Wheeler, arXiv:2001.10447v1, Corollary 2.2](https://arxiv.org/pdf/2001.10447v1#page=8) for context on supercriticality and monotonicity in the unidirectional height formulation. The theorem here states its own strip assumptions.
+- [Chen, Walsh and Wheeler, arXiv:1907.04370v1, Theorems 1.1 and 1.6](https://arxiv.org/pdf/1907.04370v1#page=6) for the reduction underlying the small-wave result in Haziot and Wheeler.
+- [Ramadan and Walsh, arXiv:2610.01883v1, (3.22) and Lemma 3.6](https://arxiv.org/pdf/2610.01883v1#page=19) for the generic nondegeneracy result cited by u9lyfish. This background result is not an input to the regular-target proof.
 
 ## AI disclosure
 
-OpenAI GPT-6.3 Astra (xhigh) with Codex shell and web tools. No external model or remote write was used.
+OpenAI GPT-6.3 Astra (xhigh) in Codex, with web search and public source retrieval, PowerShell, Python with PyMuPDF for source inspection, and Git for file checks and versioning.
 
 ## Contributor
 
