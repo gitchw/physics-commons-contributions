@@ -1,0 +1,8 @@
+PASS scalar constants, formal orders 1-23, tails, polynomial step, defect/clearance/precision controls
+passage: t = 123/2, steps = 1704 max n = 173
+minimum edge lower bound (units 2^-32): 242233314
+position/velocity error ceilings (units 10^-30): 1 1
+position intervals x 10^6: [((-2857318, -2857317), (-4393685, -4393684)), ((-3941, -3940), (414643, 414644)), ((2861257, 2861258), (3979040, 3979041))]
+velocity intervals x 10^6: [((134213, 134214), (-1004509, -1004508)), ((-787381, -787380), (370500, 370501)), ((653167, 653168), (634008, 634009))]
+PASS closure, energy and angular momentum consistency, exit negative controls
+PASS r < 1/2, inner specific angular momentum > 3/10, R > 5, R' > 4/5
