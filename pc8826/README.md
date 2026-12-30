@@ -19,3 +19,11 @@ time \(3\sqrt3\), so the exponent is \(\log4/(3\sqrt3)\).
 
 This remains a partial result. It does not prove escape-rate existence,
 equality, a lower bound, or continuity of the full escape-rate function.
+
+## Reproduction
+
+The proof is in `submission/proof.md`. The exact arithmetic verifier is
+`submission/check.py`, and its recorded output is in
+`submission/check_output.txt`. From this directory, run
+
+    python -B submission/check.py

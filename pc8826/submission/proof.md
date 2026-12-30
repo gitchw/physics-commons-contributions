@@ -138,17 +138,34 @@ independent of \(m\), such that
  |u_0|\le a_0,\qquad |v_0|\le b_0K^{-1}4^{-m}
  \tag{6}
 \]
-implies \(F^j(u_0,v_0)\in B\) for \(0\le j\le m\). Here is the
-nonlinear estimate. Bootstrap (4)-(5) gives
+implies \(F^j(u_0,v_0)\in B\) for \(0\le j\le m\). The finite-step
+nonlinear estimate is a synchronized induction. Set
 \[
- |u_j|\le q^j a_0,\qquad
- |v_j|\le |v_0|\,4^j
- \prod_{i<j}\left(1+\frac{|\beta(u_i,v_i)|}{4}\right).
+ S=\frac{a_0}{1-q}+\frac{4b_0}{3},\qquad K=\exp(CS/4).
+\tag{6a}
 \]
-Choose \(a_0,b_0\) small enough that the bootstrap sum
-\(\sum_{i\ge0}(|u_i|+|v_i|)\) is bounded by a fixed \(S\). Then
-the product is at most \(K=\exp(CS/4)\), uniformly in \(m\). Formula (6)
-therefore keeps \(v_j\le b_0\), while \(u_j\le a_0\), closing the bootstrap.
+For each \(j\le m\), assume inductively that the orbit has stayed in \(B\) up
+to step \(j\) and that
+\[
+ |u_i|\le q^i a_0,\qquad |v_i|\le b_0\,4^{i-m}\quad(0\le i\le j).
+\tag{6b}
+\]
+The finite sums through the current step satisfy
+\[
+ \sum_{i<j+1}(|u_i|+|v_i|)\le
+ \frac{a_0}{1-q}+\frac{4b_0}{3}=S.
+\tag{6c}
+\]
+Consequently (4)-(5) give
+\[
+ |u_{j+1}|\le q^{j+1}a_0,\qquad
+ |v_{j+1}|\le |v_0|\,4^{j+1}
+ \prod_{i<j+1}\left(1+\frac{|\beta(u_i,v_i)|}{4}\right)
+ \le |v_0|\,4^{j+1}K.
+\]
+Using (6), the last expression is at most \(b_0\,4^{j+1-m}\le b_0\)
+for \(j+1\le m\). This closes the induction, with no sum over times after
+the first exit and with \(K\) independent of \(m\).
 
 Let \(J_->0\) be the minimum absolute Jacobian of the coordinate chart on
 the smaller box. The set in (6) has Lebesgue mass at least
