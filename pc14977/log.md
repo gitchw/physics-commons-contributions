@@ -1,0 +1,21 @@
+# Method and verification log
+
+Times are UTC on 2026-12-30. The entries document public methods, checks and limitations. This is not a session export.
+
+- 05:30:50. Read the project instructions and located the founding record by exact number in snapshot cab074cdb6880bd088a4a07ef30d4cbadaa305c6. Compared the solutions by problem label and the separate in-house list. No listed PC-14977 solution or checker.
+- 05:31:43–05:32:35. Checked the live statement, public issue search across states and adjacent PC-14976 and PC-14980. Compared the two pinned proofs at the level of their statements and methods. The first uses a different degeneracy and the second uses moderate equivalence.
+- 05:32:35–05:33:48. Inspected Ilyashenko, Kudryashov and Schurov, especially Sections 3.3, 3.5, 3.7, 4 and 5.2, and Goncharuk and Kudryashov, Sections 5.3 and 5.4. The indexing argument for homeomorphisms does not directly survive repeated visits to the same event under a continuous map.
+- 05:34:05. Investigated simultaneous interior and exterior connections on a single broken edge. One can vary the exterior exponent separately, keeping the double cycle. The number of scalar equations by itself gives no obstruction to a continuous map.
+- 05:37:31. Checked a dimension argument by extending compact boxes and then moving each new lower face inward. Only a succession of different portrait counts on adjacent parameter sets is needed. Opposite signs of one gap need not have distinct portraits.
+- 05:39:47. Checked the alternative edge choices against the directed graph, the Poincaré–Bendixson and Borsuk–Ulam statements and the issue form. Selected the edge on the two-saddle inner circuit to leave just the repelling loop and the nonmonodromic heart. A relative rotation away from the six connections and the double cycle handles possible accidental connections and periodic orbits.
+- 05:40:56–05:42:06. Compared later work on the two-saddle polycycle and other sphere bifurcations. Chose to give a direct two-section derivation of both thresholds, including the inverse sign on the exterior. Fixed the test dimension at seven by using disjoint balls in the test base.
+- 05:44:48–05:47:01. Wrote the proof. Checked the compact parameter interval for the two exponents, the first crossing of each marked position, transversality of the auxiliary rotation, capture on the two-cycle side and summability of the rescaled bumps.
+- 05:47:25–05:48:14. Repeated all-state searches for both identifier spellings. No matching issue appeared. Queried the OpenAlex citation list of DOI 10.1007/s00222-018-0793-1 and compared Dukov's sufficient condition for interior connections. These searches do not certify priority.
+- 05:48:50. Ran the standard-library route check with Python in no-bytecode mode. All 24 starts terminated in at most six visits. All six negative controls detected the intended cycles.
+- 05:50:57–05:51:19. Read the formulas back, specified a uniform bound for the logarithmic error and the rounding error, and checked the orientation in a saddle quadrant. Verified the headings and four declaration texts of the solution form. No platform checker applies.
+
+## Public checks
+
+- Compare the [fixed statement](https://raw.githubusercontent.com/OpenRSI-Foundation/OpenRSI-Physics/cab074cdb6880bd088a4a07ef30d4cbadaa305c6/commons/p/PC-014977/index.html) with the [live page](https://openrsi.foundation/openrsi-physics/commons/p/PC-014977/). The fixed catalogue uses integer 14977 in the founding collection and the label PC-14977 in the accepted-solution lookup. For issue searches use both PC-14977 and PC-014977 in titles, bodies and comments, without a state filter.
+- See [Section 7](proof.md#7-relation-to-earlier-work-and-scope) for the main sources and pinned comparisons. Additional scope checks included the [2020 presentation, last slides](https://people.tamu.edu/~natasha_goncharuk/2020_Nov18.pdf#page=41) and the abstracts on [additional numerical invariants](https://arxiv.org/abs/2511.03062), [PC-HC families](https://arxiv.org/abs/2605.12636) and [multiple numerical invariants](https://arxiv.org/abs/1808.07459).
+- Reproduce the finite audit with `python -B check.py`. Expected output is in [check_output.txt](check_output.txt). No numerical flow integration or symbolic computation is used to infer an exact connection.

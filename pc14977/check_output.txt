@@ -1,0 +1,5 @@
+Successor tables: 4
+Terminating routes: 24
+Maximum edge visits: 6 (bound 6)
+Negative controls with the predicted cycles: 6
+PASS (finite successor rule only)
