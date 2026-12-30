@@ -1,0 +1,11 @@
+Proposal lower coefficient in (33.468072850, 33.468072851)
+Proposal upper coefficient in (133.622758841, 133.622758842)
+Eight integer parameters, rank seven, both orientations checked
+Row 1: gain >= 0.000088062588, loss <= 0.000001008821, mean <= 0.934777342365
+Row 2: gain >= 0.000082498788, loss <= 0.000001948153, mean <= 0.934578900509
+lambda * cap = 0.9999997305075
+lambda * rho = 0.9999998374848
+9/log(lambda) in (133.43914, 133.43915)
+24 exact flux, lead-matching and reversal tests (no integration)
+Rejected 10 negative controls
+PASS: finite arithmetic and mode checks only
