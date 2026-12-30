@@ -1,0 +1,7 @@
+Cycle: pre-resistance 7, voltage increase 2, resistance loss 2, determinant ratio 8
+PASS: current balance, rank-one update, (3), determinant and both negative controls
+PASS: pendant insertion, source move and (7)
+PASS: normalized kernel, old-edge drift, first-crossing correction and link probability
+Two steps at beta = 11/2: expected range 40/17
+PASS: exact two-step identity and directed-edge negative control
+Finite checks passed. The asymptotic result requires proof.md.
