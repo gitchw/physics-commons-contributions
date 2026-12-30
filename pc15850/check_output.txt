@@ -1,6 +1,13 @@
-PASS exact norm nonzero on 1680 integer pairs
-PASS all rational bounds for |I| < 1/(200 epsilon)
-REJECT resonant frequency mutation
-REJECT unsafe radius mutation
-REJECT wrong twist sign mutation
-PASS all negative controls
+PASS integer norm sample 1680 and both repaired root bounds
+PASS positive-time harmonic orientation and 14 boundary crossings
+PASS radial action through E^8 and inverse composition through E^4
+PASS primitive and action through degree 16, determinant through degree 14
+PASS cut factorization and Cartesian Q,P jet term counts 36 36
+REJECT resonant radical -> frequency norm
+REJECT overstrong small-disc bound -> b estimate
+REJECT positive sine in positive time -> time orientation
+REJECT shifted boundary -> singular energy
+REJECT reversed twist -> known energy coefficients
+REJECT reversed rotation -> angular primitive
+REJECT incorrect s integration -> angular primitive
+PASS 7 mutation tests. These finite checks do not prove convergence.
