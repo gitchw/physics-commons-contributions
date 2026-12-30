@@ -1,0 +1,15 @@
+Python 3.13.9 SymPy 1.14.0
+PASS radial coefficient and damping removal
+REJECT wrong damping correction
+PASS cancellation and Weber expansion through first order
+PASS cubic pullback, including Schwarzian term
+REJECT reversed Schwarzian term
+PASS reflection, determinant and half-trace orientation
+REJECT omitted derivative reflection
+PASS leading fixed-degree mixed derivative 2/(sqrt(A)*s**2)
+REJECT reversed Gamma phase
+REJECT separable phase only
+PASS matching, normalized stationary term, pair sum: -7/10 -1/4 -1/12
+REJECT old cut at the new precision
+REJECT too many harmonics for the endpoint argument
+PASS all exact checks and seven negative controls
