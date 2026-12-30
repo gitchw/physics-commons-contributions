@@ -1,0 +1,14 @@
+J  floor(10^18 E2)   real zeros  south  exterior sign  northern zero
+21  243656942906446         13     12           none   (163,164)/1000
+22  243656705518012         14     12              +   (163,164)/1000
+23  243566794157344         14     13           none   (149,150)/1000
+24  243565580315373         15     13              -   (149,150)/1000
+25  243504554164038         15     14           none   (137,138)/1000
+Each real zero is double. Each count obeys J-k > 2m+4 with m=1.
+In every row E1 - E2 > 1/10^11. Primal-dual error < 1/10^41.
+8 negative tests passed
+21 243656942906446 243656942906446 0 < upper-lower < 1e-41
+22 243656705518012 243656705518012 0 < upper-lower < 1e-41
+23 243566794157344 243566794157344 0 < upper-lower < 1e-41
+24 243565580315373 243565580315373 0 < upper-lower < 1e-41
+25 243504554164038 243504554164038 0 < upper-lower < 1e-41
