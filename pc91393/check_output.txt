@@ -1,0 +1,6 @@
+Last visits: 40 exact identities OK
+Negative control: counting multiplicities gives 23 mismatches
+Stopped vertex: 41472 pointwise tests, 16 first steps, 256 averages OK
+Negative controls: full cluster instead of stopped 6192, missing initial subtraction 12, missing suffix correction 224 mismatches
+Boundary derivative: 110 inequalities OK, 106 strict
+PASS (finite checks only)
