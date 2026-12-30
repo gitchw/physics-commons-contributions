@@ -1,0 +1,11 @@
+PASS exact constants and radial moment bounds
+Eq. (11) left lower bound = 881/681648
+Eq. (11) right upper bound = 18203351/14243040000
+Certified positive difference = 2913342449/202265411040000
+PASS square completion identity and rational samples
+PASS finite checks of powers, thresholds and multiplicity
+PASS rejected invalid input - slice coefficient
+PASS rejected invalid input - separation
+PASS rejected invalid input - power comparison
+PASS rejected invalid input - strict count
+PASS auxiliary checks only. Analytic arguments require review.
