@@ -1,0 +1,8 @@
+Passed: exact arc variances, 10 denominators, 2 arcs each
+Passed: simultaneous gaps, including composite denominators
+Passed: equation (5), 15 cuts and 4 frequencies
+Passed: exponents -1/12 and -29/2 before logarithmic losses
+Rejected: odd-denominator coefficient at q=4
+Rejected: imprimitive grid at q=6
+Rejected: reversed spectral sign
+Finite checks only. No verification of infinite-time mixing.
