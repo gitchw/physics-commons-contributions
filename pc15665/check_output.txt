@@ -1,0 +1,4 @@
+symbol PASS | negative control rejected
+Cotton PASS | negative control rejected
+ball PASS | negative control rejected
+Scope: algebra only. The analytic theorem requires proof review.
