@@ -1,0 +1,7 @@
+Fixed counts, n=1..8 1 2 6 19 63 216 760 2725
+Checked distinct marked cuts 9747
+Checked tree partitions 18975
+Checked oriented joins 1232
+Checked chord and translation combinations 79632
+Negative controls passed for diagonals, symmetry, contacts and unequal cuts
+PASS: finite encoding checks only
