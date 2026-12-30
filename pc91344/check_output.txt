@@ -1,0 +1,7 @@
+mesh 2048 max k 4 denominator 1000000000000
+return contributions (lower numerators) 386294361113 79078973571 13267346429 2924457669 728865135
+return lower numerator 482294003917
+survival upper numerator 419298616095
+PASS: 20 exact boundary coefficient checks
+PASS: endpoint, toy check and five rejection tests
+PASS: random-speed survival < 21/50
