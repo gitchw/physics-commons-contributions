@@ -1,0 +1,22 @@
+degree-four difference verified through n=623; first gap 55
+at most four rows integer cases 290115
+  r=1 min_gap=140 at n=11 linear=4 pairs=3
+  r=2 min_gap=91 at n=11 linear=3 pairs=3
+  r=3 min_gap=66 at n=11 linear=2 pairs=3
+  r=4 min_gap=25 at n=11 linear=3 pairs=2
+  r=5 min_gap=10 at n=11 linear=2 pairs=2
+  r=6 min_gap=7 at n=11 linear=3 pairs=1
+degrees at most two integer cases 2480
+  r=1 min_gap=140 at n=11 linear=4 pairs=3
+  r=2 min_gap=91 at n=11 linear=3 pairs=3
+  r=3 min_gap=66 at n=11 linear=2 pairs=3
+  r=4 min_gap=11 at n=71 linear=5 pairs=31
+negative controls passed (omitted charge, unrestricted families, zero prices)
+at most four rows noninteger cases 921
+  r=1 min_gap=124 at n=11 linear=0 pairs=5
+  r=3 min_gap=58 at n=11 linear=0 pairs=4
+  r=5 min_gap=2 at n=11 linear=0 pairs=3
+degrees at most two noninteger cases 62
+  r=1 min_gap=124 at n=11 linear=0 pairs=5
+  r=3 min_gap=58 at n=11 linear=0 pairs=4
+PASS: finite inequalities only
