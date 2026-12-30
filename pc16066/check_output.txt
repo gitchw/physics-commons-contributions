@@ -1,0 +1,3 @@
+PASS: Taylor coefficients are strictly negative from n=3 onward
+PASS: interior Bo sample has V(q)<1 near zero and V(q)>1 at large q
+PASS: excluded Bo=1/3 and Fr=1 boundary tests are detected
