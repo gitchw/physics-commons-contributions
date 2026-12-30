@@ -1,0 +1,8 @@
+Bernstein floors 0 41/100 531165 123606 4122 227
+Bernstein floors 41/100 21/50 227 132 106 146
+Bernstein floors 21/50 1 146 2468 227686 187500
+PASS scalar comparison, deficit 1/1600, small-frequency and perimeter constants
+PASS tetrahedral graph radius 1/13000000
+PASS annular outlet G > 300 and B < 270
+PASS negative controls: doubled gain, short outlet, ties and axial zero modes
+Exact arithmetic only. No analytic theorem or spectrum is machine-certified.
