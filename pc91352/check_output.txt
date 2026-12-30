@@ -1,0 +1,5 @@
+Anchored independent placements checked: 168
+Stack choices checked: 30. Two-height grid fixtures: 8.
+Padding boundary cases: 81
+Negative tests rejected: 6.
+PASS: finite geometry only. No knot classification or asymptotic verdict.
