@@ -1,0 +1,6 @@
+Covers: pairs 2, two partitions on five sites 2.
+Negative: no two tags pass (2) for all four triple partitions.
+Two-step example: 8 choices, minimum 2, expectation 5/2, normalized energy 25/9.
+Negative: correlated transfer gives 1/4 < naive 7/16.
+Gap arithmetic: seven nondivisible cases and crossing constants.
+PASS (examples only, no official checker)
