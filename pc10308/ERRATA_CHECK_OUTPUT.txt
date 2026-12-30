@@ -1,2 +1,4 @@
-integral sech(r)^4: 4/3 PASS
-single-wall energy: 8*s^3/3 = ell^3/3 PASS
+PASS  wall profile, equipartition, cubic cost and half-cost rejection
+PASS  inverse rotation, both TWW flux factors and forward-rotation rejection
+PASS  ellipse radius, bisector integral and missing-side rejection
+PASS  complementary chords, sign control, angular means and loss constants

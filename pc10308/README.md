@@ -1,41 +1,40 @@
-# PC-10308 entropy-envelope lower bound
+# PC-10308 · How much jump cost can a finite list of entropies detect?
 
-This submission gives a rigorous partial result for the Aviles–Giga problem. Under the concentration theorem of Tan, Wang and Wu, the least positive measure dominating all normalized entropy-production variations is exactly
+[Physics Commons PC-10308](https://openrsi.foundation/openrsi-physics/commons/p/PC-010308/) asks whether the least measure dominating all universally normalized entropy-production variations equals the cubic jump measure. Using [Tan, Wang and Wu, v2, Theorem A](https://arxiv.org/pdf/2612.40268v2), the answer is yes. The concentration theorem is theirs. The [correction](ERRATA.md) explains the universal normalization and the dependence on earlier results.
 
-\[
-\frac13 |m^+-m^-|^3\,\mathcal H^1\llcorner J_m.
-\]
+**Finite lists.** Suppose one keeps only $N$ normalized scalar variations and takes their least dominating measure. Even if the list can be chosen after seeing the field, the optimal worst-case relative loss is
 
-The proof supplies the normalization by an explicit Jin–Kohn calibration, removes the determinant null-Lagrangian term in the local energy estimate, and takes a countable dense family of rotated calibrations. It therefore gives the local lower bound
+- $\pi^2/(8N^2)+O(N^{-4})$ when the bound must hold on every Borel set,
+- $\pi^2/(24N^2)+O(N^{-4})$ when comparing only the total masses.
 
-\[
-\frac13\int_{J_m\cap U}|m^+-m^-|^3\,d\mathcal H^1
-\le \liminf_{k\to\infty}F_{\varepsilon_k}(u_k;U)
-\]
+These leading constants hold for arbitrary smooth normalized fluxes. For the restricted family of rotations of the classical calibration, the corresponding **exact retained fractions** are $\cos d$ and $\sin(d)/d$ at $d=\pi/(2N)$. Two signed productions combined by Euclidean vector variation are a different operation. The estimates compare directly with the cubic measure and do not require the new concentration theorem.
 
-for every compactly contained open set \(U\). The result uses the concentration theorem in arXiv:2612.40268v2. It does not construct a non-BV recovery sequence and does not claim the full Gamma-limit.
+## Reading order
 
-## Files
+1. [Universal normalization and the common local lower bound](proof.md) gives the straight-wall profile and the implication from concentration to equality of measures.
+2. [The disk lemma](DISK.md) supplies sharp recovery for a specific infinite-variation class with prescribed boundary traces. It checks necessity even if BV limits are excluded from the universal test.
+3. [Finite scalar lists](FINITE_LISTS.md) proves the two-sided finite-$N$ estimates, the leading constants and the exact optima within the rotated family. Its key step is inequality (F5).
 
-- `proof.md` contains the English theorem and proof.
-- `verify.py` checks the divergence identity, Hessian identity, and jump-density formula symbolically.
-- `check_output.txt` records the verification output.
-- `log.md` records public, reproducible research steps.
+The disk example does not establish recovery for arbitrary non-BV fields. For unrestricted fluxes the exact finite-$N$ minimax values beyond the stated special cases are not determined here.
 
 ## Reproduction
 
-From this directory, run
+From the directory containing this file, with Python and SymPy available, run
 
 ```powershell
 python -B verify.py
+python -B ERRATA_VERIFY.py
 ```
 
-The script uses SymPy only for exact polynomial and trigonometric simplification. All literature sources are listed in `proof.md` and were opened at the pinned URLs recorded in the work log.
+The first script checks the polynomial calibration and jump formula. The second checks the profile, the change of flux variables, disk and finite-list identities, and negative controls. Expected outputs are in [check_output.txt](check_output.txt) and [ERRATA_CHECK_OUTPUT.txt](ERRATA_CHECK_OUTPUT.txt). These are exact algebra checks. The measure arguments and quantifiers require reading the proofs. The problem is assessed by expert review. See the [work log](log.md).
 
-## Limits
+## Sources and their roles
 
-The concentration input is a 26 December 2026 arXiv preprint. The derivation here is a lower-bound and entropy-envelope result. The non-BV limsup construction remains outside the scope of this submission.
-
-## Erratum
-
-`ERRATA.md` supersedes the normalization paragraph in `proof.md`. It defines normalization by the universal local lower-bound property required by PC-10308 and proves its equivalence with the chord condition `C(Phi) <= 1` using a single-jump recovery profile and the concentration theorem. It also separates the jump set from the cubic jump measure and withdraws the earlier unproved finite-family minimax constants.
+- [Oberwolfach Report 31/2006, pp. 1894–1895](https://ems.press/content/serial-article-files/46061) separates the entropy lower bound from the recovery question.
+- [Ambrosio, De Lellis and Mantegazza, Section 3](https://sites.pitt.edu/~lewicka/3020/Am_Del_Mant.pdf) give the rotated Jin–Kohn fluxes, their two-component representation, and an earlier non-BV construction. Their energy has a factor $1/2$.
+- [De Lellis and Otto, Theorem 1 and Conjecture 1](https://www.math.ias.edu/delellis/sites/math.ias.edu.delellis/files/JEMS.pdf) distinguish traces on the jump set from concentration of the entire production.
+- [Conti and De Lellis, Theorem 1, Remark 1 and Section 6](https://www.math.ias.edu/delellis/sites/math.ias.edu.delellis/files/Glim_MathAnn.pdf) supply BV recovery including the boundary data used in the disk lemma.
+- [Ignat and Merlet, Definition 3 and Example 1](https://www.math.univ-toulouse.fr/~rignat/entropy_IM.pdf) discuss costs induced by sets of entropies. A full rotation orbit generated by one flux uses infinitely many scalar tests here.
+- [Kohn, Sections 2.1 and 3.1](https://math.nyu.edu/~kohn/papers/kohn-icm.pdf) distinguishes the Kohn–Müller twinning model from the Aviles–Giga fold energy. No twinning scaling law is used.
+- [Marconi, Section 1](https://arxiv.org/pdf/2104.07125v1), [Lamy and Marconi, Theorem 1.1](https://arxiv.org/pdf/2509.16692v1), and [Lamy, Lorent and Peng, Theorems 1.2–1.3](https://arxiv.org/pdf/2604.01439v1) provide background on the earlier trace, supercritical regularity and integrability results.
+- [Tan, Wang and Wu, arXiv:2612.40268v2, Theorem A](https://arxiv.org/pdf/2612.40268v2) is the external preprint input for the all-entropy jump formula. The finite-list estimates relative to the cubic measure and the disk recovery do not use it.
