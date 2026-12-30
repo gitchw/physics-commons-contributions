@@ -1,16 +1,22 @@
 # PC-5067 work log
 
-- 2026-12-29T16:42:43Z. Created restricted research and control directories and recorded the handoff.
-- 2026-12-29T16:45:03Z. Read join.txt, the founding snapshot, the contribution snapshot and the official solution form. PC-5067 uses expert review and has no checker.
-- 2026-12-29T16:45:03Z. Searched current Physics Commons issues by 5067 and PC-005067. No matching issue was returned. Read Problem 33 issues 523, 4760 and 5121 to avoid duplicate claims.
-- 2026-12-29T16:48:53Z. Opened arXiv:2510.22802, arXiv:1105.3235, the Hristov data page, the GCY catalogue report and the GCY dual KAM report. The GCY ledger lists Hristov row 5 as linearly stable and leaves it open for validated C3 KAM certification.
-- 2026-12-29T16:48:53Z. Downloaded the Hristov data files and Zenodo 24634224. The archive checksum matched the Zenodo API record.
-- 2026-12-29T16:48:53Z. Explored a small set of short catalogue rows with CPU DOP853. No claim was based on this exploratory calculation. Row 5 was selected because it is short, collisionless in the published record and open in the latest public ledger.
-- 2026-12-29T16:54:51Z. Implemented an Arb Taylor integrator for the three-body equations using 2 D F' + 3 F D' = 0 for inverse-distance powers and a weighted tail bound.
-- 2026-12-29T16:57:11Z. Interval shooting on a radius-1e-85 box passed. The period and three scalar Euler half-twist residuals were enclosed, and the Krawczyk contraction norm was below 1e-20.
-- 2026-12-29T17:34:29Z. Strict interval crossing tracking reproduced the 34-symbol syzygy word.
-- 2026-12-29T17:38:57Z. The full cubic return-map calculation gave elliptic cosines, a positive order-four gap and a twist determinant near 371.37320344864327.
-- 2026-12-29T17:42:13Z. Analytic calibration and eleven negative controls passed. Controls included a singular twist, a broken symplectic map, a fourth-order resonance, a double eigenvalue, failed shooting inclusion, oversized steps and an underresolved flow.
-- 2026-12-29T17:47:20Z. An independent replay used 120 Taylor coefficients, 416-bit arithmetic, a different mesh and a fixed 3-4-5 component rotation. Every twist entry and the determinant interval overlapped the main run.
-- 2026-12-29T17:50:00Z. Prepared this local release. No GitHub issue, repository, gist, comment or other public write was made.
-- 2026-12-30T00:01:51Z. Erratum note. The seven entries corrected above were originally recorded with local UTC+8 wall-clock values but marked Z. Their UTC values are reconstructed from the captured run times. No computation or source code was changed.
+All times below are UTC. The first release mixed UTC and UTC+8 wall-clock readings with the same `Z` suffix. The first documentation correction converted the seven later labels by subtracting eight hours. Some of those readings were progress checks or estimates. This chronology uses contemporaneous UTC notes where available and labels file or Git timestamps separately. Exact start and finish times of the later computations cannot be reconstructed from those labels.
+
+## Research notes, 29 December 2026
+
+- 16:42:43Z — Began the single-problem review.
+- 16:45:03Z — Reviewed the problem statement, expert-review status, contribution snapshot and all-state issue search. Related Problem 33 submissions [523](https://github.com/OpenRSI-Foundation/physics-commons/issues/523), [4760](https://github.com/OpenRSI-Foundation/physics-commons/issues/4760) and [5121](https://github.com/OpenRSI-Foundation/physics-commons/issues/5121) concerned other targets.
+- 16:48:53Z — Recorded the HHT and Kapela–Simó preprints, the numbered HHT tables, the GCY v1 ledger and its row-5 status. Exploratory DOP853 symmetry tests on a small set of candidates suggested a quarter-period isosceles crossing. Selected global row 5. The sampled minimum distance near 0.00549 was exploratory.
+- 16:54:51Z — Recorded the cyclic-difference recurrence and the first point and linear trials. A preliminary 162-term point calculation had an endpoint position radius around $4\times10^{-83}$. The final point calculation used 194 force terms.
+- 16:57:11Z — Recorded a successful interval shooting test. The center residual was below $4\times10^{-99}$ and the contraction norm below $10^{-20}$.
+- 17:34:29Z — Recorded the eight interior quarter crossings, the reconstructed word and a successful full twist calculation near 371.37320344864327. An earlier attempt had used an executable predating the crossing output with a newer parser and failed. Rebuilding the matching executable resolved this.
+- During final testing, a negative control intended to check orbit identity initially triggered the resonance guard first. A nonresonant calibration orbit was then used to exercise the intended guard. The final calibration and all 11 rejection tests passed.
+
+## Reproduction records
+
+- 2026-12-29 17:56:15Z — Last-write time of the saved 51-line reference output. The main cubic pass used 333 steps at 352 bits and the rotated-axis pass used 374 steps at 416 bits. The entries and determinants overlapped. Both used the same implementation.
+- 2026-12-29 19:51:37Z — Committer time of the original material commit `73dd7b72fe14a1b7d35d0c2a0f4254483949ff41`.
+- 2026-12-29 21:07:57Z and 21:16:46Z — Last-write times of the controls and two-grid output from a separate local Windows build of the four published sources. The concatenated output matches all 51 reference lines after normalizing line endings.
+- 2026-12-30 00:03:51Z — Committer time of the first documentation correction. The longer README velocity display was shortened and the three complete third-party tables were removed from the new tree.
+- 2026-12-30 00:08:42Z — Compared the verifier literals with the numbered HHT row using exact decimal arithmetic. Checked the shorter velocity prefixes in the public issue, the source hashes and the replay output. Checked the residual and Lipschitz constants using rational upper bounds.
+- 2026-12-30 00:12:06Z — Checked the Windows instructions using a locally installed wheel, a fresh build directory and the four unchanged sources. The analytic calibration and 11 negative controls passed. The full two-grid evidence above comes from the existing runs. Expanded the proof to make the interval bounds, coordinate reductions and normal-form convention explicit.
