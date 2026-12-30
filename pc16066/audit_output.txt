@@ -1,0 +1,11 @@
+PASS Bernoulli boundary | rejected sign or term mutation
+PASS zero mode | rejected sign or term mutation
+PASS dispersion slope and signed mass | rejected sign or term mutation
+PASS trace cancellation | rejected sign or term mutation
+PASS weighted conjugacy with endpoint | rejected sign or term mutation
+PASS momentum flux across a tilted cut | rejected sign or term mutation
+PASS stationary force and quadratic term | rejected sign or term mutation
+PASS physical symplectic normalization | rejected sign or term mutation
+PASS bulk Legendre sign | rejected sign or term mutation
+PASS surface Legendre sign | rejected sign or term mutation
+Scope: exact local identities only. See Sections 5-7 for half-line tracking.
