@@ -1,0 +1,9 @@
+n=0  wiring only: four parallel sink edges and four grains lost
+n=1  recurrent=1344  full characters=1344  distinct codes=1344
+n=1  all 9 addition maps are permutations, stability and grain balance OK
+n=1  checked 3 columns  proposal eigenvalue=5/9  one-arm equations OK
+n=2  checked 5 columns  proposal eigenvalue=19/25  one-arm equations OK
+n=3  checked 7 columns  proposal eigenvalue=41/49  one-arm equations OK
+n=5  checked 11 columns  proposal eigenvalue=109/121  one-arm equations OK
+negative controls rejected: reversed or absent compensation, missing horizontal or vertical sink edge
+PASS (finite consistency checks only)
