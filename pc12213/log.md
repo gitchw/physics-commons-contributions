@@ -18,3 +18,4 @@ Open the six source links listed in README.md, then inspect proof.md. The local 
 Get-Content proof.md -Raw | Select-String 'regular-target subclass|Explicit obstruction|Periodization and persistence'
 Get-FileHash proof.md,README.md,log.md,check_output.txt -Algorithm SHA256
 ```
+- 2026-12-30T00:04:12.1025520Z. The release proof and README were updated in an ordinary working-tree change. The original commit remains the first parent and is not amended.

@@ -18,13 +18,15 @@ Then, for every sufficiently large conformal period T, there is an even T-period
 
 The linearization hypothesis is a real restriction. It is known on the small-amplitude branch constructed in Haziot–Wheeler, Theorem 7.1, and hence gives a rigorous subclass of PC-12213. The argument does not prove that every member of their global curve is regular.
 
+The parameter a is held fixed only in the pre-normalization strip problem. The physical periodic sequence is subsequently rescaled and Galilean shifted, so its final speed is allowed to vary and converges to c. A failure of the fixed-a equation at a singular target therefore does not rule out a variable-speed sequence allowed by PC-12213.
+
 ### Explicit obstruction to the unrestricted statement
 
 At a singular target, periodization alone does not force a zero of the nonlinear periodic problem. Lyapunov–Schmidt reduction gives a finite-dimensional equation p(z) = 0 for nearby solitary waves and a periodic equation p_T(z) = 0 with p_T − p → 0. The scalar model
 
     p(z) = z²,       p_T(z) = z² + exp(−T)
 
-has a zero at T = ∞ but no real zero for any finite T. This is a logical obstruction, not a counterexample to Euler. A proof of the full PC-12213 statement therefore needs an additional degree, sign, variational, or transversality argument at every singular target.
+has a zero at T = ∞ but no real zero for any finite T. This is a logical obstruction to a naive fixed-parameter implicit-function argument, not a counterexample to Euler. It does not imply that every singular Euler target needs a degree or a transversality calculation. A completion would need some separate persistence mechanism, which could instead use branch continuation, a degree, a variational argument, or another property of the Euler equations.
 
 ## 2. Exact Euler formulation in strip variables
 
@@ -32,7 +34,11 @@ Let Z = X + iY be the conformal map from S to the fluid domain, normalized by X(
 
     ℓ_T = ∫₀ᵀ Y_y(x, 1) dx.
 
-The map is locally injective when Y_y > 0. The relative velocity potential is −cX. Thus the relative velocity is tangent to the bed and free surface, incompressible and irrotational. Bernoulli’s identity, in units of d and c, gives
+Because the strip is convex and Re Z′ = X_x = Y_y > 0, the standard convex-domain univalence argument gives global injectivity, not only local injectivity. The relative velocity potential is −cd x, where x is the inverse strip coordinate and X is the physical horizontal coordinate. Hence, in physical coordinates,
+
+    ∇(−cd x) = −cd (Y_y, Y_x)/|Z′|².
+
+This vector is tangent to the bed and free surface, incompressible and irrotational. Bernoulli’s identity, in units of d and c, gives
 
     P = 1/2 + a(1 − Y) − 1/(2|Z′|²).
 
@@ -71,24 +77,32 @@ On unit strip patches, the Dirichlet condition at y = 0, the oblique condition a
 
 The constant depends only on coefficient bounds and the obliqueness margin. The same constant applies to periodic cylinders of period T ≥ 6 because the estimate is local.
 
-In a tail where (b, m) is close to (0, a), choose D(y) = ε + y − κy² > 0 with D′(1) − aD(1) > 0. For a small ν > 0, D(y) exp(±νx) are strict barriers for the interior and top operators. The maximum principle on finite rectangles, followed by sending the far endpoint to infinity, gives exponential tail bounds for solutions of
+The tail statement is used only for homogeneous equations or for data that are exponentially localized. In a tail where (b, m) is close to (0, a), linearize the top residual along the segment from the flat state to the target. The averaged coefficient remains in the same positive square-root chart and has the form v_y + b̄v_x − m̄v, with b̄ → 0 and m̄ → a. Choose D(y) = ε + y − κy² with ε = κ = (1 − a)/10. Then D > 0 and D′(1) − aD(1) > 0. For a sufficiently small ν > 0, D(y) exp(±νx) are strict barriers for the interior and top operators. The maximum principle on finite rectangles, followed by sending both far endpoints to infinity, gives exponential tail bounds for solutions of
 
     Δv = f,    Bv = g,    v = 0 on y = 0.
 
-Consequently the coefficients of A and every solution of its homogeneous equation in the vanishing-at-infinity space have exponentially small tails in local Hölder norms.
+Comparison is obtained after division by the positive strict supersolution. It does not require parity, integrability, or a prior decay assumption for the homogeneous flat problem. Local Schauder estimates then upgrade the C⁰ tail bound to the stated Hölder tail bound. Consequently the coefficients of A and every bounded homogeneous solution have exponentially small tails in local Hölder norms.
 
 For the limiting flat operator A₀v = (Δv, v_y − av), uniqueness follows from
 
     ∫S |∇v|² = a∫R |v(x, 1)|² dx
                 ≤ a∫S |v_y|² < ∫S |∇v|²,
 
-when a < 1. Standard oblique boundary regularity gives the decaying-space inverse on the line and the periodic inverse on each cylinder. A cutoff and local compactness argument transfers the estimates to the exponentially localized coefficients of A. Under the isomorphism assumption in the theorem, there is therefore a bound ||A⁻¹|| < ∞.
+when a < 1. Standard oblique boundary regularity gives the decaying-space inverse on the line and the periodic inverse on each cylinder. To make the Fredholm step explicit, set
+
+    B_θv = v_y + θb v_x − [a + θ(m − a)]v,    0 ≤ θ ≤ 1.
+
+The normal coefficient stays one and the tail limit stays v_y − av. Schauder estimates and the tail comparison give
+
+    ||v||X ≤ C( ||(Δv, B_θv)||Y + ||v||C⁰(core) ).
+
+On a cylinder, compact embedding on the fixed core makes A_θ = (Δ, B_θ) Fredholm. On the line, the same estimate and the tail comparison show that a normalized sequence with vanishing data either has a convergent core subsequence or, if its core supremum tends to zero, produces a bounded nonzero flat kernel after recentering in a tail. The latter is excluded by the flat comparison, while the former yields finite-dimensional kernel and closed range by the compact-core estimate. Thus the line operators are Fredholm as well. The index is constant in θ and equals zero at θ = 0, where the flat Dirichlet–Robin problem is invertible. Under the isomorphism assumption at θ = 1, this gives the bound ||A⁻¹|| < ∞.
 
 ## 4. Periodization and persistence
 
 Let
 
-    w_T(x, y) = Σ[n in Z] w(x + nT, y).                         (2)
+    w_T(x, y) = Σₙ∈Z w(x + nT, y).                              (2)
 
 The exponential tail estimate makes the sum and all derivatives through order three converge uniformly on a period cell. It is even, T-periodic, harmonic, and zero on the bed. On a fixed core |x| ≤ T/3, w_T − w and its derivatives are O(exp(−σT)). The same is true near every translated core. Substitution into the nonlinear top condition yields
 
@@ -98,7 +112,7 @@ Let A_T = D_w F_T(w_T, a) on the even periodic space. The uniform inverse estima
 
     ||v||X_T ≤ C ||A_Tv||Y_T                                  (4)
 
-holds for all large T. If (4) failed, choose T_j → ∞ and unit vectors v_j with A_Tj v_j → 0. The tail barriers prevent concentration in a flat region. Translating a point of nonvanishing size into a fixed core and using the local Schauder estimate gives a bounded nonzero solution of Av = 0 on the line, contradicting the isomorphism assumption. The remaining possibility is concentration in the flat tail, which contradicts the flat uniqueness estimate. This proves (4).
+holds for all large T. If (4) failed, choose T_j → ∞ and unit vectors v_j with A_Tj v_j → 0. If a point of nonvanishing size stays within bounded distance of a crest, keep the crest at the origin and use the local Schauder estimate. Evenness is preserved and the limit is a nonzero even solution of Av = 0, contradicting the isomorphism assumption. If the concentration drifts farther from every crest, recenter at that point. The coefficients converge to the flat operator and the limit is a bounded flat kernel, which is impossible by the two-ended comparison. This proves (4) without translating an even function and without assuming symmetry for the flat tail limit.
 
 The analytic implicit-function theorem on the periodic cylinder, applied to (3) and (4), gives a unique small correction r_T with
 
@@ -118,7 +132,7 @@ A Galilean transformation adds a constant horizontal velocity and the same const
 
 The result proves the requested long-period approximation for every regular target in the stated strip class. Haziot–Wheeler’s local small-amplitude curve has an invertible linearization (their Theorem 7.1(iii)), so it is included. Kozlov–Kuznetsov’s near-critical Corollary 2.3 is a separate, stronger classification result for their near-critical regime. The Haziot–Wheeler global continuation theorem gives a curve of large solitary waves, but it does not state that the fixed-speed linearization remains invertible at every point. Therefore the argument stops at the regular subclass and does not claim the full “every solitary wave” statement.
 
-The scalar z² + exp(−T) example above identifies exactly why compactness, global continuation, or an approximate periodic equation by itself cannot close the singular case. A complete solution must establish a nonzero local degree or another persistence mechanism at each singular solitary wave.
+The scalar z² + exp(−T) example identifies why compactness and a fixed-a approximate equation alone cannot close the singular case. Because the physical normalization permits a_T → a and c_T → c, this example does not exclude variable-speed long-period limits. No claim is made here that every singular solitary wave requires a degree or a transverse crossing.
 
 ## References opened
 
@@ -128,3 +142,4 @@ The scalar z² + exp(−T) example above identifies exactly why compactness, glo
 * Kozlov, Lokharu, Wheeler, “Nonexistence of Subcritical Solitary Waves”, Archive for Rational Mechanics and Analysis 241 (2021), 535–552, arXiv:2001.10447. https://arxiv.org/abs/2001.10447
 * Chen, Walsh, Wheeler, “Center Manifolds without a Phase Space for Quasilinear Problems in Elasticity, Biology, and Hydrodynamics”, arXiv:1907.04370. https://arxiv.org/abs/1907.04370
 * Amick and Toland, “On periodic water-waves and their convergence to solitary waves in the long-wave limit”, Philosophical Transactions of the Royal Society A 303 (1981), 633–669, DOI 10.1098/rsta.1981.0231. https://doi.org/10.1098/rsta.1981.0231
+* Ramadan and Walsh, “Compressible Steady Water Waves”, arXiv:2610.01883, Lemma 3.6. https://arxiv.org/abs/2610.01883. This source records a related generic nondegeneracy statement for an incompressible irrotational solitary-wave curve. It is cited for attribution only and is not used to extend the present theorem to singular or variable-speed targets.
