@@ -1,0 +1,6 @@
+PASS  degree-5 pullback and quartic half factor
+PASS  nonzero resonant angular exchange with shell commutation
+PASS  negative controls detect omitted correction, sign reversal and nonradial weight
+PASS  divisor exponents 84, 136 and sufficient shift 5v+799
+PASS  endpoint exponents 11/4, 31/12 and failure of strict gain at d=1/5
+PASS  collinear triad is resonant at g/kappa=2 and detuned at 3
