@@ -1,0 +1,17 @@
+PASS  exact symbolic identities and scalar margins
+PASS  equality theta=1.0 N = 3 all proper list sizes
+PASS  equality theta=0.75 N = 3 all proper list sizes
+PASS  equality theta=1.0 N = 5 all proper list sizes
+PASS  equality theta=0.75 N = 5 all proper list sizes
+PASS  mixed qubit N = 3 all proper list sizes
+PASS  mixed flat spectrum N = 4 all proper list sizes
+PASS  mixed two positive eigenvalues N = 4 all proper list sizes
+PASS  mixed unequal ranks N = 5 all proper list sizes
+PASS  orthogonal zero error N = 4 all proper list sizes
+N=3 k=2  simplex=2.488033871713  new=3.297923717411  prior=3.299659828522
+N=6 k=3  simplex=2.914213562373  new=3.211129355668  prior=3.223933281909
+N=8 k=7  simplex=1.832106781187  new=1.933979146372  prior=1.938909334240
+N=1000 k=2  simplex=3.995998998999  new=3.997999734250  prior=3.997999749875
+N=1000 k=999  simplex=1.064245553203  new=1.064308861159  prior=1.064308891900
+PASS  negative controls: root order, mass, optimal pair swap, reduced sharp bound
+PASS  supplementary checks only. The proofs are analytical.
