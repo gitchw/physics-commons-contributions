@@ -1,0 +1,16 @@
+Exact algebraic identities: 17
+Corrupted identities rejected: 5
+Scope: symbolic checks only. The variational argument requires review.
+Numerical orientation only, no certified rounding
+geometric threshold 0.103939788
+steps 1000, C* 0.692404755, A 2.344284934, D/2 0.106918293
+steps 2000, C* 0.692404755, A 2.344284909, D/2 0.106918296
+steps 4000, C* 0.692404755, A 2.344284904, D/2 0.106918297
+Zhang-Cui data, independent rational upper enclosures
+100 lambda <= 0.1039474363 J0 <= 0.7629007938 strict claims pass
+10 lambda <= 0.1040947041 J0 <= 0.7300883935 strict claims pass
+2 lambda <= 0.1047157972 J0 <= 0.7048953863 strict claims pass
+0.5 lambda <= 0.1057065071 J0 <= 0.6948155399 strict claims pass
+0 lambda <= 0.1068991923 J0 <= 0.6925046559 strict claims pass
+Invalid trial or enclosure inputs rejected: 7
+Scope: existing strict upper bounds only.
