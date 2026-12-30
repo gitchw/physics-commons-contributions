@@ -1,0 +1,6 @@
+PASS words 504 nontrivial sectors 27 marks 1755
+REJECT interval boundary or sign
+REJECT particle-hole conjugacy
+REJECT net height drift
+REJECT parallel transfers
+PASS local identities and four negative controls only
