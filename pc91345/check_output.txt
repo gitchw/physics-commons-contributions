@@ -1,0 +1,24 @@
+python -B tests.py
+direct polynomial integration vs packed products: PASS
+half-band substitutions including endpoints: PASS
+exact two-count law on [2,3]: PASS
+rejected: nonzero endpoint for a vanishing probability
+rejected: dropped symmetric split
+rejected: unreversed second triangle
+rejected: packing overflow
+sign controls (simple, double, nonreal, one bad coordinate): PASS
+
+python -B verify.py --smoke
+through s=8: residual coordinates=2556, half-band witnesses=12
+PASS all real 1 < s <= 8, D=70, scale=2^384, tolerance=2^-48
+
+python -B verify.py --gmp
+through s=8: residual coordinates=2556, half-band witnesses=12
+through s=16: residual coordinates=9940, half-band witnesses=84
+through s=24: residual coordinates=21868, half-band witnesses=220
+through s=32: residual coordinates=38340, half-band witnesses=420
+through s=40: residual coordinates=59356, half-band witnesses=684
+through s=48: residual coordinates=84916, half-band witnesses=1012
+through s=56: residual coordinates=115020, half-band witnesses=1404
+through s=64: residual coordinates=149668, half-band witnesses=1860
+PASS all real 1 < s <= 64, D=70, scale=2^384, tolerance=2^-48
