@@ -1,0 +1,8 @@
+PASS rational bounds at z <= 1/10000, epsilon = 3/4000
+PASS exact switch-count samples
+PASS floating-point angle, integral and response samples
+PASS negative control - peak and positive weights
+PASS negative control - concavity
+PASS negative control - correction capacity
+PASS negative control - jump orientation
+Supplementary checks only. See proof.md for the analytic argument.
