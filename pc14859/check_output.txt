@@ -1,0 +1,14 @@
+identities: 22
+positive rational margins: 17
+mutations rejected: 8
+  rejected: omitted angular potential
+  rejected: reversed curvature flux
+  rejected: bare energy in place of corrected energy
+  rejected: core matched at the linear threshold
+  rejected: front matched at the Lambert fold
+  rejected: flat pulse curvature
+  rejected: wall drift coefficient five
+  rejected: trace identified with the upper equilibrium
+B = -1/5: F(1/3,B) = -1/540 F(2/3,B) = 2/405
+example: a = 50/51 w^2 = 2500/2601 core = 18409/23409 front = 33409/23409 S = 100/153
+PASS: auxiliary exact algebra only
