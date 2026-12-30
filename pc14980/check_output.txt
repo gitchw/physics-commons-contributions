@@ -1,0 +1,8 @@
+q=1.25 height=8.03324131 predicted rise=0.78154406
+n     scaled signed rise    with label n+7
+   1000      0.7500024      0.7658629
+  10000      0.7805311      0.7821713
+ 100000      0.7812943      0.7814584
+1000000      0.7815233      0.7815397
+PASS: signs for a rigid translation and an extra full period
+PASS: model checks only, not a verification of the dynamical theorem
