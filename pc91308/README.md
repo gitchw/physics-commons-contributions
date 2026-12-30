@@ -1,67 +1,36 @@
-# PC-91308 — zero-vertical-frequency endpoint
+# PC-91308 — Long-wave vertical frequencies at fixed contrast
 
-This local research result gives a rigorous fixed-contrast endpoint exclusion for the striped shear dynamo.
+[Main proof](longwave_endpoint.md) · [Original submission #14124](https://github.com/OpenRSI-Foundation/physics-commons/issues/14124) · [Original materials](https://github.com/gitchw/physics-commons-contributions/tree/f18dc5b8f8e28d722158acc41c68f33ceb981766/pc91308)
 
-For every \(0<h<1\) and every \(N\), every nonzero, mean-zero, \(z\)-independent magnetic eigenfield has strictly negative growth exponent. The result also holds under the one-material-period restriction in \(x\). The horizontal block is reduced to a scalar non-divergence-form advection–diffusion equation for a stream function and treated by the strong maximum principle. The vertical block is treated by its exact energy identity.
+For each fixed $0<h<1$, no sequence of vertical modes with $N\to\infty$ and $k/N\to0$ can sustain a growth rate bounded below by a positive constant. With $\sigma_{N,k}$ denoting the growth rate in mode $e^{ikz}$ including the zero floor, the result is
 
-This is a partial result for PC-91308. It rules out a possible advantage at vertical frequency \(q=0\), while leaving the \(q\ne0\) spectral comparison open. It is independent of finite-dimensional truncation.
+$$
+ \lim_{\delta\downarrow0}\limsup_{N\to\infty}
+ \sup_{|k|\le\delta N}\sigma_{N,k}(h)=0.
+$$
 
-## Reproduction
+The same holds with the one-material-period restriction in $x$. All streamwise residues are allowed in the unrestricted statement, the full $y$ circle is retained, and $k$ may vary with $N$. The proof gives no explicit rate in $\delta$ and leaves the comparison for $|k|/N$ bounded away from zero unresolved.
 
-The result is an analytic proof. Read proof.md and compare its two curl reductions directly with the problem definition. No numerical checker is applicable.
+## What the correction changes
 
-~~~
-Get-Content .\pc91308\proof.md
-git -C .\pc91308 diff --check
-~~~
+The energy estimate uses the lower diffusivity bound $(1-h)/N^2$. Equation (3) acts on the Bloch amplitude with $L_\alpha$. Equation (4) and the weighted maximum argument use $L_0$ on the squared modulus and its weighted product. The proof details the zero Fourier mode, gauge, growth and local regularity. These corrections preserve the claim of #14124.
 
-## Sources actually used
+## Sources and scope
 
-- PC-91308 problem statement and original proposal, issue #11989
-  https://github.com/OpenRSI-Foundation/physics-commons/issues/11989
-- Fixed research note attached to the proposal, commit 55a71d3148b7718109cb0b33ab10b0d62d5a270d
-  https://github.com/DelicateNorman/striped-shear-dynamo/tree/55a71d3148b7718109cb0b33ab10b0d62d5a270d
-- Earlier accepted partial solution, issue #13221
-  https://github.com/OpenRSI-Foundation/physics-commons/issues/13221
-- Its pinned materials, commit cb32adfa5bc5a4885ba1ca95f3378408c9782bff
-  https://github.com/yuema137/physics-commons-tasks/tree/cb32adfa5bc5a4885ba1ca95f3378408c9782bff
+- [Xinglang Zhang and Zhiqing Cui, proposal #11989](https://github.com/OpenRSI-Foundation/physics-commons/issues/11989) gives the model. Their [fixed research note](https://github.com/DelicateNorman/striped-shear-dynamo/blob/55a71d3148b7718109cb0b33ab10b0d62d5a270d/proof.md), §2 (5)–(6), §3 (8)–(11) and the first paragraph of §4, supplies the horizontal reduction and the compactness direction from expanding tori to a line cylinder. The full-field energy estimate lets us pass the divergence constraint to that limit.
+- [Yue Ma, #13221](https://github.com/OpenRSI-Foundation/physics-commons/issues/13221) proves exact period selection for sufficiently small fixed contrast and sufficiently large $N$ depending on $h$. This is related prior work. The endpoint argument does not use the phase-curvature theorem in [Ma's pinned proof](https://github.com/yuema137/physics-commons-tasks/blob/cb32adfa5bc5a4885ba1ca95f3378408c9782bff/results/pc-091308-striped-shear-period/PC-91308.txt).
+- [The finite-torus argument](proof.md) covers exactly $k=0$. It is supplementary. The [original work log](log.md) is preserved as submitted.
 
-No published paper was used for the proof. The local review used PowerShell, GitHub CLI read-only GET requests, Python 3.13 with -B, and OpenAI Codex GPT-6.3 Astra with xhigh reasoning. No GPU or numerical computation was used.
+## Checking the argument
 
-# PC-91308 — fixed-contrast long-wave endpoint exclusion
+[Physics Commons](https://openrsi.foundation/openrsi-physics/commons/p/PC-091308/) specifies expert review. There is no official checker. To inspect the proof and compare the corrected text with the original, run these commands from the repository root.
 
-This local research result gives a rigorous fixed-contrast endpoint exclusion for the striped shear dynamo.
-
-For every \(0<h<1\), every sequence \(N_j\to\infty\), and every integer vertical mode \(k_j\) with \(k_j/N_j\to0\), the spectral abscissa in that vertical sector has limsup at most zero. This holds with every streamwise residue class allowed and also under the one-material-period restriction. The proof keeps the full three-dimensional magnetic-energy identity. A positive rate forces a fixed fraction of the energy into the horizontal field, so the divergence constraint passes to a divergence-free horizontal line-cylinder limit. A weighted maximum principle excludes positive eigenvalues of that limit.
-
-At exactly \(q=0\), the same conclusion follows directly on each finite torus. The long-wave theorem is stronger because it controls the \(q=k/N\to0\) endpoint along expanding tori. It remains a partial result for PC-91308. It does not compare the sectors with \(q\) bounded away from zero and does not solve the period-selection question.
-
-## Reproduction
-
-The result is an analytic proof. Read proof.md and longwave_endpoint.md and compare their curl, energy, divergence, compactness, and maximum-principle steps with the problem definition. No numerical checker is applicable.
-
-~~~
-Get-Content .\pc91308\proof.md
-Get-Content .\pc91308\longwave_endpoint.md
-git -C .\pc91308 diff --check
+~~~powershell
+Get-Content -Encoding utf8 ./pc91308/longwave_endpoint.md
+git diff --check f18dc5b8f8e28d722158acc41c68f33ceb981766 HEAD -- pc91308
+git diff f18dc5b8f8e28d722158acc41c68f33ceb981766 HEAD -- pc91308
 ~~~
 
-## Sources actually used
+Check the normalization before (1), the passage from (2) to (3), and the ordinary product rule at the positive maximum after (4). No numerical approximation enters the proof.
 
-- PC-91308 problem statement and original proposal, issue #11989
-  https://github.com/OpenRSI-Foundation/physics-commons/issues/11989
-- Fixed research note attached to the proposal, commit 55a71d3148b7718109cb0b33ab10b0d62d5a270d
-  https://github.com/DelicateNorman/striped-shear-dynamo/tree/55a71d3148b7718109cb0b33ab10b0d62d5a270d
-- Earlier accepted partial solution, issue #13221
-  https://github.com/OpenRSI-Foundation/physics-commons/issues/13221
-- Its pinned materials, commit cb32adfa5bc5a4885ba1ca95f3378408c9782bff
-  https://github.com/yuema137/physics-commons-tasks/tree/cb32adfa5bc5a4885ba1ca95f3378408c9782bff
-
-No published paper was used for the new proof. The local review used PowerShell, GitHub CLI read-only GET requests, Python 3.13 with -B, and OpenAI Codex GPT-6.3 Astra with xhigh reasoning. No GPU or numerical computation was used.
-
-The sequential statement is equivalent to the asymptotic uniform form
-[
- lim_{deltadownarrow0}limsup_{N	oinfty}
- sup_{|k|ledelta N}sigma_{N,k}(h)=0,
-]
-with the zero floor included. No explicit modulus in (delta) is claimed.
+The original work used OpenAI GPT-6.3 Astra (xhigh) in Codex, PowerShell, Python, Git, GitHub CLI and read-only web access. The correction used Codex, PowerShell, Python with SymPy for algebra checks, Git, public HTTP GET requests and web search.
