@@ -1,0 +1,8 @@
+PASS edge absence 2/3 populations 0..5, all reference columns
+PASS edge absence 3/4 populations 0..5, all reference columns
+REJECTED wrong exponential sign in (16)
+REJECTED omitted forbidden internal edges
+REJECTED reversed arrival shift
+REJECTED lost cancellation below zero
+REJECTED missing diagonal correction
+PASS finite identities only
