@@ -1,0 +1,29 @@
+> python -B verify.py
+PASS exact path enumeration: residual, cubic and marked strip
+PASS all finite winding counts by independent walk recurrence
+PASS winding swap sums n=4 at m=4,6,8,10: 0, 16896, 1172480, 42767360
+n=4, partial cost <= 990.735059 millionths
+n=5, partial cost <= 166.365047 millionths
+n=6, partial cost <= 24.215765 millionths
+n=7, partial cost <= 5.293730 millionths
+PASS orders 0..52, n=4 < 991, n=5 < 167, n=6..52 < 25 (millionths)
+PASS all omitted orders < 1e-7 millionths, even-winding charge < 1
+PASS rejected undersized L=16 budget
+PASS rejected unclosed commutator comparison
+PASS rejected zero interval divisor
+PASS rejected omitted axial winds
+PASS rejected trivial twists at L=8
+PASS rejected one wrong twist at L=16
+PASS rejected no wrap in R T^2 R at L=12
+PASS new estimate, defect coefficient >= 100 millionths for every n >= 4
+> python -B small.py
+PASS L=8, 63 nonzero momenta, all twists, trace >= 38011 millionths
+PASS checkerboard at optimal twists, doubled response rejected
+PASS L=12, 143 nonzero momenta, all twists, trace >= 33741 millionths
+PASS checkerboard at optimal twists, doubled response rejected
+> python -B audit_plane.py
+PASS Zhang (3.2), two branches and both endpoints
+PASS Zhang (3.4)-(3.5), slope bracket, area moments and four budgets
+> python -B audit_gram.py quarter-eight.json
+classes 2629 2629 disagreements 0
+PASS Zhang Eq. (3.6), 14 positive blocks, exact coefficient match
