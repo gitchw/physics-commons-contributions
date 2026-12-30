@@ -1,0 +1,28 @@
+$ python -B -I test_verify.py
+PASS polynomial identity, subdivision, Gram integral, weights
+REJECT shape
+REJECT boundary
+REJECT continuity
+REJECT integral budget
+REJECT residual budget
+REJECT gradient budget
+REJECT jump budget
+PASS negative tests
+$ python -B -I verify.py
+Each entry is floor(10^9 times the quantity).
+j integral residual derivative_jumps scale_jumps
+-2 223463490 231413 1713 16766
+-3 104544415 96232 673 12930
+-4 48090102 41552 277 11630
+-5 22166743 20776 122 11078
+-6 10295199 10379 55 10822
+-7 4823308 5228 28 10698
+-8 2278258 2641 14 10637
+-9 1083772 1340 7 10607
+-10 518618 3945 3 10592
+-11 249391 3385 1 10585
+-12 120408 2512 0 10581
+-13 58327 1181 0 10579
+-14 28332 305 0 10578
+total 417720370 420895 2900 148090
+PASS 0.705 < C < 0.709
