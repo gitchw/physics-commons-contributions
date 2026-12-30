@@ -1,0 +1,6 @@
+Exact three-site derivative identities and total mass passed (8192 states).
+t=1/10  27.6157 < lambda_c < 28.7816  comparison p_b < 0.513678
+t=1/100  277.4054 < lambda_c < 277.9932  comparison p_b < 0.500731
+t=1/1000  2772.7593 < lambda_c < 2773.2859  comparison p_b < 0.500066
+Negative tests passed for missing direction factor, tighter density and smaller bond parameter.
+Checks cover the toy identities and displayed enclosures only.
