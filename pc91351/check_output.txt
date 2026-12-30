@@ -1,0 +1,8 @@
+PASS rational constants and induction bases
+PASS rectangle: 119 switches, 15 envelopes; max switch W/P = 6325/6354 at n=3, m=2
+PASS triangles: 817 cases below 249/250; worst half=True, n=3, p=1, B=13
+PASS diagnostic: 324 reflection orbits, six distinct frequencies each
+PASS negative controls: dropped row, dropped second line, eight terms, uncorrected square
+PASS all finite proof checks (not an official checker)
+PASS sorted square/rectangle levels: 3217, including 163 with a distinct nearby level
+PASS sorted triangular levels: 759 full, 735 half
