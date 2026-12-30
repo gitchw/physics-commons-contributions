@@ -1,0 +1,12 @@
+PASS magnetic translation x | negative control rejected
+PASS magnetic translation y | negative control rejected
+PASS unit curvature | negative control rejected
+PASS exterior evaluation (15) | negative control rejected
+PASS adjoint normalization | negative control rejected
+PASS backward correction | negative control rejected
+PASS trial exponent | negative control rejected
+PASS cone mass | negative control rejected
+PASS layer integral | negative control rejected
+PASS shifted grid | negative control rejected
+10 exact identities and 10 negative controls passed.
+Scope: algebra and scalar integrals only. The analytic proofs require review.
