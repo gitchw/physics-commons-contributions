@@ -1,0 +1,7 @@
+PASS b=0, odd input=False, a=8/17, k=-6/17, q0[4]=-188/250563, q0[5]=0, both reflection defects vanish through degree 8
+PASS b=0, odd input=True, a=8/17, k=-6/17, q0[4]=225431813/2160855312, q0[5]=456499421325/1885706402272, both reflection defects vanish through degree 8
+PASS b=4/5, odd input=True, a=-28/53, k=-54/53, q0[4]=77290325093/204142524432, q0[5]=2173790393240625/555403761471328, both reflection defects vanish through degree 8
+PASS b=5, odd input=True, a=77/23, k=36/23, q0[4]=35188877809/57920370816, q0[5]=23752492521075/547077209147392, both reflection defects vanish through degree 8
+REJECT missing rotation at physical reflection
+REJECT lost alternating sector at physical reflection
+REJECT lost transport at physical reflection
