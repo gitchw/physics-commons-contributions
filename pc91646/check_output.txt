@@ -1,0 +1,14 @@
+unbounded geometric n=1, p=1/9, u=3/4: corr=100019/407960
+unbounded geometric n=1, p=1/2, u=3/4: corr=137/560
+unbounded geometric n=1, p=8/9, u=3/4: corr=133801/543088
+capped fair binary n=2: 512 fields, 344 with ties, 262144 pairs, D_total(3/4)=3781267/4194304
+binary half-open score: D(3/4)=2732691/4194304, (4) holds at all 9 sites
+negative control: counting the origin in (4) gives 0 >= 5/64 (false)
+negative control: independent covariance 0, mean selected overlap 7373/2048
+negative control: P(W>=2,W'>=2) site=7/64, bit=25/256
+stationary local map: 512 triples, inverse and mass verified
+capped geometric n=2: 19683 bases, two-copy covariance and (37) pass
+negative control: inconsistent ties can disagree between meetings
+uncapped geometric p=1/2, u=1, K=0: unscored origin D_o=0, raw RHS=1/32 (false)
+integrated comparison kernel: exact checks at 20 parameter pairs
+PASS: finite identities and controls only. No asymptotic certification.
