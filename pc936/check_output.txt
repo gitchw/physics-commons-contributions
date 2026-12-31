@@ -1,0 +1,20 @@
+PASS drift and derivatives | 52 partitions, 5 densities, full merger and linear voter
+REJECT ignoring repeated labels in a pivotal difference
+PASS energy and quadratic variation | all 16 configurations, two absorbing
+REJECT dropping the generator remainder | mismatches 14
+PASS one-mark identity | 64 direct root sums vs shifted endpoint sums
+REJECT reversing the endpoint shift | mismatches 64
+PASS independent continuation and OR gain | 32 cases including consensus
+REJECT merging independent continuations after a cut
+PASS power budgets | d = 3, 4, 7, 30
+REJECT d = 2 noise budget and time exponent 1/10 in estimate (7)
+PASS Poisson second moments | zero tilt and two nonzero tilts
+REJECT using rate instead of inverse rate for the squared tilt
+PASS stability derivative | endpoint, middle and stable root, two test vectors
+REJECT treating the middle constant as stable
+PASS positive kernel, iteration and mixture | pure, biased and equal weights
+REJECT inferring contraction from a fixed signed vector, or using q = 1
+PASS two-step voter martingale | all paths from each initial configuration
+PASS space-time covariance | 180 forward laws vs backward pair probabilities
+REJECT omitting the meeting correction | mismatches 124
+Finite diagnostics only. The infinite-volume proof requires expert review.
