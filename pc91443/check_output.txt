@@ -1,0 +1,8 @@
+Passed: strips, tails, grouping, frequency partition, scale weights, phases and spikes
+Rejected: missing left translation
+Rejected: oversized smoothing support
+Rejected: undersized cutoff in (7)
+Rejected: double-counted group boundary
+Rejected: wrong telescoping factor
+Rejected: uncontrolled low band
+PASS: finite identities only. The analytic estimates require proof review.
