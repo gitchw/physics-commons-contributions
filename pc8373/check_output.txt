@@ -1,0 +1,18 @@
+Q anchors largest_period scaled_limit_cap scaled_window_cap
+2 2 2 9.000 84.375
+3 16 9 6.500 163.444
+5 42 17 7.342 162.640
+8 104 31 8.145 164.524
+16 454 80 8.291 179.457
+32 1900 214 8.516 191.810
+64 7988 576 8.571 204.838
+100 19920 1100 8.630 212.640
+REJECT partition gap or overlap
+REJECT nonadjacent fractions
+PASS phase-averaged crossing identities 387
+REJECT capping crossings at one
+PASS exact ordered-array block couplings 2658
+PASS complement disk constants
+REJECT dropping order in (9)
+REJECT accelerating segment as minimizing
+PASS finite diagnostics only
