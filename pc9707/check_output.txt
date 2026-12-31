@@ -1,0 +1,17 @@
+PASS (1),(3) exact coupled pulses s=0,2/7 m=1,2,5 and zero state
+REJECT sign flip, frozen time evaluation, one kick per whole iterate
+PASS (4) moving symplectic plane s=0,2/5 x=0,3
+REJECT uncorrected parametrization and its tangential velocity
+PASS (9) RK4 n=160 max errors <1e-9 for zero and two positive windows
+REJECT missing pullback by the starting return (errors >1e-4)
+PASS (10) exact conjugations d=1,2,7 with zero and nonzero pulse
+REJECT reversed chronological order
+PASS torus periods, flux correction, anchor sign for zero and nonzero strips
+REJECT fiber-area multiplication, changed denominator and wrong anchor sign
+PASS (2),(5)-(8) degree search, synthetic cyclic drops and equality boundary
+REJECT treating equal packing and gap bounds as a contradiction
+PASS (11) grid and exact irrational rotation hits n=5,17,41
+REJECT insufficient third-power domination and reversed bump direction
+PASS closed support, stationary positive maximum, interior step of cycle
+REJECT testing support only at the q-spaced points or only where force acts
+All model checks passed. No official checker or formal proof verification.
