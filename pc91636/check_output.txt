@@ -1,0 +1,17 @@
+PASS normalized J2 > 0 on [0,4.62] (256 cells), J1 and J0 signs
+PASS determinant brackets a in (3.19622061658,3.19622061659)
+                          b in (4.61089987904,4.61089987905)
+PASS disk frequency ratio (2.08112366,2.08112367)
+PASS disk eigenvalue ratio (4.33107569,4.33107570)
+PASS 4G in (6.3471321,6.3471323), C2 in (-0.05627,-0.05626)
+PASS R_disk/2 > 1/(1-1/R_disk) for the infinite tail
+PASS mode one interval contains zero and lies in (-1e-6,1e-6)
+PASS beam tests (12,504), (44,3960), bound at 9 in (4.2239,4.224)
+PASS ellipse junction u=1/5 and transverse beam comparison
+PASS odd sine sum with tail, square > 1279, rectangle R < 4.32
+PASS negative: reuse the sine estimate at c=8 -> insufficient sum bound
+PASS negative: shifted root bracket -> wrong determinant signs
+PASS negative: resonant unregularized D -> divisor contains zero
+PASS negative: use frequency for eigenvalue ratio -> wrong ratio
+PASS negative: same rectangle estimate at aspect 8 -> insufficient trial bound
+Scalar checks only. The analytic estimates require expert review.
