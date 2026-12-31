@@ -1,0 +1,16 @@
+PASS polar geometry: 9 shadow tests, 2 Jacobi and Wronskian tests
+REJECT reversed curvature difference
+PASS return model: 16 exact moment and alternating-block comparisons
+REJECT exact factorization across a finite correlated gap
+PASS finite operators: 12 expectations, 2 Hilbert-Schmidt checks
+REJECT commutator cancellation for a superposition of different energies
+PASS shell: 24 lines including zero width, tangencies and misses
+REJECT bound 4*delta for a tangent ray
+PASS disk: 9 chord quadratures, 3 convolution checks, zero and sign
+PASS flat controls: 512 ball averages, 4 even moments, 3 peak tests
+REJECT unsigned multiplier, wrong wavelength convention, fixed L2 as a sup test
+PASS scales: 15 radius cases, 3 moving-center arrays
+REJECT endpoint substitution and swapping density with center supremum
+PASS Fubini: 30 weighted balls and 3 scale-order cases
+REJECT using a coarser radius as a finer averaging scale
+PASS finite checks only. No official checker or verification of limiting theorems.
