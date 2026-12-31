@@ -1,0 +1,24 @@
+PC-91639 | local numerical tests (max entry < 2e-10) and exact budget
+PASS forward inverse and catalyst return, 35 gates, both basis columns
+REJECT omitted phase flip in the inverse circuit
+PASS Haar quadrature vs tensor powers, K=1..7, 42 one-gate blocks
+REJECT adjoint in place of the forward gate
+PASS n=1, K=1, orders=1, matrix units=4
+PASS n=2, K=2, orders=2, matrix units=16
+PASS n=3, K=3, orders=6, matrix units=144
+REJECT omitted amplitude scaling at n=3
+REJECT leaked order bit despite unchanged diagonal control blocks
+PASS comparison to phased U(2) target on every n=3 matrix unit
+PASS n=2 explicit preparations, forward-only inverse updates and U(2) channel
+PASS rational cutoff n=4096, K=169, calls=6213632, word bound=8390656
+REJECT K=168 at n=4096 by rational cosine upper bound
+PASS optimized Haar overlaps, 49 mixed pairs and 6 saturating sine pairs
+REJECT replacing k+2 by k+1 in the single-label ceiling
+PASS sharp rotation thresholds r=1..7 and 168 phased sequences below threshold
+REJECT exact success at 96 percent of each threshold angle
+PASS exact Laurent degrees of 9 joint tests, including a constant input ray
+REJECT charging a zero-angle phase as a nontrivial phase
+PASS n=4096 lengths 168 x 931 and 169 x 3165, H=691293
+PASS exact forward totals, balanced 6205253 vs prior formula 12435456
+REJECT H=691292 via rational upper bound on best balanced product
+PASS | supplemental checks only
