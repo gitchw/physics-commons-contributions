@@ -1,0 +1,15 @@
+integer optimizations: 999; rational bound cases: 15200
+circle concatenations: 100
+N=8 k=12 H=16 J=655; negative at H and positive at J
+N=8 k=12 H=32 J=1310; negative at H and positive at J
+N=16 k=24 H=32 J=1824; negative at H and positive at J
+N=16 k=24 H=64 J=3648; negative at H and positive at J
+N=32 k=48 H=64 J=5140; negative at H and positive at J
+N=32 k=48 H=128 J=10280; negative at H and positive at J
+negative control rejected: block count
+negative control rejected: outside open rotation interval
+negative control rejected: outside open rotation interval
+negative control rejected: transition budget
+negative control rejected: periodic boundary
+negative control rejected: Hessian off-diagonal
+PASS: supplementary checks only; no official checker
