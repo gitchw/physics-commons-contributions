@@ -1,0 +1,17 @@
+PASS wave Hs, sup, integrated kernel -13/12 -13/20 -11/12
+PASS normalized margins 1/6 1/12 1/60
+REJECT axial endpoint embedding
+REJECT isotropic sup estimate closes the same restart
+REJECT replace axial derivative control by full H1 cost
+PASS horizontal L1, L2, sup 1/4 0 -23/20
+PASS axial L1, L2, sup 5/4 1 -3/20
+PASS horizontal and axial smoothing powers 31/100 11/20
+REJECT missing ds Jacobian still gives small transverse L1
+REJECT endpoint L4 time for the Stokes kernel
+PASS polynomial roll div=0, no-slip factor, nonzero lift-up, Laplacian
+REJECT single wall factor stream function gives no slip
+PASS coefficient of fundamental cosine in transverse curl at (1/4,1/4) 35/64
+REJECT high-pass data alone preserve an axial gap
+PASS budget and square-completion cases 33
+REJECT size r in both orthogonal sectors is in the ball
+PASS selected analytic identities only. No official checker or PDE certification.
