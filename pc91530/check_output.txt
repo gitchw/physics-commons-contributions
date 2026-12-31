@@ -1,0 +1,14 @@
+$ python -B check.py
+Grid denominator 1180591620717411303424
+Window -11 22
+Tree nodes, empty leaves, retained leaves 1515 441 317
+Counts by coarse box 56 74 101 86
+Padded area sum 27348650715417190721896552482001991/1393796574908163946345982392040522594123776 < 2/100000000
+Excluded return lags 1 through 22
+Minimum certified impulse bound 1350824836335738309545706/1180591620717411303424 > 1144
+Negative controls passed 5
+PASS (local mathematical certificate)
+$ python -B audit.py
+Alternative interval primitives matched the tree and totals
+Original-coordinate Jacobian products and lag checks passed 317
+PASS (arithmetic cross-check with shared traversal)
