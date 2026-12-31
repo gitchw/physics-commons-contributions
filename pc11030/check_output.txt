@@ -1,0 +1,13 @@
+PASS wave map, transport, currents, I, G, constraints, orbit expansion: 27 rational jets
+PASS 81 signed velocities, including 0 and both Taub signs
+PASS cubic example: minimum exponents -4/21 and -3/13
+PASS seven profile samples and three exact pole-tail samples
+PASS strict matrix bootstrap margins
+REJECT reversed commutator
+REJECT missing Ernst exchange
+REJECT opposite expansion sign
+REJECT false spike counted
+REJECT linear zero in cubic profile
+REJECT dropping zero-endpoint term
+REJECT nonzero nilpotent limit
+Local algebra tests only. The analytic and measure arguments are in proof.md.
