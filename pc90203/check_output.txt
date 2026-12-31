@@ -1,0 +1,14 @@
+PASS      angular moments and polynomial identities, weights 3/5 and 2/5
+REJECTED  replace degree-three Hardy weight by degree one
+REJECTED  identify ordered and unordered interactions
+PASS      regional constants and endpoint absorption
+REJECTED  drop the local mass error for a linear function
+PASS      projection, geometry and 420 collinear configurations
+REJECTED  enlarge isolated balls to D/4 and keep all long differences
+PASS      feedback 16/25 and S <= 10^17 L
+PASS      delta = 10^-30 gives net coefficient >= 10^-18
+REJECTED  use volume alone with the same majorant
+REJECTED  absorb with scale ratio 40 using the stated bounds
+REJECTED  extend this arithmetic estimate to delta = 10^-28
+REJECTED  infer the fourth-order case from these constants
+Finite checks only. The analytic argument requires expert review.
