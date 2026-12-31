@@ -1,0 +1,38 @@
+# PC-11048 · Marked global minima at negative Schwarzschild data
+
+[Official problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-011048/) · [Proof](proof.md) · [Methods log](log.md) · [Local checks](check_output.txt)
+
+**Partial result.** Take any strictly mean-convex embedded sphere enclosing the singular end of the spatial Schwarzschild metric of mass −2a < 0. Prescribe its exact metric and mean curvature with a fixed marking. This includes nonround spheres with nonconstant H. The reference exterior is smooth, complete up to its boundary, scalar flat and free of closed minimal immersions. Its ADM mass −2a is the **unique global minimum up to marked isometry** against all smooth connected one-ended AF competitors with nonnegative integrable scalar curvature in which every connected closed embedded two-sided surface of positive Euler characteristic separates. This covers the standard exterior of a ball and, in the orientable case, only requires that every embedded sphere separate. Decay is O₂(r^(−q)) for q > 1/2. No area or horizon rule is needed for the comparison.
+
+**Scope of the topology condition.** The card does not explicitly fix exterior topology. For arbitrary topology we prove a quantitative bound with an Euler characteristic term. A distinct competitor at or below the reference mass would force regular harmonic levels of total Euler characteristic above two on a positive measure set. We also show that even a tie without a marked isometry would give a strict counterexample to the smooth single regular zero area singularity mass inequality with harmonically flat end. We leave that inequality conditional in the remaining topologies. No general classification, positive-mass theorem for these data, or result for a nonnegative-scalar-curvature compact fill-in is claimed.
+
+## What gives the comparison
+
+We attach the model interior only for analysis. A harmonic conformal change turns the mass difference into the mass of a regular AF metric whose capacitary potential has prescribed constant inner flux density. The joining surface may have a jump in its second fundamental form. We pass a weighted level-set inequality across this seam and use the vanishing square terms to obtain a global radial coordinate. The marked seam is recovered from the known annulus. A second argument varies the regular resolution, detects any mismatch of the second fundamental forms, and reduces the remaining question to a strict smooth inequality violation.
+
+For a concrete nonround example use isotropic radius ρ > 1, metric (1−1/ρ)⁴δ and the Euclidean sphere of radius 4 centered at (2,0,0). Its nearest and farthest poles have different mean curvatures. The marked minimum in the topology class above is −2.
+
+## Reproduce the local checks
+
+From this directory with Python 3.13, using only the standard library, run
+
+    python -B -I -S verify.py
+
+Compare stdout with [check_output.txt](check_output.txt). The script checks a Cartesian connection and Ricci tensor, the coordinate ADM flux, mean curvature by divergence, a radial integral with nonzero square terms, the singular mass variation, slow coordinate changes, the warped Laplacian in the analyticity step, Euler signs and a smoothed seam. It includes deliberately invalid cases. These tests cover only identities and examples. Expert review is required and the card provides no checker.
+
+## Sources and prior work
+
+- [Anderson (2019), §1, (1.3)](https://arxiv.org/pdf/1903.03822) and [Anderson, §1](https://arxiv.org/pdf/2308.01202) give the minimization and static questions. [Anderson–Jauregui, pp. 1–3](https://arxiv.org/pdf/1611.08755) fix the standard exterior topology. Their [author-hosted version](https://www.math.stonybrook.edu/~anderson/bmass.pdf) also treats immersed data. The present spheres are embedded.
+- [An–Huang, Theorem 3](https://arxiv.org/pdf/2609.28101) give a local result under stability hypotheses. [Wiygul](https://arxiv.org/pdf/2110.12771) and [Miao–Piubello](https://arxiv.org/pdf/2303.13633) study estimates. Neither local stability nor an upper bound supplies the global comparison here.
+- [Miao, (2.1), (3.4)–(3.16), Remark 3.2, §7](https://arxiv.org/pdf/2207.03467) supplies the smooth level-set framework. On simple topology his Theorems 7.2 and 7.4 already give m ≥ m_H for a smooth boundary of negative Hawking mass at the stated paper regularity, by using the upper capacity bound with a negative coefficient. Thus the centered round calculation alone is not claimed as new. See also [Miao, Remark 2.3 and Proposition 2.4](https://link.springer.com/article/10.1007/s12220-024-01686-7).
+- [Robbins, §§2 and 4](https://arxiv.org/pdf/1008.1781), [Bray–Jauregui, §5](https://arxiv.org/pdf/0909.0522) and [Huisken–Ilmanen, §§4–7](https://pure.mpg.de/rest/items/item_152169/component/file_152168/content) motivate the separate singularity reduction and the topology qualification. [DeTurck–Kazdan, Theorem 5.2](https://www.numdam.org/item/10.24033/asens.1405.pdf) gives Einstein analyticity. [Lee–LeFloch, Theorem 1.1](https://arxiv.org/pdf/1408.4431) explains the fill-in restriction.
+
+### Adjacent Physics Commons submissions checked for overlap
+
+No result below is used as a lemma.
+
+- [#11458](https://github.com/OpenRSI-Foundation/physics-commons/issues/11458) treats [Schwarzschild stability and local minimization](https://raw.githubusercontent.com/TianyuCodings/physics-commons-solutions/8ca3fa0acf3929e4f2a3f9aca6063a2759c62c2a/PC-000024/README.md). Our comparison does not require closeness of the competing metrics.
+- [#2882](https://github.com/OpenRSI-Foundation/physics-commons/issues/2882) gives a [positive-mass replacement](https://raw.githubusercontent.com/bochencs/pc11052-schwarzschild-bartnik-mass-exterior-no-horizon/0c61c1243798d3aaa396349573ea01ea52c70c9e/PROOF.md). [#5950](https://github.com/OpenRSI-Foundation/physics-commons/issues/5950) proves [strict positivity for sub-Euclidean round data with its horizon conventions](https://raw.githubusercontent.com/wwwbxy123/physics-commons-solutions/417c16833b34a75fd78a4d7aceecd4ede7b9a8d2/pc-6431/proof.md). The negative reference sign here is essential.
+- [#13401](https://github.com/OpenRSI-Foundation/physics-commons/issues/13401) distinguishes [area and horizon rules for Euclidean data](https://raw.githubusercontent.com/QingyunQian/OpenProblemHunter/2b9a9042457375e2f64afb37547942fa47b9ab8b/problems/gravitation/PC-008410-enclosing-area/proof.md). [#16152](https://github.com/OpenRSI-Foundation/physics-commons/issues/16152) concerns [nonattainment at self-contact](https://raw.githubusercontent.com/gitchw/physics-commons-contributions/fdce310881296d17e402fec4fd414bded7f40243/pc6437/proof.md).
+- [#16188](https://github.com/OpenRSI-Foundation/physics-commons/issues/16188) concerns [generic conditional uniqueness for the spacetime infimum](https://raw.githubusercontent.com/gitchw/physics-commons-contributions/6a1052577d2b40441e4414b76183fd0c0ff22ef4/pc14125/proof.md). Here the data are explicit and we prove attainment and marked uniqueness together in the stated class.
+- [#2381](https://github.com/OpenRSI-Foundation/physics-commons/issues/2381) gives a [small-mean-curvature obstruction to static extension](https://raw.githubusercontent.com/bochencs/pc2449-static-vacuum-extension-curvature-gap/c11b574a2dd0beb5978c340bddd5860021061b6a/README.md). [#13184](https://github.com/OpenRSI-Foundation/physics-commons/issues/13184) discusses [a limit criterion for static solutions](https://raw.githubusercontent.com/QingyunQian/OpenProblemHunter/41cbb8641840c6ac0a4cc86b1d3098e04183c8f8/problems/gravitation/PC-011047-marked-distance-test/proof.md). Our result compares ADM masses over the nonlinear competitor class.

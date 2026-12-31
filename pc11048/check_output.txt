@@ -1,0 +1,9 @@
+PASS 15 Cartesian static/scalar tests and 3 extrapolated ADM fluxes
+PASS 164 divergence samples including centered and near-contact data
+PASS 5 weighted mass integrals including a signed-curvature control
+PASS 3 first variations of the nonlinear singular mass
+PASS 9 rational slow-coordinate end tests and 3 graph-displacement controls
+PASS 4 warped Laplacians via volume divergence, 3 wrong-power rejections and 1 stationary control
+PASS 5 Euler controls, 3 independent kernel integrals, 6 corner tests
+PASS negative controls: ADM sign, CMC, contact, scalar sign, factors, topology, H jump
+Local checks only. No official checker or machine proof.
