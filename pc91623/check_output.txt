@@ -1,0 +1,9 @@
+scalar CT in [0.00180456719320, 0.00180456719321]
+scalar F0 (quoted calibration) in [0.00574299136164, 0.00574299136165]
+scalar CT/F0 in [0.31422077443081, 0.31422077443082]
+PASS: wrong CT factor, missing half in MI, reversed F0 sign excluded
+PASS: transverse derivative 15 and leading coefficient 135/64 in units of c
+PASS: determinant cycle polynomials for orders 1..8
+PASS: negative norms at multiplicities 1/2, 3/2, ..., 13/2
+PASS: finite sign analogy rejects equality of joint and independent invariants
+Local arithmetic and finite examples only. No official checker.
