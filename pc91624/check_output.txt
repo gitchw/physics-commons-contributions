@@ -1,0 +1,8 @@
+PASS integer odds: 1024 configurations, 909 root graphs, 991 crossing lists
+PASS negative controls: extra join q and ignored cross-edge closure
+PASS given J at beta=30+0.25i: 1024 configurations, 909 root graphs, 991 crossing lists
+PASS negative controls: extra join q and ignored cross-edge closure
+PASS 29861 connected marked graphs, 1830 local changes
+PASS negative control: ignoring jumps overcounts cuts in 29697 graphs
+PASS 8 simultaneous surgery subsets
+Finite diagnostics only. The infinite-volume proof is in proof.md.
