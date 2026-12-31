@@ -1,0 +1,5 @@
+PASS crossing envelopes, margins and prefix resampling 29 paths, 8192 states, 4672 completions
+PASS shortest-path clocks 5632 witnesses in 4096 states
+PASS record budget 4096 finite increment sequences
+PASS five negative controls: folded path, external shortcut, costly attachment, atom, record jump
+Finite checks only. No sampling, exponent fitting or verification of scaling limits.
