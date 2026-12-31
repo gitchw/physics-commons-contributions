@@ -1,0 +1,8 @@
+PASS  Weyl coordinate Ricci: 4 exact jets, 4 perturbed Hessians rejected
+PASS  corner derivatives: ordinary point and both near-axis limits sampled
+PASS  Kasner curvature: 5 invertible, 2 flat boundaries, 1 invalid rejected
+PASS  complementary planes agree, repeated pair and simple spectra distinguished
+PASS  quotient: square translation, noncommutation, angular invariants and controls
+PASS  direct norm and twist tests: lower-weight shear, reverse, tied weights, marking
+PASS  log arclength: matched inputs, changed K or a, finite cover rescaling
+Local checks only. No machine verdict for the geometric theorems.
