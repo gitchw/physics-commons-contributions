@@ -1,0 +1,10 @@
+PASS all 56 minimal positive supports: triangle or pentagon
+PASS 0.54216597086942458092 < 1/R < 0.54216597086942458093
+PASS all 32 signs: 16 active checks, 16 inactive norms < .81
+PASS distinct oriented active directions have inner product < .76
+PASS SS^T > I and AA^T > I/4
+PASS 1000 times witness margins lie in (n,n+1) for n = [388, 116, 187]
+PASS seven independent mass differentials
+PASS 10^6 times positive curvatures lie in (n,n+1) for n = [67178, 71965, 78107, 94166, 102691, 110606, 119484]
+PASS restricted vector Hessian bins: 483110 612877 681318 1591288 (millionths)
+PASS negative controls: doubled tuple, false spectral bound, erased shifts
