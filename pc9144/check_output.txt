@@ -1,0 +1,12 @@
+PASS formal exponents, pressure, CD, WP, target and d=1/2
+PASS reciprocal jet identities: 64
+PASS rational stopping partition: labels 44 distinct pins 16 depths [3, 4]
+PASS cyclic fourth trace, ordered nonzero measure pairs: 6400
+PASS negative control: wrong incidence power
+PASS negative control: omitted cylinder estimate
+PASS negative control: r taken as h
+PASS negative control: incorrect inverse pole sign
+PASS negative control: omitted Plancherel factor
+PASS negative control: loss removed at equality
+PASS negative control: claimed PC-9144 endpoint
+Local consistency checks only. The analytic proof requires expert review.
