@@ -1,0 +1,7 @@
+PASS exact tests: 216 zero-diagonal tables and rank-9 example, NPT minor -5/144
+PASS controls: non-CP rejected, uniform positive cycle inconclusive, strict sign gap
+PASS nine blocks: 360 tests, common-block equality and wrong-sign control
+PASS channel tests: 240 Choi/Kraus and array comparisons with partner ranks 1,2,3,6,9
+PASS 200 full quadratic-form tests of the column estimate
+PASS link graph: 12 links, maximum degree 3, 8 tree links, 1 closing column
+PASS finite checks only. Analytic proof required.
