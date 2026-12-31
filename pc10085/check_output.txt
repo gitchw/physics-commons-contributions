@@ -1,0 +1,9 @@
+PASS exact scalar bounds at beta = 2 + 1/100000000
+K coefficient at least 3137/350000000
+M loss at most 73100099/25000000
+Form lower bound after rounding M loss to 2.95: 523/2000
+PASS rejected width change at kinetic balance
+PASS rejected annulus change at exchange constant
+PASS rejected grid change at L mass
+PASS rejected alpha change at mass balance
+Arithmetic only. No verification of the analytic proof or maximal endpoint.
