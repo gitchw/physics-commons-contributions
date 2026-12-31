@@ -1,0 +1,8 @@
+Connected labeled multigraphs on 4 vertices (0-2 copies): 624
+Entry probabilities: 9408, Green drops: 4032, envelopes: 2496, separator checks: 320
+Four-step histories: 222, positive path/time events: 144, varying products: 18, max sum of squares: 437629/278784
+Rejected parent-mass square: 1 exceeds the actual drop 1/3.
+Rejected merging parallel copies: child mass changes from 4/7 to 1/2.
+Rejected dropping the separator factor: 1 > 2/3 with b = 1/2.
+Rejected an unselected shortcut: tree diameter 2, induced diameter 1.
+PASS: finite identities and controls only. No official checker.
