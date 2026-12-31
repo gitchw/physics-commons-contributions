@@ -1,36 +1,48 @@
-# PC-7248 | Periodic directions in shrinking period windows
+# PC-7248 | Synchronized periodic directions with prescribed return statistics
 
-[Physics Commons problem PC-7248](https://openrsi.foundation/openrsi-physics/commons/p/PC-007248/)
-asks for density of the lifts of closed geodesics for a C∞-generic
-Riemannian metric on any closed surface. **Liu and Ures already give
-an affirmative answer in Theorem B of their 23 December 2026 preprint.**
-The result below uses their theorem.
+[Physics Commons PC-7248](https://openrsi.foundation/openrsi-physics/commons/p/PC-007248/)
+has an affirmative answer in Liu and Ures [LU, Theorem B]. We use that
+result for smooth Riemannian metrics on a closed surface.
 
-## Quantitative strengthening
+**Correction to the first version.** The counting comparison omitted
+Stoyanov [S]. On our own three-dimensional contact basic set the earlier
+spectral results already give exponentially many primitive orbits in
+(T, T + exp(−aT)), a **narrower** window than exp(−c√T). We withdraw the
+claim of an improvement in window size or multiplicity. Even synchronized
+shadowing in an exponential window follows from exponential mixing and
+a gluing argument. [Section 7](proof.md#7-what-the-existing-spectral-and-mixing-results-give)
+gives that deduction uniformly for arbitrary points of the coded section,
+including a different reference for each T.
 
-For a residual set of smooth metrics, every open neighborhood of a
-position and unit direction contains a hyperbolic periodic vector z.
-It can be chosen so that, for every 0 < ε < 1, there are c > 0 and
-T₀ with the following property for every real T ≥ T₀.
+## What the construction adds
 
-- At least exp(cT) geometrically distinct hyperbolic closed geodesics
-  have **least** periods strictly between T and T + exp(−c√T).
-- Each can be oriented and started in that neighborhood so its
-  position and unit velocity stay within exp(−cT) of the trajectory
-  of z at the same times throughout |t| ≤ (1−ε)T/2.
+For C∞-generic metrics every nonempty phase open set U has a fixed
+two-symbol first return on a section in U and a periodic vector z
+coded by zeros, of least period R. Fix 0 < ε < 1. For each sufficiently
+large real T there are exponentially many families indexed by a freely
+specified word of length floor(bT) starting and ending in 1.
 
-The constants are local. The centers z form a dense set. The statement
-does not give a rate for an arbitrary prescribed center, distinct
-numerical lengths, or equidistribution. The metric is fixed throughout
-the counting argument. Once the constants for a neighborhood are fixed,
-the window statement holds for a continuum of starting times T.
+**Within each family**, fix the number of returns and all symbols except
+for O(√T) predetermined binary choices. Each moves one isolated 1 by a
+fixed number of places. All choices have identical cyclic occurrence
+counts for every word up to length floor(γ log T). For **every** u in
+[0,R], one can then choose a primitive orbit of least period in
 
-[The proof](proof.md) first obtains a transverse homoclinic point in
-each open set. On a section through that point the two-symbol coding
-uses first returns. Changing the spacing of two excursions alters the
-period by a signed contact area. Repeating this choice at N scales costs
-O(N²) symbols and reduces the timing error exponentially in N. One long
-run of a single symbol gives both primitivity and synchronized shadowing.
+    (T + u, T + u + exp(−c√T))
+
+which stays within exp(−cT) of z's trajectory at the same times throughout
+|t| ≤ (1−ε)T/2. Distinct indexing words give distinct oriented orbits.
+The constants b, γ, c are positive and local. Position and oriented
+velocity are controlled together. No rate at an arbitrary point of the
+whole unit tangent bundle or distinctness of all lengths is claimed.
+
+[Sections 3–6](proof.md) derive the period changes from contact areas.
+Starting the spacings at logarithmic length and providing more copies
+at the first spacing preserves the short word counts. The orders √T
+and log T are sharp for the stated precision and fixed interval in this
+coding. The coding constraints are the proposed increment. They concern
+one fixed return model, with no assertion that other methods cannot
+achieve them.
 
 ## Sources and relation to prior work
 
@@ -51,12 +63,20 @@ run of a single symbol gives both primitivity and synchronized shadowing.
   [Proposition 2.16](https://arxiv.org/pdf/2010.04120#page=20).
   They derive the contact area formula for small quadrilaterals. Section 4 gives
   the return-map calculation and the scale estimates used in this proof.
-- **PS** — V. Petkov and L. Stoyanov, [Distribution of periods of closed trajectories in exponentially shrinking intervals](https://arxiv.org/abs/1008.4308).
-  They study even narrower windows for hyperbolic flows under spectral
-  hypotheses. Our windows are wider.
-  The argument here requires no transfer-operator estimate. It gives
-  joint local phase and period control with a long synchronized segment
-  for generic surface metrics.
+- **S** — L. Stoyanov, [Spectra of Ruelle transfer operators for Axiom A flows](https://arxiv.org/abs/0810.1126),
+  [Corollaries 1.2, 1.4 and 1.5](https://arxiv.org/pdf/0810.1126#page=2)
+  and [Corollary 6.2](https://arxiv.org/pdf/0810.1126#page=25).
+  The smooth contact flow has one stable and one unstable dimension
+  on this basic set. Corollary 1.4 gives the count by subtraction,
+  and Corollary 1.5 supplies the mixing estimate used in Section 7.
+- **PS** — V. Petkov and L. Stoyanov, [Distribution of periods of closed trajectories in exponentially shrinking intervals](https://arxiv.org/abs/1008.4308),
+  [§6, Theorem 5](https://arxiv.org/pdf/1008.4308#page=20).
+  We credit the exponential-window count to this earlier method and S.
+  The transfer estimate comes from S with potential zero. PS §6 assumes
+  an ambient Axiom A flow, which we do not assume. We use S, Corollary
+  1.4 directly on the basic set for the actual count.
+- **CG** — V. Climenhaga, [SRB and equilibrium measures via dimension theory, (1.5)](https://arxiv.org/pdf/2009.09260#page=3),
+  for the Gibbs lower bound on Bowen balls.
 
 For historical context see [Question 8.3.3](https://arxiv.org/pdf/1308.5417#page=20),
 [Question 8.5(1)](https://arxiv.org/pdf/2510.07680#page=56) and
@@ -80,7 +100,8 @@ Compare stdout with [check_output.txt](check_output.txt). Standard library
 only. The [checker](check.py) uses an exact affine model with branch s
 in {0,1}, map ((u−s)/q, qv+s), section form −v du and return time
 8−su/q for q = ±1/4. The model tests area signs, period corrections,
-cyclic interactions, primitive words and failure cases. It does not
+cyclic interactions, primitive words, retiming at fixed counts and failure
+cases. A finite enumeration checks the power exclusion used in Section 7. It does not
 simulate a surface, verify the cited theorems or certify the proof.
 See [log.md](log.md) for the dated methods record. Codex assisted with
 the literature search, mathematical argument, drafting and tests.

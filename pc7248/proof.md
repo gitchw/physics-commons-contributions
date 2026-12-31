@@ -1,4 +1,4 @@
-# Periodic directions in every sufficiently late short interval
+# Synchronized periodic directions with prescribed return statistics
 
 ## 1. Statement and scope
 
@@ -7,7 +7,19 @@ for the unit-speed geodesic flow of a fixed smooth Riemannian metric g. Use any
 smooth auxiliary Riemannian distance d on S_g M. Count closed geodesics by
 their images, with the period measured on the primitive orbit.
 
-**Theorem.** On a residual set of metrics in the C∞ topology, every nonempty
+**Prior results and correction.** Liu and Ures [LU, Theorem B] already
+answer PC-7248 affirmatively. Sections 2–3 use LU and CO to put a basic
+set of a smooth three-dimensional contact flow through any specified
+phase open set U. On this very set Stoyanov [S, Corollaries 1.2, 6.2]
+supplies the type of contraction used by Petkov and Stoyanov
+[PS, Theorem 5]. Their §6 assumes an ambient Axiom A flow, which we
+do not assume. We use [S, Corollary 1.4] directly on Λ. It gives exponentially many primitive orbits in the **narrower** window
+(T, T + exp(−aT)) for some a > 0. Section 7 explains both routes and shows
+that even the synchronized conclusion below with this narrower window
+follows by a gluing argument using [S, Corollary 1.5]. We claim no priority
+for the count, window size or synchronization alone.
+
+**Setting.** On a residual set of metrics in the C∞ topology, every nonempty
 open U in S_g M contains a hyperbolic periodic vector z with the following
 property. For each 0 < ε < 1 there are c > 0 and T₀ such that for **every
 real T ≥ T₀**, at least exp(cT) geometrically distinct hyperbolic closed
@@ -16,16 +28,32 @@ geodesics have an oriented lift with some initial state w in U satisfying
     T < least period of w < T + exp(−c√T),
     d(φᵗ w, φᵗ z) < exp(−cT)   for |t| ≤ (1−ε)T/2.             (1)
 
-The constants can depend on g, U, z, d and ε. One z works for all ε.
-The assertion concerns a dense set of centers z. It gives no uniform rate
-in the size of U and asserts no estimate at an arbitrary preassigned center.
+**Additional theorem (constrained choice of periods).** Use one fixed
+two-branch first return on a disk in U, with z coded by zeros and R its
+least period. For each T as above, let K = floor(bT) for a fixed b > 0.
+Every binary word W of length K starting and ending in 1 has its own
+family of cyclic itineraries starting with W. The following choices are
+possible with constants uniform over W and T, after increasing T₀.
 
-Taking any neighborhood of a prescribed position and **oriented** direction
-for U gives the density in PC-7248. Liu and Ures [LU, Theorem B] already
-give that qualitative conclusion with arbitrarily large least periods.
-We use it as an input. The additional claim is the simultaneous period,
-multiplicity and phase control in (1). No new proof of [LU] is claimed.
-Reference keys appear in [README.md](README.md).
+* Within each family the number of returns is fixed and O(T). All symbols
+  are fixed except for at most C√T predetermined binary choices. Each
+  choice moves one isolated 1 between two specified sites a fixed number
+  h of places apart. All choices give primitive words. The cyclic counts
+  of **every** binary block of length up to floor(γ log T) are identical
+  throughout the family, for some γ > 0.
+* For **every** offset u in [0,R], some choice in that same family gives
+  a least period in (T+u, T+u+exp(−c√T)). The second line of (1) holds
+  at the original T, with the same z. Distinct W give distinct oriented
+  orbits for any choices. Thus even the offsets can be specified separately
+  for all W before selecting the orbits.
+
+The quantifier over u comes **after** fixing the sites, return count and
+block counts for W. Section 6 gives order bounds for both the number of
+choices and the block length. These constraints concern a particular
+coding. No rate at arbitrary centers, distinctness of all numerical
+lengths, or equidistribution is asserted. The metric and coding are
+independent of T and ε. In (7) the reference can even be any point
+of the coded section, varying with T. Reference keys appear in [README.md](README.md).
 
 ## 2. Obtaining a transverse homoclinic in each open set
 
@@ -195,6 +223,42 @@ the corresponding closed orbit is hyperbolic. The constant zero word
 gives the promised reference vector z = p(0), with first return time R.
 Here and below 0 as a word denotes the all-zero sequence.
 
+### The basic set used for comparison
+
+Write Kₛ for the compact coded section and Λ for its flow saturation.
+The map on Kₛ is conjugate to the full shift. Its suspension with roof r
+maps bijectively onto Λ by first return, hence homeomorphically by
+compactness. In particular Λ is compact and transitive, with dense
+periodic orbits and positive entropy (the roof is bounded).
+
+Here are details of hyperbolicity and isolation. At each coded point
+the two graph tangents give uniformly transverse invariant lines for
+the section map, with the uniform forward and backward contractions
+proved above. They depend continuously on the point, for example by the
+uniform convergence of the contraction iterations for the one-sided
+solutions and their first derivatives. For the latter, differentiate the
+updates and sum the linear contraction series with tail O(κ^j) after j
+terms. Each fixed finite part at index zero depends continuously on the
+itinerary, since it uses finitely many coordinates of the continuous
+solution. Projection along the flow to ker α identifies the section
+derivative with the flow derivative there, because the extra return-time
+term is parallel to the generator. The projection and inverse are uniformly
+bounded. Transporting the lines between hits gives the hyperbolic splitting
+on Λ, using the positive lower and finite upper return bounds.
+
+Near each coded hit the same finite flights A, Pᵐ and B continue as
+section maps, with all intermediate coordinates interior to the passage
+square. Choose a relatively open neighborhood V of Kₛ inside the coordinate
+square on D so that the next hit from V is given by one of these flights.
+Any bi-infinite string of hits staying in V satisfies (2) and hence is
+coded. Since Λ meets D only in Kₛ, a sufficiently small open neighborhood
+of Λ misses the compact set D outside V (take D closed). Every point
+of this neighborhood has forward and backward hits in the interior of D
+in uniformly bounded positive times, by transversality and a finite cover
+of Λ. Any full orbit staying there consequently has all its hits in V,
+so belongs to Λ. This proves local maximality. No global hyperbolicity
+assumption on the geodesic flow is needed.
+
 ## 4. A nonzero change of period at every small scale
 
 For a binary word s of finite support on the integers set
@@ -293,15 +357,21 @@ For constants a₁,a₂ > 0 we have
 Using pairs with different spacings cancels the common cost of the two
 isolated excursions. No monotonicity and no sign of Dₙ is assumed.
 
-## 5. Fitting a period to an arbitrary late interval
+## 5. Adjusting the period while preserving short block counts
 
-Choose a fixed integer M₀ with M₀ dₙ₀ ≥ R and
-M₀ ≥ a₂/(a₁ λ). Then M₀ dₙ ≥ dₙ₋₁ for n > n₀. At each n from n₀
-through N allow M₀ independent copies of the pair in (5). Any target
-s in [0,R) can be approximated from below with error < d_N by their
-increments. At step n take floor(current remainder / dₙ) costlier
-copies. This fits the available copies by the preceding bounds, and
-leaves a remainder in [0,dₙ).
+For large N start the spacings at
+
+    l = floor(log N / log(1/λ)) ≥ n₀.
+
+In particular λ^l ≥ 1/N. At spacing l take M_l = ceil(2RN/a₁)
+copies of the pair of options in (5). At each subsequent spacing n
+through N take M_n = ceil(a₂/(a₁ λ)) copies. Thus M_l d_l ≥ 2R
+and M_n dₙ ≥ dₙ₋₁ for n > l. The total number S of copies is O(N).
+Any target s in [0,2R) can be approximated from below with error
+< d_N by the increments. At step n take floor(current remainder / dₙ)
+costlier copies. This fits the available copies and leaves a remainder
+in [0,dₙ). The larger initial allocation compensates for starting at a
+growing spacing, while preserving the linear bound on S.
 
 We record how well these increments survive in a periodic word. For
 each pair use a slot of length n+h+1, starting with the first 1. Take
@@ -311,7 +381,15 @@ each gap**, including the last. Allow p additional zeros in the last
 gap. If L₀ is the total length in symbols before the additional zeros,
 then
 
-    L₀ = K + Σ[n₀≤n≤N] M₀(n+h+1) + 2N(1 + M₀(N−n₀+1)).
+    L₀ = K + Σ[l≤n≤N] M_n(n+h+1) + 2N(1 + S).
+
+Each of the two ones in every slot is at distance at least l from
+every other 1, including those in W. Thus a cyclic block of length
+k ≤ l containing a slot 1 contains just that 1. Each such 1 contributes
+one occurrence for each possible position of the 1 in a k-block.
+All blocks containing a 1 from W are unchanged, and the all-zero count
+follows by subtraction from the common cycle length. This proves the
+count invariant for all choices at fixed p.
 
 Use E of a finite block to mean E with zeros outside the block. The
 actual sum of return times over this cycle differs from
@@ -329,28 +407,31 @@ isolated block also total O(κ^N), since both cuts are at least N zeros
 away. This argument puts no bound on the length of the free word or
 on the last gap.
 
-Let B be an upper bound for r, including R. For a block of length l,
-its lR plus E is ≤ Bl + C₂, by the same geometric tail estimate with
+Let B be an upper bound for r, including R. For a block of length k,
+its kR plus E is ≤ Bk + C₂, by the same geometric tail estimate with
 zero buffer. Hence the value H of (6) with cheap slots and p = 0
 satisfies
 
-    H ≤ B L₀ + C₂(1 + M₀(N−n₀+1)).
+    H ≤ B L₀ + C₂(1 + S).
 
 Fix ε from (1). Choose small constants b, a > 0 and take
 K = floor(bT), N = floor(a√T). Since L₀ = K + O(N²), for all large T
 we can and do ensure H ≤ εT/8 and K ≤ T/(8R). Both choices are
 uniform over W. Set θ = max(λ,κ) < 1 and choose δ > 0 with
-δ < a log(1/θ). Define
+δ < a log(1/θ). For example γ = 1/(4 log(1/λ)) gives
+floor(γ log T) ≤ l for large T. Define
 
     Δ = exp(−δ√T),      Y = T + Δ/2,
-    p = floor((Y − H)/R),       s = Y − H − pR.
+    p = floor((Y − H)/R),       s₀ = Y − H − pR.
 
-Then p ≥ 0, pR ≥ (1−ε/8)T − R and 0 ≤ s < R. Use the greedy
-choices for s. The resulting sum P of the actual return times satisfies
+Now p ≥ 0, pR ≥ (1−ε/8)T − R and 0 ≤ s₀ < R. The return count
+L₀+p is O(T), since |H| = O(T) by the same absolute tail bounds.
+This fixes the family before u is given. For u in [0,R] use the
+greedy choices for s = s₀+u in [0,2R). The resulting sum P satisfies
 
-    |P − Y| ≤ a₂ λ^N + C₁(1+N)κ^N = o(Δ).
+    |P − (Y+u)| ≤ a₂ λ^N + C₁(1+N)κ^N = o(Δ).
 
-In particular T < P < T+Δ for all sufficiently large real T.
+In particular T+u < P < T+u+Δ for all sufficiently large real T.
 The interval is hit even when s is zero. The estimates hold uniformly
 over every one of the 2^(K−2) free words.
 
@@ -394,4 +475,160 @@ Finally decrease c to be positive and smaller than δ, b log 2 and b₁.
 Enlarging T₀ absorbs the fixed factors, integer parts and the linear
 factor in the time estimate. The reference z and the whole disk D
 are in U, and none of the metric, the disk or the coding depends on
-T or ε. This completes the proof of (1).
+T or ε. This completes the construction, including (1) at u = 0.
+
+**Orders of the two constraints.** For each W the family must cover
+[0,R] in the offset variable. Each period covers at most exp(−c√T)
+of this interval. Thus any description using m binary choices has
+2^m exp(−c√T) ≥ R, requiring order at least √T choices. Also, if all
+cyclic counts at length 2j+1 are the same, replace r on each cylinder
+[−j,j] by its value on an arbitrary representative. The sums of that
+locally constant roof are identical. By (3) the actual periods then
+differ by at most O(Tκ^j). The choices at u = 0 and u = R differ in
+period by at least R − exp(−c√T), so j = O(log T). Equality of longer
+block counts implies equality of shorter ones by summing over extensions.
+Thus the achieved orders are sharp within this fixed coding for coverage
+of a fixed interval at the stated precision.
+
+## 7. What the existing spectral and mixing results give
+
+This comparison is independent of the constrained construction in Sections
+4–6. Use the basic set Λ in Section 3, with one-dimensional stable and
+unstable bundles, in a smooth contact three-manifold. Every orbit of Λ
+meets the specified disk in U.
+
+### Counting without synchronization
+
+Stoyanov [S, Corollary 6.2] gives local nonintegrability on this basic
+set. The one-dimensional hypotheses give regular distortion and Lipschitz
+stable holonomy as explained before [S, Corollary 1.2]. The latter
+corollary applies directly to a contact flow with these dimensions.
+In its eventual contraction estimate set the potential and real shift
+equal to zero and the test function equal to one. This yields the high
+frequency bound of [PS, Definition 3, (6.2)] with the pressure root for
+the return time (changing the sign of the frequency is immaterial).
+For comparison take the hypotheses and non-lattice Markov setup of [PS, §6]. A lattice roof up to
+cohomology would give peripheral eigenvalues at unbounded resonant
+frequencies, incompatible with the spectral estimate.
+Here one uses the Markov sections of those results, without identifying
+their stable quotient with our two-sided section map.
+
+In [PS, Theorem 5(b)] write T = nα + z′ with n = floor(T/α) and
+0 ≤ z′ < α, where α is their mean return time. For fixed positive
+endpoints 1 and 2 the lower bound is uniform in z′, with exponential
+factor exp(H T − δn) up to polynomial factors, H being the positive
+entropy on Λ. Take δ sufficiently small for (6.4) and δ/α < H/2.
+The interval with offsets exp(−δn) and 2 exp(−δn) is strictly inside
+(T, T + exp(−aT)) for large T whenever 0 < a < δ/α.
+
+Here (6.4) concerns return points. Cyclic multiplicity costs O(T) on
+the fixed Markov family. Iterates of order at least two come from
+primitive periods ≤ (T+1)/2, so cost at most a polynomial times
+exp(H(T+1)/2) by the prime orbit estimate below. This is why one
+can take δ/α < H/2. We rely directly on the following intrinsic
+count, avoiding any ambiguity about section boundaries.
+
+[PS, §6] assumes an ambient Axiom A flow. We do not assume this
+and the PS calculation above is a comparison under its stated
+hypotheses. Here we use Stoyanov's Corollary 1.4 directly. [S, Corollaries 1.2 and 1.4]
+explicitly apply on this basic set and give the primitive counting function
+
+    π(x) = li(exp(Hx)) + O(exp(H′x)),     H′ < H.
+
+Subtract at T + exp(−aT)/4 and T + 3 exp(−aT)/4. The main difference
+is asymptotic to exp((H−a)T)/(2T) by integration, and dominates the
+error when 0 < a < H−H′. This gives the stronger earlier counting bound
+on the very same set, including after the factor of two for reversal.
+
+### Synchronized approximation via exponential mixing
+
+We spell out a deduction from [S, Corollary 1.5]. It works uniformly
+for **any** reference x = p(s) on the coded section, even one chosen
+anew for each T. Fix 0 < ε < 1. There is c′ > 0 such that, for all
+large real T, at least exp(c′T) distinct geometric hyperbolic closed
+geodesics have a lift w on that section with
+
+    T < least period of w < T + exp(−c′T),
+    d(φᵗw, φᵗx) < exp(−c′T)   for |t| ≤ (1−ε)T/2.             (7)
+
+We give the details to distinguish this consequence from the extra
+fixed-itinerary constraints. Write 0 < r_min ≤ r ≤ B for the roof bounds.
+Choose η in (0,ε) so small that η/r_min < (1−η)/B. In the reference
+word retain indices [−i,j), going backward and forward from index 0
+until the actual elapsed time in each direction first reaches
+(1−η)T/2. Each excess is at most B. Write L = i+j, and A for the sum
+of the actual reference roof on this block. Thus L ≥ (1−η)T/B and
+A = (1−η)T + O(1).
+
+Use N = floor(b′T), Δ = exp(−aT), for small positive b′ and a to
+be chosen in that order. We seek a connecting segment of time
+t₀ = T + Δ/2 − A = ηT + O(1). Its initial section word must match
+σʲs on [−N,N) and an arbitrary binary W′ on [N,2N). Its terminal
+word must match σ^(−i)s on [−N,N). Both cylinders are nonempty by
+the full shift.
+
+**Uniform box bounds.** Use the Gibbs measure of the zero potential
+on Λ. In a fixed small flow box about the coded section take for
+each cylinder its indicator on the section times a triangular time
+function supported in [0,Δ/10] of height one, extended by zero. For
+constants C,D independent of the prescribed symbols each observable
+has Lipschitz norm ≤ C exp(DN)/Δ and integral ≥ exp(−DN)Δ/C.
+
+Indeed F and its inverse are Lipschitz on the compact coded set, by
+smooth local branches and separation of the two compact pieces for
+different next (respectively previous) symbols. A disagreement within
+2N steps therefore costs initial distance at least C⁻¹ exp(−DN).
+The smooth flow box is uniformly bi-Lipschitz on a smaller compact
+box, and all nearby points of Λ in it come from the coded section.
+This gives the norm bound, also a bound for a fixed smaller Hölder
+exponent. For the mass bound use the zero-potential Bowen ball estimate
+[CG, (1.5)] and invariance. A two-sided Bowen ball of fixed sufficiently
+small radius about a point of the cylinder for times ±(2N+2)B has
+mass at least C⁻¹ exp(−DN) and lies in the cylinder thickened by a
+fixed small time interval. To see the inclusion, at each reference
+hit closeness in the flow box gives a matching hit within a fixed time
+tolerance less than r_min/4, on the same symbol piece. There are no
+extra intervening hits, since any such hit would by the same argument
+give a nearby reference hit, and two distinct hits cannot correspond
+to one. The box charts and separations are uniform by compactness.
+Flow invariance gives Lebesgue measure in the time coordinate times
+a transverse measure, so using the triangular function costs only a
+constant times Δ. Enlarge C,D as necessary.
+
+The flow and manifold are smooth, in particular C⁵. By [S, Corollary
+1.5] the correlation error for these two functions at t₀ is at most
+
+    C₃ exp(−ξt₀ + 2DN) Δ^(−2)
+
+for a fixed ξ > 0. The product of their integrals is at least
+C⁻² exp(−2DN) Δ². Choose b′ with 4Db′ < ξη/2 and 3b′ < η/B,
+then a so small that 4Db′+4a < ξη and a < b′ log(1/κ).
+Thus for every W′ the correlation is positive. Removing the two
+time offsets gives a section-to-section segment whose roof sum differs
+from t₀ by at most Δ/10. Its number m of returns satisfies
+3N < m < L for large T by the roof bounds and the choices above.
+
+**Closing and removing powers.** Append the first m symbols of this
+segment to the retained reference block and repeat cyclically, placing
+index zero at the original reference hit. The matching cylinders give
+N symbols of agreement across each end for each piece, since both
+pieces have length > 2N. By (3) the sum of absolute roof errors in each
+piece is O(κ^N), summing geometric tails from the two ends. This is
+o(Δ), so the period is strictly in (T,T+Δ). At each retained hit the
+phase error is O(κ^N), and the same sum estimate bounds the accumulated
+error of its hit time from the reference time at zero. The retained
+interval has a linear margin over |t| ≤ (1−ε)T/2 in both directions.
+Comparing for the remaining bounded times as in Section 6 proves the
+synchronized bound with any sufficiently small c′.
+
+For each W′ select one such connector. A proper power would have a
+symbolic period d ≤ (L+m)/2 < L. For fixed m and d the first d symbols
+starting at −i already determine the entire cycle, hence W′. There are
+only O(T²) such pairs, so at most O(T²) of the 2^N prescribed words
+are lost. Each primitive oriented orbit allows O(T) choices of the
+starting hit, each determining W′ because L is fixed. Divide again
+by two for reversal. Decreasing c′ gives (7) uniformly. Taking s all
+zeros gives the synchronized estimate in (1) with an exponentially
+narrower window. This mixing argument chooses the connecting word
+afresh. It supplies no common set of O(√T) switch sites and no common
+logarithmic block counts as the target offset varies.

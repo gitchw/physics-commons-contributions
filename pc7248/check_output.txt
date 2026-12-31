@@ -3,13 +3,17 @@ PASS q=1/4 signed area and spacing increments n=2..18
 PASS q=1/4 depth=4 width=1/8 primitive cyclic words=16
 PASS q=1/4 depth=6 width=1/128 primitive cyclic words=16
 PASS q=1/4 depth=8 width=1/2048 primitive cyclic words=16
+PASS q=1/4 17 offsets including 0 and R, common sites, counts and return number
 PASS q=-1/4 all 256 words of length 8, 240 primitive
 PASS q=-1/4 signed area and spacing increments n=2..18
 PASS q=-1/4 depth=4 width=1/8 primitive cyclic words=16
 PASS q=-1/4 depth=6 width=1/128 primitive cyclic words=16
 PASS q=-1/4 depth=8 width=1/2048 primitive cyclic words=16
+PASS q=-1/4 17 offsets including 0 and R, common sites, counts and return number
+PASS 65024 reference/bridge pairs, at most one power per fixed reference, m, d
 REJECT missing marker / repeated word
 REJECT insufficient copies
+REJECT identical two-block counts with insufficient spacing
 REJECT unbuffered blocks under the buffered error bound
 REJECT arbitrary short-window coverage for a constant roof
 Finite model checks only. No official checker or proof certification.

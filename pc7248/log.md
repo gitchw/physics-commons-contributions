@@ -61,3 +61,29 @@ This is a reader's reproducibility record. No session export is included.
   negative controls behaved as expected. Full output is in
   [check_output.txt](check_output.txt). The proof and its external inputs
   remain subject to expert review.
+
+## Revision of 2026-12-31
+
+- 16:27:22–16:29:45 UTC. Read the [review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/16272#issuecomment-8259530059)
+  and checked [S](https://arxiv.org/abs/0810.1126), Corollaries 1.2,
+  1.4, 1.5 and 6.2, [PS](https://arxiv.org/abs/1008.4308), §6 and
+  Theorem 5, and [CG](https://arxiv.org/pdf/2009.09260#page=3),
+  equation (1.5). The initial comparison failed to credit an earlier
+  stronger count on this basic set. PS §6 assumes an ambient Axiom A
+  flow. S, Corollary 1.4 suffices directly. Searches on shrinking
+  periods, shadowing and matching block counts did not identify the
+  full constrained construction. This does not establish priority.
+- 16:29:45–16:32:52 UTC. Verified isolation and hyperbolicity for the
+  return model. Added a deduction of uniform synchronized shadowing
+  using S, Corollary 1.5, including a count of possible proper powers.
+  Withdrew novelty claims for counting and synchronization by themselves.
+  Modified the constructive proof by starting the spacings at logarithmic
+  length and increasing only the initial number of copies. This permits
+  varying a target over an interval with fixed return and block counts.
+  Added the two order bounds and clarified the ambient hypothesis.
+- 16:33:21–16:33:24 UTC. Repeated `python -B -I check.py` after extending
+  the exact affine tests to 17 offsets including both endpoints for each
+  sign, all with one fixed set of sites per sign. Enumerated 65,024
+  reference/bridge pairs and checked five negative controls. All tests
+  passed. These checks cover finite combinatorics and model periods.
+  The geometric and spectral arguments require expert review.
