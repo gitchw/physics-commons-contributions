@@ -1,0 +1,10 @@
+PASS n=12 d=3 m=6 | det 9 -> -108 | involution, P, U, D = P F
+PASS negative | wrong phase
+PASS negative | repeated endpoint
+PASS negative | induced matching
+PASS negative | degree or parity
+PASS n=13 d=4 m=4 | det 48 -> -44 | involution, P, U, D = P F
+PASS n=14 d=5 m=4 | det -740 -> 435 | involution, P, U, D = P F
+PASS negative | singular input
+PASS 120 exact beta moment identities | j=2..16 k=1..8
+All finite checks passed. No asymptotic theorem is machine-certified.
