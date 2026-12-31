@@ -1,0 +1,7 @@
+PASS divisor profiles 5766, cyclic lifts 98740, losses 24685
+PASS projected support multisets 53216, feasible 34
+PASS integer budgets 2 <= b <= 250
+PASS totient recursion 5440, strict losses 1360
+PASS three-dimensional subspace identity, rank 6, missing row rejected
+PASS six negative controls
+Finite arithmetic only. The geometric proof requires expert review.
