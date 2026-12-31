@@ -1,0 +1,15 @@
+exit configurations: 9690 with early collisions: 6568
+negative: zero side shift retains a common exit
+positive affine plane maps: 2232
+negative: orientation-reversing example has a two-cycle and no fixed point
+twist pairs: 224 distinct quotient sizes: [16, 32, 48, 64, 80]
+negative: parallel slopes rejected / dependent directions
+passages: 32 retained: 24 visits: [3, 3, 3, 3, 4, 4, 4] gcd: 1
+Euler circuit by lexicographic retained edge ID (zero based): 3 23 22 19 21 2 10 1 16 20 15 0 13 18 17 11 6 9 7 14 8 5 4 12
+complement disks before truncation: [(1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (4, 1), (4, 1)]
+negative: lost nonloop passage rejected / unbalanced
+negative: balanced disconnected graph rejected / disconnected
+surgery samples (both rotations): 9360
+negative: wrong rotation rejected / wrong prong count
+negative: odd increment for a reversing orbit rejected / nonprimitive meridian
+PASS - finite arithmetic and combinatorics only
