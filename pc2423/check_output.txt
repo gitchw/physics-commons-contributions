@@ -1,0 +1,11 @@
+PASS 128 increasing prefix and two-sided middle windows
+NEGATIVE PASS each full path has neither a past nor a future extension
+PASS 12500 nonmonotone-allowed last-crossing cases
+NEGATIVE PASS first downward crossing misses a later larger width
+PASS 40 exact two-branch cover bounds including infinite tails
+NEGATIVE PASS no-gap model fails summability even at exponent 1
+PASS 510 non-diagonal matrix words, projective order and bound
+PASS 768 sheared fold tests at the quadratic error scale
+NEGATIVE PASS a first-order displacement can exceed the gap budget by >100x
+NEGATIVE PASS t^2 sublevel length / linear length reaches 1048576
+Finite checks only. No official checker or formal proof verification.
