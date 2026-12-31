@@ -1,0 +1,16 @@
+PC-91542 | local exact arithmetic | no official checker
+PASS independent free boson Grams: c=2,3 levels 2..8
+PASS vacuum determinant polynomials: levels 2..8, c >= 10
+PASS d=1: 7 interpolation points, c >= 10, shifted numerator [0, -1]
+PASS d=2: 7 interpolation points, c >= 44, shifted numerator [0, -4]
+PASS d=3: 17 interpolation points, c >= 100, shifted numerator [-550656, -1282038, -23571, -108]
+PASS d=4: 36 interpolation points, c >= 87, shifted numerator [-80630952, -92204792, -1906152, -627896, -14064, -80]
+PASS crossed basis identities: 11900
+PASS direct vs radial expansion and mode estimates: d=2..6, c=16384*d^4
+PASS stress coefficient and binomial inequality: j=1..80
+PASS opposite vacuum signs at (d,c)=(3,99),(4,86)
+REJECT perturb level-eight numerator - rational identity
+REJECT lower d=4 threshold to 86 - numerator threshold
+REJECT omit crossed Jacobian factor - change of variable
+REJECT replace radial 16 by 8 - radial transform
+PASS finite checks only. The general estimates and CFT argument require review.
