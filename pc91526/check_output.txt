@@ -1,0 +1,15 @@
+spike: 2.150520 < F4 < 2.150521 | 32 positive pivots | local and tube budgets OK
+negative controls: changed coefficient, missing caps, oversized box, singular matrix rejected
+36720 rays | case: eligible components independent charts using-spike-search-hits | positive outside cap
+N4 36720 37 36 108 36 | 69045 3132 16165
+N3 11120 33 32 96 1 | 3690 0 456
+N2 5232 25 23 69 0 | 1476 0 0
+N1 6432 9 6 18 0 | 324 0 0
+O0 6426 6 6 18 0 | 288 0 0
+O1 4182 18 18 54 0 | 912 0 0
+O2 3654 28 28 84 0 | 2624 0 0
+O3 3318 17 17 51 0 | 1088 0 0
+PASS for 498 charts, each also tested by direct tensor products
+Closed under 4 H, 4 S, 12 CNOT gates
+Basis transform and both subdivision matrices match 9-point degree-eight interpolation
+5312 direct evaluations, minimum 2.1505201547139383
