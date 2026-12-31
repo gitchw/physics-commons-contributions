@@ -1,0 +1,48 @@
+verify_five_pairs_second.py SHA256 9358fc16d54805bca1c8f9185a7e55cc31c2ba67cf68bdaf02c8f153cf605fc6
+five_pairs.json SHA256 0f19fdeecb1de687e0ae87cff54ccae433dedcafea929f40a38781984d71cb9c
+REJECTED constant penalty at the tie (27(5))
+REJECTED oversized penalty on low cell (28)
+REJECTED incomplete cover
+Coverage: 237336 multisets of five among 29 closed intervals.
+D(-b) penalty: 1/68719476736 times (b^2-3/4)^2. D(b) floor: 1/64.
+f01: 16 parts, 20902 conditions, 21075 pieces
+f02: 16 parts, 16827 conditions, 16876 pieces
+f03: 15 parts, 16973 conditions, 17032 pieces
+f04: 15 parts, 13541 conditions, 13582 pieces
+f05: 14 parts, 10536 conditions, 10546 pieces
+f06: 14 parts, 13176 conditions, 13214 pieces
+f07: 14 parts, 11067 conditions, 11072 pieces
+f08: 14 parts, 12517 conditions, 12571 pieces
+f09: 14 parts, 10012 conditions, 10075 pieces
+f10: 14 parts, 10369 conditions, 10412 pieces
+f11: 13 parts, 12069 conditions, 12121 pieces
+f12: 13 parts, 11625 conditions, 11667 pieces
+f13: 12 parts, 10727 conditions, 10737 pieces
+f14: 11 parts, 10010 conditions, 10051 pieces
+f15: 11 parts, 9524 conditions, 9605 pieces
+f16: 11 parts, 4298 conditions, 4318 pieces
+f17: 11 parts, 3758 conditions, 3830 pieces
+f18: 11 parts, 9815 conditions, 9914 pieces
+f19: 11 parts, 4190 conditions, 4221 pieces
+f20: 11 parts, 4198 conditions, 4262 pieces
+f21: 11 parts, 3128 conditions, 3136 pieces
+f22: 11 parts, 3116 conditions, 3204 pieces
+f23: 11 parts, 2572 conditions, 2572 pieces
+f24: 11 parts, 3122 conditions, 3186 pieces
+f25: 11 parts, 9552 conditions, 9642 pieces
+f26: 11 parts, 4078 conditions, 4106 pieces
+f27: 11 parts, 4086 conditions, 4159 pieces
+f28: 11 parts, 3558 conditions, 3608 pieces
+f29: 11 parts, 3044 conditions, 3051 pieces
+f30: 10 parts, 9014 conditions, 9023 pieces
+f31: 10 parts, 7787 conditions, 7789 pieces
+f32: 9 parts, 6644 conditions, 6644 pieces
+PASS: 32 families, 389 parts, 275835 conditions, 277301 pieces.
+Auxiliary bound: 1444 exact signed cells including endpoints, kink and tie
+64 deterministic assignments: local maximum 0
+11x11: five equal-angle blocks, complex phases, rank-10 pure tie and rank-5 mixture pass
+REJECTED mismatched phase as a maximizer
+6 dense complex states with five pairs per party and a singleton: projectors and POVMs pass
+REJECTED extension to dimension twelve: score 168537926881665035081795643221209/673986236299034595853419863330360 > 1/4
+PASS: original probabilities, signed correlations, sum of squares and dimension controls
+PASS: 252 polynomial comparisons on 53 test cases, 125 changes as predicted
