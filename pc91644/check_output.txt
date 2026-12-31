@@ -1,0 +1,17 @@
+PASS  sign series and likelihood coefficient
+PASS  general   squared slack 110947/117600000000000000   d=3 slack 5998177/360000000000000
+      guaranteed fraction 3/2000000
+PASS  projective   squared slack 3833/147000000   d=3 slack 1/20000
+      guaranteed fraction 1/90
+REJECT  crude L=250000 in the general-row repair budget
+PASS  disk majorant on 201 radii
+REJECT  slope 2 at start 99/100 with a fair unit step
+PASS  exact lazy walk checks for nine parameter pairs
+PASS  reverse recurrence on 216 bins and weighted adjoint
+REJECT  dropping the squared-length increment
+PASS  744 exact flow tests including split and tiny effects
+REJECT  replacing the flow source by the negative part of Q
+PASS  centered cross-error identity and cancellation
+REJECT  adding the pair correlation with the opposite sign
+PASS  floating-point complex updates in 72 cases, tolerance 1e-12
+PASS  supporting checks only. The general argument is in proof.md.
