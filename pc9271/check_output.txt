@@ -1,0 +1,26 @@
+stress contraction K=0  Ito power=0
+stress contraction K=1  Ito power=54
+stress contraction K=2  Ito power=750
+stress contraction K=3  Ito power=4116
+gradient zero  projected=0.00000000  raw=0.00000000
+gradient constant  projected=4.88279773  raw=4.88279773
+gradient signed  projected=2.17435763  raw=5.62081427
+gradient out-of-band  projected=0.00000000  raw=2.44139887
+Gaussian increment and volume derivative exact  divergence=-101/21
+cutoff K=1  test=1+0cos(x)  drift defect=0
+cutoff K=1  test=1+1cos(x)  drift defect=-3/40
+cutoff K=1  test=1-1cos(x)  drift defect=3/40
+cutoff K=2  test=1+0cos(x)  drift defect=0
+cutoff K=2  test=1+1cos(x)  drift defect=0
+cutoff K=2  test=1-1cos(x)  drift defect=0
+two cells flat  maximum on grid=0  accepted=True
+two cells mixed  maximum on grid=0  accepted=True
+two cells loss  maximum on grid=-7/12  accepted=True
+two cells mean-only  maximum on grid=1/3  accepted=False
+two cells dry  maximum on grid=9/4  accepted=False
+path tests reject mean-only cancellation and permit conditional cancellation
+mesh t^1  scaled diameter sum 0.00274509 -> 1.06062e-08
+mesh t^0.5  scaled diameter sum 0.251202 -> 0.00242107
+mesh t^0.25  scaled diameter sum 38.5582 -> 247.643
+two-point and derivative distributions reject a global-only argument
+PASS finite diagnostics only. No stochastic limit or PDE theorem is certified.
