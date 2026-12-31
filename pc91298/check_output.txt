@@ -1,0 +1,11 @@
+PASS marked bracket, slope and high-branch bounds
+PASS 8192 cells, 8211 pairs, angular product >= 1.179419
+PASS contact -1, steps 1..8 clear, products at 8,9 >= 28.488362, 49.006436
+PASS contact +1, steps 1..8 clear, products at 8,9 >= 20.734308, 35.667706
+PASS numerical cross-check of 48 products via implicit equation
+NEGATIVE the same enclosure does not certify a two-step floor of 1.18
+NEGATIVE six steps from the right contact on the closed side give < 12
+PASS 17564 short abstract cycles and a three-symbol forced block
+NEGATIVE one-symbol-only selection misses the long-block example
+PASS three disjoint forced blocks with nonzero interior depths
+NEGATIVE no segment for the zero-depth control
