@@ -1,0 +1,10 @@
+group algebra: both three-site identities and paired blocks b=2..5 PASS
+n=11  blocks=69  order=PASS  DK=MD  M irreducible  M*1=-10*1
+tag gap=10 (simple)  collective gap=10 by theorem only  no 11! matrix
+negative: asymmetric interior rate increase rejected
+n=5   total order    exact gaps=10,10  multiplicities=1,4  full size=120
+n=5   partial order  exact gaps=1,1    multiplicities=1,4  full size=120
+negative: all 120 total orders rejected for the partial-order example
+negative: every tested gap plus 1/100 rejected
+negative: M=-4I alone fails gradient comparison  Lf values=1,1/2
+PASS (supplementary exact checks, not an official checker)
