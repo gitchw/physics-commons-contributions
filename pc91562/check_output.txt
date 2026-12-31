@@ -1,0 +1,13 @@
+All cuts: |det|^2 = 3 before normalization, rank 4
+All spin-flip characteristic polynomials and conditional quartics verified
+T = 57/121 each C = 2/11 each R = 4/11
+Negative control: S_2 = -3/121 while S_3 = 303/1331
+Ball of radius 1/1000000 S_3 >= 74550115043257/332750000000000 S_2 <= -552629750363/30250000000000
+Regrouping (6): 24 distinct degree-six monomials
+Scalar identity (8): 4^5 interpolation grid
+Diagonal accounting (9): all 27 edge choices including the empty choice
+Negative control: weaker subtraction gives 4/3 instead of 1/3
+Four distinct roots: exact R = 1/7, strict pole-difference bound
+Equal positive pole costs, zero roof by (4)
+Negative control: diagonal budget alone fails off parity
+PASS (local exact checks only)
