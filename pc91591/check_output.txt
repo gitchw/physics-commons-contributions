@@ -1,0 +1,6 @@
+PASS square geometry, side weights and reflection for n = 1..32
+PASS two cuts, concatenation and factorization on all 1024 ladder masks
+beta = 1, p = 2/3, E[C] = 0.031668004, E[inner] E[outer] = 0.240245261
+REJECT single-cut independence: covariance = 0.000645343
+REJECT averaging before normalization: E[Z C]/E[Z] = 0.044188813
+PASS supplementary checks only
