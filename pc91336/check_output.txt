@@ -1,0 +1,10 @@
+PASS published arrays, direct intensities on 136 polarization tests + one general pair
+PASS raw intensity residuals on all 533 centers
+PASS Kim: missing degrees 1,5,13; exact interpolation and both node bounds
+PASS uniform box: residual and derivative defect < 1e-6; A < .006, B < .37, K < 6.2
+PASS cubic-factor cross-check on six lists, including the confluent limit and an outside case
+PASS Yu: 182 certified points cover 26 deletions + 325 mergers by symmetry
+PASS Kim: 351 certified points cover 26 deletions + 325 mergers
+PASS Yu: 325 independent exterior projectors modulo 65537
+PASS controls: wrong deletion, dependent pair, singular system, wrong target, altered box, real frame
+Scope: lower-bound certificates only. The two 26-outcome upper bounds are cited.
