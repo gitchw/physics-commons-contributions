@@ -1,0 +1,12 @@
+Root products: 30 cases, including orders 1..6 at w=0. PASS
+Local controls: absent marker and intersecting approximants detected. PASS
+Synthetic weights: low-growth block survives despite positive mean. PASS
+Exact iterates, floating log ratios at n=11: 1.000, 2.500, 2.480. PASS
+Coordinate controls: jump at the exceptional fiber and inverse cancellations. PASS
+Inverse tail: 9 exact steps reject the uncorrected cutoff. PASS
+Forward two-cycle, 32 angles, depth 9: scales 6.695016 4.479152, error < 1e-8: True, swapped 0.0898
+Forward two-cycle, 128 angles, depth 14: scales 6.695016 4.479152, error < 1e-8: True, swapped 0.0898
+Inverse two-cycle, 32 angles, depth 9: scales 9.482442 8.784655, error < 1e-8: True, swapped 0.01
+Inverse two-cycle, 128 angles, depth 14: scales 9.482442 8.784655, error < 1e-8: True, swapped 0.01
+Sampled intrinsic growth and negative phase controls. PASS
+Finite checks only. No official checker and no numerical proof of unbranching.
