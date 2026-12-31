@@ -1,0 +1,16 @@
+Rooted cycles (length, count) [(2, 4), (4, 8), (6, 24), (8, 112), (10, 560), (12, 2976)]
+Long-cycle density upper bound 0.009163584 < 0.0092
+Earlier neighbors of (0, 1) matching counts [1, 8, 19, 13] avoidance 2339/4096
+Earlier neighbors of (1, 0) matching counts [1, 8, 19, 15, 3] avoidance 37395/65536
+Upper costs in bits (marks, pairs, long, grid)
+0.727159535 0.188756908 0.029661519 0.000152609
+Total upper cost 0.945730571 < 0.947 bits
+Lower rates in bits (norm, coordinate) 0.950064923 0.951387036 > 0.947
+Negative control: four-term bound without mutual exclusion fails
+Negative controls: different discovery times 1075 two-cycles using a final edge 1057
+Finite torus tests 1024 fields, 2858 off-origin cycles
+Negative control: same shell and last exits, distinct inputs [(0, 2), (1, 3)]
+Negative control: balanced nonzero difference with unchanged central arrows
+Balanced box rows 2944 adjacent pairs 32 long 32 record collisions 0
+Negative control: repeated boundary keys without marks 808
+PASS local checks only
