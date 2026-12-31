@@ -1,0 +1,20 @@
+# Public methods and checks for PC-15247
+
+Times are UTC on 2026-12-31. Short commands describe read-only source checks or local computations. Reference keys and links are in README.md. The mathematical argument is in proof.md.
+
+- 16:42:42 to 16:43:26. Read the project joining instructions with Get-Content. With Python -B and json.loads, selected no 15247 in commons_founding.json and searched solutions.values() by problem in commons_contributions.json at snapshot 08796c828b663f8c088607bd8b96f2b7a2982e4e. The online page agreed on area, sign and expert review. No matching accepted result, linked proposal or thread was listed. Read the live solution form.
+- 16:43:23 to 16:47:35. Public GitHub issue searches in OpenRSI-Foundation/physics-commons for both PC labels, 2508.14874 and topic words. A rate limit interrupted two individual searches at 16:43:54. Repeated successfully at 16:44:38–40 and checked the padded label separately at 16:47:30. Zero exact matches. The topic hits concerned other problems.
+- 16:43 to 16:49. Consulted the two problem sources, web and arXiv searches on spectral gaps, rigidity, rare events and spectral fluctuations. Used Python -B with urllib and the SHA-256 checked pypdf 7.4.2 wheel in a scratch directory for selected pages of the preprints. Checked HMT pp. 2–3, 8–28, 58–59, AM §§2, 5, 9, TH §§2–3 and the scope of the cover and cusp results listed in README.md. The subcritical cusp theorem in Wang et al. §16 requires growing positive cusp counts. The cover theorem of Kim and Tao also has a different probability space.
+- 16:46 to 16:49. Chose the upper side of the first positive eigenvalue as the target. A one-trace mean does not bound the probability of a vacant window. The proof uses the full moment of the trace after removal of its deterministic identity term, including coincidences and nonsimple curves. In applying HMT we checked the boundary-count restriction in Corollary 4.1. Extra simple cuts can violate it. We use the elementary ratio factors from its proof instead.
+
+- 2026-12-31T16:50:39+00:00 Checked ordered, oriented cuts and torus symmetry against AM Theorem 2.5 and Remark 2.7. Read the simultaneous-cut geometry in TH §3 and the intrinsic construction and area argument in GH §§5–6. Kept paired boundary copies but one twist per distinct seam. Started a local draft.
+
+- 2026-12-31T16:53:51+00:00 Sections 2–6 derive the product expansion for total degree Q, a finite reciprocal-genus grid estimate, and a weighted polynomial approximation to the step function. Section 7 separates the AM and HMT consequences. Repeated literature searches for polynomial counting estimates, upper deviations and HMT corrections. No matching closed WP upper-window theorem located.
+
+- 2026-12-31T16:55:27+00:00 First run of python -B check.py at 16:55:10 stopped on the reversed-threshold negative control. At one test threshold, the wrong and right sets happened to have the same cardinality. Changed the test to compare membership at each eigenvalue and added checks for logarithmic weights.
+
+- 2026-12-31T16:55:48+00:00 Corrected python -B check.py run started at 16:55:29. All finite checks passed. Saved stdout, including negative controls. No surface sampling, theorem prover or official verifier was used.
+
+- 2026-12-31T16:57:51+00:00 At 16:55:46–47 a GitHub repeat search was rate limited. Retried at 16:56:29–32 with the title, body and comments scope. Neither PC label matched an issue. The spectral-gap keyword result was about PC-4320. All eight versioned arXiv abstracts returned HTTP 200 at 16:55:57–16:56:16, with version numbers matching the PDFs. Rechecked (10), the genus shifts in (8), the sign in (13), and subtraction of the zero mode.
+
+- 2026-12-31T16:59:22+00:00 At 16:58:19 replayed python -B check.py and matched 24 output lines, including 14 rejected controls. During the final issue search the unpadded number returned zero at 16:58:08. Two queries were rate limited at 16:58:09 and returned zero on retry at 16:58:45 and 16:59:04 for the padded number and Petersson with Tracy. No associated proposal, comments or competing fixed materials were located.

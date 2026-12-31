@@ -1,0 +1,24 @@
+PASS cut labels, paired sides, parallel edges and repeated slots
+REJECT one orientation per distinct curve
+REJECT two independent cuts for one seam
+PASS telescoping on 14 rational volume tables/indices
+REJECT applying n <= 3r to one torus and two extra cuts
+REJECT odd residual Euler parity
+REJECT missing last diagonal ratio
+PASS factorial recurrence through 41, all ordered splits at 12 and 16
+REJECT uniqueness without the assumption on N/H
+REJECT balanced split without the size cap
+PASS reciprocal grid including extrema next to missing zero
+PASS singular edge integrals and truncated harmonic sums
+REJECT controlling (1-u)^8 from u >= 1/2 alone
+PASS area conversion and coefficient 1/6 at ordinary and shrinking widths
+REJECT using 4*pi*g at genus two
+REJECT counting both signs of the radial variable twice
+PASS bump quadrature, repeated eigenvalues, endpoints and zero mode
+REJECT including the constant eigenfunction
+REJECT reversing the spectral threshold
+PASS weighted Bernstein check down to x=0
+REJECT absolute error treated as O(x) near zero
+PASS rare-event toy laws, independent-copy variance, p=3/2
+REJECT negative sign for a below-edge outlier
+PASS finite checks only. No proof certification or WP sampling.
