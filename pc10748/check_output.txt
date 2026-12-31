@@ -1,0 +1,10 @@
+PASS moving_curve
+PASS differences
+PASS curvature
+PASS length_bound
+PASS renewal
+REJECTED commutator sign
+REJECTED variance lag coefficient
+REJECTED two-component budget
+REJECTED telescope sign
+Finite arithmetic checks only. Expert review is required.
