@@ -1,0 +1,9 @@
+PASS 1  resonance cofactor, both twists, zero coupling, null rejection
+PASS 2  Fourier transport, zero divisor guard, scaled physical equations
+PASS 3  opposite excursions, near-saddle limit, zero shift, mixed inertia
+PASS 4  finite-box recurrence identity, unit shear norm, strict gap guard
+PASS 5  transverse elimination and envelope, empty and indefinite blocks
+PASS 6  canonical brackets, singular traces, tt and mixed jets, rank loss
+PASS 7  direct trace matching, both sides, zero frequency, flat control
+PASS 8  energy reduction, linear and nonlinear clocks, wrong sign rejected
+Local examples only. No proof of existence, genericity or shadowing by computation.
