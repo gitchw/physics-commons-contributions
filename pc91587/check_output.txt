@@ -1,0 +1,10 @@
+PASS      collision counts N=4..18, scaling and coefficient arithmetic
+REJECTED  omit the free-resolvent factor two
+PASS      45 exchangeable laws and frequencies on four sites
+REJECTED  drop the finite-sample error from (5)
+PASS      19825 trace terms, heat reduction, derivative and spectator swap
+REJECTED  double the pair derivative in (10)
+PASS      16 rational Gaussian normalization and derivative checks
+PASS      16 energy configurations and 100 rescaled weight pairs
+REJECTED  delete the small-momentum regularizer in (13)
+PASS      local algebra checks only, no continuum or official verdict
