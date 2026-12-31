@@ -1,0 +1,12 @@
+PASS inverse-tree count vs leaf words: 62 cases
+PASS degree 2: two residual paths of length 4, exact shared tail 2 -> 32, tail 0 -> 128
+PASS rejected excess indegree, regular cycle, unary junction, zero length
+PASS long-arrow accounting: 6480 cases
+PASS interval operations vs rational endpoints: 2952 cases
+PASS certified (n,m,h)=(12,12,1), period 13, max coefficient distance < 1/100
+PASS certified (n,m,h)=(16,15,1), period 17, max coefficient distance < 1/4000
+PASS certified (n,m,h)=(18,20,1), period 19, max coefficient distance < 1/10000
+PASS certified (n,m,h)=(22,22,1), period 23, max coefficient distance < 1/100000
+PASS certified (n,m,h)=(22,22,1), period 23, max coefficient distance < 1/40000
+PASS rejected false distance, degenerate seed and unresolved denominator
+Finite tests only. The general theorems require expert review.
