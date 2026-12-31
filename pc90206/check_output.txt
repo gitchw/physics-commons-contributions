@@ -1,0 +1,9 @@
+Field and density identities passed for Q=2,3,5,8.
+False canonical substitution rejected. Hard cutoff defect norms: [2, 3, 5, 8]
+Energy power identities: 12 passed. Omitting higher brackets fails 10.
+Double integral: orders 0..9 passed. Wrong shared-time weights fail at [4, 5, 6, 7, 8, 9]
+Regular-layer traversals: 4064
+Spare-shell selections: 3367
+Separated number-preserving swap passed. Overlap violates factor two.
+Four scale examples passed. Old per-site offset exceeds the test budget.
+Finite diagnostics only. No official checker or asymptotic verification.
