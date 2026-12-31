@@ -1,0 +1,11 @@
+Auxiliary exact algebra only. No ODE solver or official checker.
+Section 7 inequalities: all 31 odd degrees from 3 to 63 passed
+Family (15): 16 corners, 64 scaled profiles passed, bound attained by (14) = 4
+Rejected: weak linear term, excessive even term, missing odd term,
+          insufficient separation, wrong leading sign, nonzero constant
+All odd sign lists, d=3,5,...,13: 126 passed
+Zero and subsequence tests in (3): 8646 passed
+Family (4): 12 radius identities passed, no finite cycle verdict
+Outside (14): x^7-x^5+x^3+x has 2 variations, 0 cycles by divergence
+Outside (7): mixed even signs give >=3 positive roots and >=3 critical points
+PASS
