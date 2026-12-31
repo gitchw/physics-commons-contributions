@@ -1,0 +1,8 @@
+Jacobi returns: 120 exact 4x4 determinants, all nonzero
+Controls: flat unit eigenvalue, -I degenerates on iteration, bad pairing detected
+Crossing forms: CZ = -1, 0, 1. Wrong end sign and parity-only test rejected
+Shear: 9 symplectic samples, nonsymmetric mutation rejected
+Index: 2016 tuples, including planes, n=3 and contact dimension three
+Incidence: 340 tuples, repeated or equal-period orbits and missed points
+Cylinder: cutoff integral positive even with zero action difference
+PASS: finite model checks only. Analytic proof requires expert review.
