@@ -1,0 +1,18 @@
+PASS sector Jacobian, plateaus, protected cap and infinite tail budget
+PASS exact tree and mass estimates, scale tests = 630
+PASS wrapped phase tests = 5292
+PASS qualifying signed window tests = 31290
+PASS enumerated packing comparisons = 41040
+PASS rational phase grid tests = 4036
+REJECT 1 area Jacobian
+REJECT 2 identity cap
+REJECT 3 height plateau
+REJECT 4 angular plateau
+REJECT 5 grid size
+REJECT 6 mass bound
+REJECT 7 union phase budget
+REJECT 8 union phase budget
+REJECT 9 short threshold
+REJECT 10 growth threshold
+PASS 10 negative controls
+Finite arithmetic checks only. No official checker or orbit simulation.
