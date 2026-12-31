@@ -1,0 +1,6 @@
+PASS  exact rational checks at two complexified phase points
+PASS  persistent resonance, commuting families and rank, N = 3,4,5,6
+PASS  geometric identity through first derivatives
+PASS  boundary weights and noncancellation, N = 3 through 16
+PASS  negative controls: noninvariant term, both sign errors, rank loss, radius
+Scope: finite spot checks only. The proof is analytic. No official checker.
