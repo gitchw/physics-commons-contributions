@@ -1,0 +1,6 @@
+balance c in [6896092494195, 6896092494196] / 17592186044416
+integral in [-6664, -4935] / 10^15
+negative sign certified on 32768 cells
+negative test rejected: shifted bracket
+negative test rejected: reversed sign
+negative test rejected: zero upper bound
