@@ -1,0 +1,19 @@
+PC-15840 | auxiliary finite checks only
+PASS gap of scaled center coefficients after common factor = 7/12
+PASS flight power 5/3, critical section 16/5, critical flow 21/5
+PASS ambient count 12 -> 8 -> 6 -> 5 -> 4
+REJECT extra rotation direction after quotient
+REJECT weaker growth power 17/10 still forces harmonic divergence at 3/5
+PASS ideal forward/backward rotations, 666 trials, max final 0.026458, max intermediate 1.000000
+REJECT coincident rotation centers can steer the unit circle inward
+PASS free transit quadrature and scaled negative slope, last 0.29452431, limit 3*pi/32
+REJECT phase spacing with overlapping delay windows
+PASS sample weighted row bounds center=3585/32768, normal=1/16
+REJECT reversed index weight
+REJECT no scaling of the normal error
+PASS exact coupled example, 6 extensions with changed terminal letters
+PASS example finite sum Z=2.494800 at s=0.62
+REJECT overly short example alphabet has Z > 1
+PASS 10000 prefixes, max log mass ratio 13.70870, last -8416.54447
+REJECT alternating forced and free positions give the same cost control
+DONE | no physical threshold, analytic theorem or official verdict tested
