@@ -1,0 +1,14 @@
+python -B verify.py
+PC-12957 | rational bounds on 0 <= alpha/2 <= 1/2
+boxes = 32 | diagonal terms = 512 | radial terms = 48
+lower bounds rounded down in millionths
+C + Z - D4 >= 15926 / 1000000
+C + D4 - Z >= 37746 / 1000000
+D8 - Z - I8 >= 105202 / 1000000
+PASS: two strict mode-four bounds and the high-mode gap
+PASS: rejected coarse enclosures - positive margin not certified
+PASS: rejected missing final interval - incomplete certificate
+PASS: rejected zero first margin - positive margin not certified
+Scope: finite inequalities only. No official checker or PDE verdict.
+python -B crosscheck.py
+Gauss product cross-check, lower bounds in millionths: [48789, 58521, 115617]
