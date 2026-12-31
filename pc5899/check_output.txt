@@ -1,0 +1,22 @@
+PASS nonzero swirl
+PASS zero trace by the common sphere factor
+PASS incompressibility
+PASS tangential derivative vanishes on the sphere
+PASS negative control rejects zero trace of uncorrected axial shear
+PASS azimuthal vorticity
+PASS curl cancellation in (12)
+PASS negative control rejects missing factor two
+PASS curl transport and stretching signs
+PASS harmonic Stokes pressure and normal trace
+PASS curl is orthogonal to pressure
+PASS unprojected work / (2 pi) = -4096/61425
+PASS pressure work / (2 pi) = -4096/27027
+PASS negative control rejects omitted pressure
+PASS negative control rejects reversed stretching
+PASS nonzero axial variation of centrifugal term
+PASS 16 group scales and dissipation exponents
+PASS negative control rejects identifying strong and weak squares
+PASS inward weak norm window exponents for 64 scale and exponent pairs
+PASS one-group logarithmic lower sum at 16 cutoffs
+PASS truncated time inequality on 1224 integer pairs
+Scope: exact examples and algebra only. Expert review required.
