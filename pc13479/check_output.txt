@@ -1,0 +1,14 @@
+e=0.800000 d=0.100000 equal   sampled_min=1.818182 predicted_c1=1.818182 extra_short=0
+e=0.790569 d=0.250000 equal   sampled_min=1.600000 predicted_c1=1.600000 extra_short=0
+e=0.720000 d=0.250000 support sampled_min=1.600000 predicted_c1=1.630271 extra_short=0
+e=0.400000 d=0.000000 tie     sampled_min=2.000000 predicted_c1=2.000000 extra_short=0
+e=0.400000 d=0.100000 sum     sampled_min=1.818182 predicted_c1=2.020202 extra_short=0
+e=0.300000 d=0.500000 sum     sampled_min=1.333333 predicted_c1=2.666667 extra_short=0
+e=0.100000 d=0.940000 sum     sampled_min=1.030928 predicted_c1=17.182131 extra_short=27
+wide case example: turns=(10/2,-8/2) period=10.008399
+finite self contributions checked=1128
+ordered inter-orbit linking checks=276
+24 metric pullbacks and prolate comparisons passed
+12 two-leg quadratures and 5 exact wind tests passed
+negative controls: interior faster fiber, low tied axes
+PASS finite checks only. No ECH differential or U-map computed.
