@@ -1,0 +1,8 @@
+PASS signed F adjoint in vertex coordinates, all four rows
+PASS 1024 fourth-root tuples, including real and all-i overlap limits
+PASS 18 rays, distinct supports, Gram identities and all reduced forms
+PASS two rational tangent discriminants and log lower bound
+PASS rational bounds for localization and the critical segment
+PASS rejected altered vertex coefficient
+PASS rejected real a at a twisted equality
+PASS finite checks only. The uniform bounds are proved in proof.md.
