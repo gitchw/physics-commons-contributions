@@ -1,0 +1,8 @@
+Local contact graphs: 36 exact crossing signs, reversed sign rejected.
+Tangency x^2-y^2: circulation 0. Closed oval x^2+y^2-1 rejected: -16.
+Equal-radius flux: 8 derivative checks. A different decay rate fails cancellation.
+Hyperbolic return: initial positive crossing alone fails the global section test.
+Rank-one cylinders: 12 excluded. Unit norm with L*P = 1, 4, 16, 64 is possible.
+Collar modes: two mixed-mode integrals pass. Including the constant mode fails.
+Orbit-supported probabilities: four winding tests. A point mass fails invariance.
+PASS: auxiliary identities and negative controls only. Expert review required.
