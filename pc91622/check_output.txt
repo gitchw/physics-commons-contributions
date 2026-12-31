@@ -1,0 +1,10 @@
+Tree normalization and moment limit: PASS
+K3,3 rate-one heat derivative, edge weights and Jensen: PASS
+Finite sliding and low-density propagation: PASS
+Exact bridge: E[1/ratio]=1, E[ratio]=1469/1296, P(ratio<1)=23/72
+triangular prism rate-one heat derivative, edge weights and Jensen: PASS
+Finite sliding and low-density propagation: PASS
+Exact bridge: E[1/ratio]=1, E[ratio]=2023994839/1761854976, P(ratio<1)=29/72
+Centered interval costs and sliding independent bits: PASS
+Negative controls: reversed ratio, finite pointwise sign, finite nesting, too small kappa rejected
+PASS: finite checks only. No official checker or asymptotic verdict.
