@@ -1,0 +1,30 @@
+Archive comparison passed (recorded inputs only, no external programs run).
+Pinned full-period twist table: all 63 entries matched.
+Item  5, K= 8, D=64, log10(H)=4250: turns >= 139280/2000000000.
+Item  6, K=14, D=64, log10(H)=10200: turns >= 20436/2000000000.
+Item  7, K=12, D=64, log10(H)=11810: turns >= 262980/2000000000.
+Item  4, K=33, D=64, log10(H)=44850: turns >= 116912/2000000000.
+Item 20, K=24, D= 4, log10(H)=19790: turns >= 18972200/2000000000.
+Item 22, K=24, D=64, log10(H)=10410: turns >= 491716/2000000000.
+Item 46, K= 8, D=64, log10(H)=3970: turns >= 108788/2000000000.
+Item 45, K= 7, D=64, log10(H)=4600: turns >= 528362/2000000000.
+Item 20 with supplemental linear data: D=64, turns >= 259120/2000000000.
+Item  1: det -, |det|>1, projective cover 12 intervals.
+Item  5: det -, |det|>1, projective cover 5 intervals.
+Item  6: det -, |det|>1, projective cover 14 intervals.
+Item  7: det +, |det|>1, projective cover 3 intervals.
+Item  4: det +, |det|>1, projective cover 4 intervals.
+Item 20: det -, |det|>1, projective cover 5 intervals.
+Item 22: det -, |det|>1, projective cover 8 intervals.
+Item 46: det -, |det|>1, projective cover 8 intervals.
+Item 45: det -, |det|>1, projective cover 6 intervals.
+D=18, a=2, smallest exponent slack 1/10.
+D=64, a=7, smallest exponent slack 1/10.
+D=50000, a=5500, smallest exponent slack 1/10.
+Normalization domains, envelope, directional and onset margins passed.
+Rejected singular Hessian, common null ray and two oversized local cutoffs.
+Rejected corrupted force, dependent rows, bad approximation, resonance, zero twist.
+Eight: 11 x 64 verified pieces, degree 44, residual tolerance 1e-61.
+Point residual < 1e-47, inverse row norm < 3, time slope in (-4,-3).
+Unit start and period checked to 1e-24. Two simple cosine boxes isolated.
+Eight: D=50000, distance > 1e-11 turns. Arithmetic checks passed.
