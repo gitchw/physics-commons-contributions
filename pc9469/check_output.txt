@@ -1,0 +1,8 @@
+A and A-I have determinant 1. Exact order 6. Identity control rejected.
+Moduli 2..12, all A-stable kernels. Nonzero quotients: 33 zero quotients rejected: 11
+Character counts by period: [(2, 32), (3, 51), (6, 798)]
+Shear control: 3 extensions on the group, 0 invariant extensions.
+81 pullback tests. Two-component indicator and mixing controls rejected.
+720 signed bar terms. Boundary 0. Ordered, swapped, repeated: [1, -1, 0]
+Degree ranges n=4..40, j=1..64. Reversed-sign control rejected.
+PASS for finite algebra checks only. No geometric or Floer verification.
