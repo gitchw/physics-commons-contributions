@@ -1,0 +1,14 @@
+PASS 36 height blocks, trap, realization budget and contraction margins
+REJECTED centering the common-amplitude trap at zero
+PASS 36 stages, 49914 symbols, 16206 positive times, 24 window sets
+REJECTED immediate climbs leave rising limit windows
+REJECTED dropping the waits violates the sparse envelope
+REJECTED using height as prefix length
+PASS 16 direct reduced-amplitude forward values and 8 split-phase probes
+REJECTED unshifted auxiliary lift at the central critical point
+PASS sign change under numerical continuation below a simple zero
+REJECTED placing the target band above the zero
+PASS 179 exact affine pullbacks including stays and resets
+PASS 68 boundary and ordinary transition cases
+REJECTED omitting the linear segment loses the zero endpoint
+Finite checks only. No entire function or infinite orbit is numerically certified.
