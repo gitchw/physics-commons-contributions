@@ -1,0 +1,6 @@
+Kernel identities: 210 exact rational triples
+Critical-hit graphs through 5 labels: 1441 acyclic, 7035 cyclic rejected
+First-return length decompositions: 5625 exact checks
+Weighted first-return portraits through 4 labels: 4330 expanded graphs
+Negative tests: 7 rejected for the expected reasons
+PASS for finite checks only. The analytic theorem requires expert review.
