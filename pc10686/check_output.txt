@@ -1,0 +1,12 @@
+PASS Riemann sections at matching: T, B, N = -1/4 -9/4 -2
+PASS metric-only exact jet: E_diag = 0, chi = 1/2, d(area*chi) = 0
+PASS normal traces: smooth -5/28, tip -1/4
+PASS rejected modified sixth-order metric and unsplit tip Hessian
+PASS Cartesian nonlinear flux and quotient rotation: 9 polynomial samples
+PASS Cartesian square-root flux: 9 graph samples including zero gradient
+PASS zero-index radial mode solves degenerate flux only in this pair
+PASS harmonic accepted for constant F_X and rejected for nonlinear F_X
+PASS log-radius errors for m = 8,32,128,512: 8.37e-05 2.28e-05 5.85e-06 1.47e-06
+PASS quadrature against square-root split: 27 samples
+PASS degree-zero Hessian compatibility and Jordan equations: 3 samples
+All local checks passed. No global replica boundary problem tested.
