@@ -1,0 +1,6 @@
+PASS  9 exact Schwarzschild derivatives. Rejected missing normal term and reversed sign.
+PASS  Recovered normal derivative and A. Same H alone and zero trace of lapse lose information.
+PASS  Five invariant evaluations give determinant 1426902220800. Duplicating a column gives zero.
+PASS  27 flat conformal jets, orders 1 through 9. A quarter-period shift kills leading growth.
+PASS  Flux coefficient 8*pi. Strict slack evades the secant test. Two-ball gaps are 2 and 5.
+Local checks only. The analytic and generic statements require expert review.
