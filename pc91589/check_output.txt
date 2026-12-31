@@ -1,0 +1,27 @@
+PASS coverage [81/100,1] x [1/640,1], 18 boxes, 92 map blocks per box
+PASS 81/100 1 1/640 1/320 floor(10^9 * margin) = 627795
+PASS 81/100 1 1/320 1/160 floor(10^9 * margin) = 1255826
+PASS 81/100 1 1/160 1/80 floor(10^9 * margin) = 2583001
+PASS 81/100 1 1/80 1/40 floor(10^9 * margin) = 4721578
+PASS 81/100 1 1/40 1/20 floor(10^9 * margin) = 7990242
+PASS 81/100 1 1/20 1/10 floor(10^9 * margin) = 11365772
+PASS 81/100 1 1/10 1/5 floor(10^9 * margin) = 9002616
+PASS 81/100 1 1/5 3/10 floor(10^9 * margin) = 7621871
+PASS 81/100 1 3/10 2/5 floor(10^9 * margin) = 510595
+PASS 81/100 39/40 2/5 1/2 floor(10^9 * margin) = 118271
+PASS 39/40 1 2/5 1/2 floor(10^9 * margin) = 3891652
+PASS 81/100 24/25 1/2 3/5 floor(10^9 * margin) = 2688605
+PASS 24/25 1 1/2 3/5 floor(10^9 * margin) = 5291860
+PASS 81/100 47/50 3/5 7/10 floor(10^9 * margin) = 7490904
+PASS 47/50 1 3/5 7/10 floor(10^9 * margin) = 4908155
+PASS 81/100 9/10 7/10 4/5 floor(10^9 * margin) = 13096615
+PASS 9/10 1 7/10 4/5 floor(10^9 * margin) = 9286855
+PASS 81/100 1 4/5 1 floor(10^9 * margin) = 19149445
+Minimum certified margin >= 118271 / 10^9
+Maximum matrix error <= 28182 / 10^9
+REJECT remove first region - uncovered strip
+REJECT increase beta - spectral cap
+REJECT change weight sign - negative multiplier
+REJECT corrupt scalar Gram factor - insufficient margin
+REJECT corrupt map factor - insufficient margin
+PASS exact finite certificate and negative tests
