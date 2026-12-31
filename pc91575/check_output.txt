@@ -1,0 +1,12 @@
+PC-91575 local checks only, no official verdict
+PASS  exact length and two-particle Jack comparison at six couplings
+PASS  coefficients and negative cases for angle swap, invalid inputs and contraction
+PASS  side moments vs binomial integration and two Gram precisions
+n    log ratio      doubling slope    residual at 1/6
+  8  0.33524386     0.14570945        -0.01132973
+ 16  0.44940279     0.16469652        -0.01269533
+ 32  0.56473388     0.16638760        -0.01288877
+ 64  0.68021878     0.16660949        -0.01292840
+128  0.79573396     0.16665317        -0.01293775
+PASS  sharp square sanity check and rejection of perimeter normalization
+Finite checks do not certify the asymptotic estimates.
