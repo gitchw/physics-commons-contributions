@@ -1,0 +1,8 @@
+PASS q = 4 multiplier = 1 R = 0 K = 25/9
+PASS q = 4 multiplier = 72 R = -5041/288 K = 3800/2829
+PASS mixed Hessian, cubic polarization, harmonic subtraction, weighted embedding
+PASS negative: nonpositive twist coefficient
+PASS negative: trace below two
+PASS negative: incorrect return entry
+PASS negative: polarization factor
+Finite identity checks only. No official checker or asymptotic verdict.
