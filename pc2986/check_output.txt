@@ -1,0 +1,10 @@
+Lattice test: 1728 cases, 312 with pD=N instead of pN.
+Negative control: L=2Z in Z, c(x)=x, p=2 gives N=2 and D=1.
+Formal p-curvature: 180 basis vectors, scalar linearity, Chern preservation and degree increase passed.
+Negative control: horizontal S can have a visible T+C term supported by an invisible T and a Chern-zero shift C.
+Endpoint: 20 formal products give a scalar and pair with the top class.
+Negative control: discarding degree zero would lose z^p=q.
+Negative control: the degree-zero mod-p cocycle 1 for Z --p--> Z has no integral cocycle lift.
+Gr(2,4): h^4=2 pt classically, r=2 mod 2, pt*pt=q^2, h*pt=q h.
+Negative control: a divisor witness in class 2 lines is impossible since 8 > n+1=5.
+PASS: finite algebra and illustration only. No official checker.
