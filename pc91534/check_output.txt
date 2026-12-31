@@ -1,0 +1,9 @@
+Temporal contractions, one column, q=4,6 and four residues: 1312
+Two-column physical contractions with horizontal CNOT: 16
+Negative tests: affine basis defeats parity, wrong final bit excludes 0000
+Reflected Bell pairs checked for even q from 4 through 80
+Negative test: deleting the guard changes antisymmetric score 2 to 0
+Walls in all 4096 colorings of a 3 by 4 rectangle: 7712
+Disconnected Fourier pairs checked: 673 nonzero: 360
+Pauli swap transitions: 64 rational identities
+PASS (finite checks only, no official checker)
