@@ -1,0 +1,13 @@
+PASS triangular inversion | 273 arrays, all entrance and exit cuts
+PASS negative | entrance offset 0 fails at cut 3
+PASS join | ratio 12, atoms 3, 24575 cuts, minimum certified slack 1996986767771131459857621991/5508755755683486319663720153650 at cut 1
+PASS negative | ideal ratio 12, atoms 1 fails at cut 140
+PASS negative | ideal ratio 16, atoms 3 fails at cut 171
+PASS negative | physical sufficient bound at cut 11983
+PASS scalar samples | 101 rational integral bounds
+PASS negative | linear ramp at shift 4-8/B fails in five midpoint tests
+PASS cutoff bounds | 89 admissible integer examples
+PASS compensation | four Weyl dimension-ratio updates
+PASS complement | defining representation, determinant -i
+PASS negative | discarding the determinant phase fails
+PASS | local checks only, no official checker
