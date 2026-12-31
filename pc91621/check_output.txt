@@ -1,0 +1,10 @@
+PASS 25 crossed basis pairs, swaps, derivative, 9 flips, 16 corners
+PASS 324 rational tilted configurations
+PASS 6 disk sections, final error bound 1/1018081
+PASS 343 four-map averages
+PASS two unit-total binary tests on a square
+REJECTED crossed sign
+REJECTED third outcome
+REJECTED total
+REJECTED negative effect
+PASS supporting checks only. Expert review required.
