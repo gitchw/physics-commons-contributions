@@ -1,0 +1,17 @@
+M=4 N=2 beta=1.3 nodes=3 sum_Ev2=0.00166002 entropy_loss=0.00000000 entropy_bound=0.05761790 zero_H_gap=0.75448404
+M=5 N=2 beta=1.3 nodes=3 sum_Ev2=0.00081155 entropy_loss=0.00000000 entropy_bound=0.04028714 zero_H_gap=0.81728711
+M=5 N=3 beta=1.3 nodes=7 sum_Ev2=0.00081029 entropy_loss=0.00000002 entropy_bound=0.04930364 zero_H_gap=0.81728711
+M=5 N=4 beta=1.3 nodes=15 sum_Ev2=0.00082512 entropy_loss=0.00000000 entropy_bound=0.05744981 zero_H_gap=0.68659554
+Strict entropy test: v^2=0.00097656 < loss=0.01579197 <= v=0.03125000
+Negative controls passed: empty target, order, entropy
+Projection rank=16 p=0.33657588 D=0.86508973 -log(p)=1.08893166 wrong_sign_rejected=True
+Projection rank=4 p=0.32610000 D=0.61317851 -log(p)=1.12055120 wrong_sign_rejected=True
+Paired N=16 probability_ratio=0.98766975 energy_shift=0.09842156 log_shift=-0.20770077
+Paired N=64 probability_ratio=0.99691294 energy_shift=0.10141179 log_shift=-0.20436016
+Paired N=256 probability_ratio=0.99922802 energy_shift=0.10215344 log_shift=-0.20351682
+Paired N=1024 probability_ratio=0.99980699 energy_shift=0.10233839 log_shift=-0.20330571
+Sharpness N=16 gap=1.96647053 gap-0.5*log(pi*N)=0.00781123
+Sharpness N=64 gap=2.65375959 gap-0.5*log(pi*N)=0.00195311
+Sharpness N=256 gap=3.34544195 gap-0.5*log(pi*N)=0.00048828
+Sharpness N=1024 gap=4.03822292 gap-0.5*log(pi*N)=0.00012207
+PASS: finite examples only, no official checker
