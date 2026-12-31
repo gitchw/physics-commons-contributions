@@ -1,0 +1,9 @@
+PASS image derivative, compression sign, wall drift, reflection and strip tail
+PASS rational top-face samples 360
+PASS illustrative finite-window separation
+REJECTED reversed plateaux
+REJECTED pinned material origin despite drift
+REJECTED flat taper with claimed bounded envelope
+REJECTED omitted squared expansion cost
+REJECTED fixed comparison error on an extended horizon
+PASS auxiliary checks only. Expert review required.
