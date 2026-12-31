@@ -1,0 +1,14 @@
+arclength: terminal box inside H, possible hits confined to [0.8,1.6] rad
+A: 42 flights, |mixed| in (13263,13267)e-14, length in (8399999,8400001)e-5
+B: 42 flights, |mixed| in (7168473,7198856)e-14, length in (8407167,8407169)e-5
+C: 42 flights, |mixed| in (2406885,2416617)e-14, length in (8406968,8406970)e-5
+D: 42 flights, |mixed| in (158588,158773)e-14, length in (8403503,8403505)e-5
+X: 33 flights, |mixed| in (253967094,257901691)e-14, length in (6641854,6641856)e-5
+7 distinct loop symbols, 2 directions of the connector
+upper sum < 1 at 0.19798 and lower sum > 1 at 0.19806
+rejected: using s=0.5 as a polar angle
+rejected: duplicate symbol
+rejected: displaced vertex
+rejected: wrong upper pressure test
+rejected: wrong lower pressure test
+PASS: local interval certificate only
