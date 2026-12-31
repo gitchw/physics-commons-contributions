@@ -1,0 +1,9 @@
+PASS  Machin bounds and rational square-root enclosures
+PASS  first-band lower tangent at 159/125 and both endpoints
+PASS  square-root error upper tangent at 3/10 and both endpoints
+PASS  unselected gaps, padded n=2, uniform n>=3 comparison
+PASS  endpoint margin 1/200 and geometric example at width 1/5
+REJECT  17/100 two-trapezoid bound already fails at s=3/10
+REJECT  91/100 fails the uniform n>=3 sufficient comparison
+REJECT  201/1000 exceeds the width test even at limiting coefficients
+Scope: scalar certificate only. The operator argument needs review.
