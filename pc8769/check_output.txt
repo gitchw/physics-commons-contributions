@@ -1,0 +1,6 @@
+Exponent choices 10 passed, 5 invalid choices rejected
+Tilt normalization 6 exact identities, 6 reciprocal factors rejected
+Hessian 48 positive jets, 101 chord parameters, zero curvature rejected
+Source SHA-256 25809666e4ecd82503370d23c3647f77abba34bf46365f1dd12e6b0ef9e2ee26
+Source index 5208 lines, 11 strings, 85 hits, tampered copy rejected
+PASS finite checks only. Neither the analytic proof nor the upstream Lean project was checked by this program.
