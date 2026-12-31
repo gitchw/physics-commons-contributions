@@ -1,0 +1,43 @@
+Chart and fixed-d Jacobian identities OK
+Transform cross-check OK, 2 negative controls rejected
+Base and outer edge OK, 5 identities and 9 univariate signs
+W degrees (6, 4), junction OK, 11 boxes certified, 5 excluded
+negative B3 degrees (58, 42), junction OK, 6 boxes certified, 3 excluded
+mixed third degrees (63, 48), junction OK, 6 boxes certified, 3 excluded
+All polynomial certificates passed.
+Two negative angular controls rejected.
+Five prefix and five concave-generator tests passed over Q(sqrt(5)).
+Synthetic equatorial widths enclosed within 5e-10 of the input.
+Gain, pole and incompatibility tests passed. Six invalid inputs rejected.
+Synthetic widths with absolute RMS budget 1e-6
+p_lower 0.150702187235099
+p_upper 1.000000000000000
+rho 0.000000011547006
+d_gap 0.002678913700665
+C_Z_gap 0.000000854478399
+Z_gap 0.001024675996432
+sin_angle_gap 0.000051029820647
+spin_squared_gap 0.003703589697096
+Same widths with conditional image budget from README.md
+p_lower 0.150702233234078
+p_upper 1.000000000000000
+rho 0.000000004907625
+d_gap 0.001138571796800
+C_Z_gap 0.000000363164219
+Z_gap 0.000435500237125
+sin_angle_gap 0.000021688318073
+spin_squared_gap 0.001574072033925
+5 central-difference comparisons of B and H within 1e-25 absolute
+near junction  E 3.753210950E-2  weighted gap/E 1.217259597E+0
+near pole  E 2.740850680E-26  weighted gap/E 2.828427125E+0
+unequal scales  E 2.649652831E-2  weighted gap/E 1.692936772E+0
+opposite scale order  E 2.821678185E-2  weighted gap/E 1.680305202E+0
+matched  E 2.349970105E-13  weighted gap/E 0
+rotated  E 2.688648847E-7  weighted gap/E 2.828409292E+0
+p 1E-5  matched E/p^2 2.349970105E-3  rotated E/p 2.688648847E-2
+matched  E 2.349922105E-23  weighted gap/E 0
+rotated  E 2.688631896E-12  weighted gap/E 2.828427125E+0
+p 1E-10  matched E/p^2 2.349922105E-3  rotated E/p 2.688631896E-2
+matched  E 2.349922105E-43  weighted gap/E 0
+rotated  E 2.688631896E-22  weighted gap/E 2.828427125E+0
+p 1E-20  matched E/p^2 2.349922105E-3  rotated E/p 2.688631896E-2
