@@ -1,0 +1,15 @@
+Rational k, c and Taylor bounds passed.
+Inputs: six rounded phase and half-cost bounds from Xie #15374.
+[.596,1.749] decreasing, [1.852,3.010] increasing, |slope| > .0001, cells [84, 99]
+[.60,1.74] decreasing, [1.86,3.00] increasing, |slope| > .005, cells [69, 47]
+[.65,1.71] decreasing, [1.90,2.96] increasing, |slope| > .035, cells [68, 56]
+[.75,1.61] decreasing, [2.00,2.86] increasing, |slope| > .084, cells [58, 52]
+[.85,1.51] decreasing, [2.10,2.76] increasing, |slope| > .119, cells [42, 46]
+[1.00,1.36] decreasing, [2.25,2.61] increasing, |slope| > .168, cells [24, 28]
+Two-plateau convex example passed all six amplitude tests.
+Altered plane rejected by main primal test.
+Sharp abstract width sum strictly between 0.12170 and 0.12171.
+Floating cross-cut test passed. Both reversed signs rejected.
+Rank obstruction and singleton controls passed.
+Inflated rate at 0.60 and a positive rate at the main upper probe uncertified as expected.
+Local checks passed. No official checker.
