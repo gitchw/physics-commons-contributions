@@ -1,0 +1,10 @@
+PASS projection and exceptional direction | reject global centering
+PASS metric, angular derivative, physical time, inverse projection | endpoints + interior
+PASS direct torus grid vs spectral integral (8 cases) | reject missing Jacobian and wrong speed
+PASS common-frequency and zero-atom obstructions (abstract measures)
+PASS finite-difference cone gradient and inverse | detect antipodal and zero collisions
+PASS second and sixth moments vs exact tuple integrals | graph and area window masses
+PASS physical box Fourier coefficients on/off ray | doubled-angle strip mass
+PASS projection of dyadic endpoint/interior samples | repeated and separated shapes
+PASS exact exponent bookkeeping (d = 1, 7/5, 2) | reject missing sector power
+Finite diagnostics only. No official checker or numerical proof of a limit.
