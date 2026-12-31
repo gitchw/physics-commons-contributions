@@ -1,0 +1,10 @@
+PASS exact reentrant edge cases 1188
+REJECT uniformly small defect at moving centers
+PASS exact convex increments and perturbation 1806 scales, 653 bad
+REJECT convex count applied with a concave control function
+PASS exact block parameter cases 27
+REJECT no discounted child but strict contraction
+REJECT no penalty on a fourfold exceptional step
+PASS exact log-increment identities 124
+REJECT overlapping increments treated as disjoint
+PASS finite checks only. No PDE or official checker verdict.
