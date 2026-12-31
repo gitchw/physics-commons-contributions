@@ -1,0 +1,13 @@
+PASS  interpolation bounds for 120 node counts and power budgets
+PASS  negative controls: weaker node estimate and pole inside disk
+PASS  272 nested layers, strict power margin and equality control
+PASS  exact test of cutoff identity with different boundaries
+PASS  negative control: changing interior potential breaks identity
+PASS  weighted eigenfunction inequality on 495 rational cases
+PASS  independent vertical and horizontal budgets on 72 cases
+PASS  p=10, q=24/25, epsilon=1/4 gives 32/125 > 1/4
+PASS  negative controls: omitted spectral width and p=4 endpoint
+PASS  disjoint packing and covering on 8 finite grids
+PASS  scalar time normalization, doubled damping and interval controls
+PASS  field reversal swaps endpoints, same directed block can fail
+Auxiliary arithmetic and algebra only. Expert review required.
