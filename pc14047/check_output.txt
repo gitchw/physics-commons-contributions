@@ -1,0 +1,10 @@
+PASS 102 odd output modes and 47 kernel multipliers
+PASS negative controls for dropped parity and reversed Hilbert sign
+PASS four variance integrals within 1e-11 of the closed form
+PASS negative control omitting the first weight in (3)
+PASS 20 exact normal variations and 486 rational Klein cases
+PASS negative control replacing sinh by cosh
+PASS four strict exponents and endpoint/equality rejections
+PASS flat torus negative control with smooth nonuniform base
+PASS negative control for interchanging the two cutoffs
+Finite consistency checks only. No official checker or proof formalization.
