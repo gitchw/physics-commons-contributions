@@ -1,0 +1,24 @@
+single-cut identities PASS, Bernstein minimum 4722
+REJECT inflated Bernstein minimum
+REJECT inflated uniform deep-cut certificate 1/6
+parallel-cut coefficient 106/39375
+eight-panel sum > 59/500, ratio bound 29416/309375 coefficient 1/42
+REJECT overstated eight-panel sum
+REJECT extend shallow ratio certificate to offset 4/5
+half cut Z lower 1193/367000 f in (39/1000, 1/20)
+REJECT weakened mirror test
+Cartesian bisection on negative, zero and positive offsets PASS 120
+REJECT root difference alone at h=0 (actual difference -4/5)
+perpendicular disks, two nonzero missing segments PASS 49
+finite-chain all-lag rate 392/81 normalized 2744/729
+REJECT replace full rate by lag-one truncation
+floating midpoint diagnostics, not certificates
+low high    f       length-trial gap    disk-to-disk mass   mirror moment
+-1.0  1.0 0.00000      0.00000            0.00000         0.00000
+-1.0 -0.5 0.33789      0.15757            0.00000         0.25045
+-1.0  0.0 0.14103      0.02678            0.00000         0.55292
+REJECT discarded half-cut mirror bound (diagnostic)
+-1.0  0.5 0.04066      0.01357            0.00000         0.23892
+-0.8  0.8 0.01648      0.00604            0.02035         0.10554
+-0.9  0.8 0.01048      0.00373            0.01016         0.07015
+PASS (author checks only, no official checker)
