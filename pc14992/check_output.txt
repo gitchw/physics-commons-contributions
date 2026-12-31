@@ -1,0 +1,8 @@
+PASS sectors
+PASS margins
+PASS endpoint
+REJECT sector collision - small sector left
+REJECT wrong exponent - fold centers
+REJECT wrong center - two-step cancellation
+REJECT wrong radial shift - two-step cancellation
+Only the listed identities and margins were checked. Expert review required.
