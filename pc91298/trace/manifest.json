@@ -1,0 +1,36 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91298",
+  "models": [
+    "gpt-6.3-astra (xhigh)"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "started": "2026-12-31T15:20:24Z",
+  "ended": "2026-12-31T15:42:45Z",
+  "complete": false,
+  "events": 116,
+  "events_with_time": 54,
+  "omitted": [
+    "This is a partial extract of recorded tool events from the original problem-specific Codex research thread. It excludes dialogue, private content, unrelated activities, internal state, environment details and other sessions.",
+    "The tool interface provides turn bounds and durations. Individual UTC timestamps are retained only where the command itself emitted them. Times are given to the second. Untimed calls are left untimed. The tool interface may truncate long arguments or results.",
+    "Commands retain selected operation names, public source URLs, filenames and verbatim excerpts matching the pinned mathematical materials. Outputs retain selected matching passages, UTC markers or recorded execution metadata. Repeated passages and unapproved text are omitted. These are excerpts, not runnable commands.",
+    "Web entries retain selected requests only. Search results and third-party full text are omitted. Local sequence numbers and call identifiers pair the retained events."
+  ],
+  "turns": [
+    {
+      "started": "2026-12-31T15:20:24.000Z",
+      "ended": "2026-12-31T15:42:45.000Z",
+      "retained_calls": 61,
+      "first_seq": 1,
+      "last_seq": 116,
+      "incomplete_source_page": false
+    }
+  ],
+  "material_commit": "f876126c2fa1befba8f22f69edf19f9eb07a01cc",
+  "source_kind": "Selected tool records from the original Codex research session via its item history. No dialogue is included.",
+  "time_note": "Turn boundaries are recorded in UTC. A tool output time is a UTC marker printed within that operation. No individual times were imputed from neighbouring operations.",
+  "pinned_work": "https://github.com/gitchw/physics-commons-contributions/tree/f876126c2fa1befba8f22f69edf19f9eb07a01cc/pc91298",
+  "removed": {},
+  "unreadable_lines": 0
+}
