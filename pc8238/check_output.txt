@@ -1,0 +1,11 @@
+Dyadic bound (6) and leaf count: PASS, 26244 exact cases
+Negative control: omitting the mixed-cell term fails as expected
+Flat torus T=16: ordinary=2, edge=11, outside=0
+Flat torus T=64: ordinary=2, edge=23, outside=0
+Flat torus T=256: ordinary=2, edge=45, outside=0
+Flat torus T=1024: ordinary=2, edge=91, outside=0
+Flat torus T=4096: ordinary=2, edge=181, outside=0
+Negative control: 62 interior sign changes, 2 domains
+Tile graph: connected, automorphisms=1, all 720 permutations
+Negative control: fourth label replaced by identity, automorphisms=2
+PASS: finite checks only. The analytic and topological proof requires review.
