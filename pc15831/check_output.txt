@@ -1,0 +1,11 @@
+Square first hits 4771 old 2907 new-new gaps 466
+Negative controls: intermediate tip and nonconsecutive cut rejected
+Midpoint containment tests 288 including angles below 1e-300
+Negative controls: large angular change and boundary apex rejected
+Affine developments on a concave table 625
+Negative control: reversed composition differs
+Six-traversal tests 64 feasible 24 infeasible 40
+Negative control: contradictory strict constraints rejected
+Occupied bins 11 selected 6 distinct subset sums 64
+Negative control: unseparated values 1,2,3 have a collision
+PASS: finite checks only. The theorem requires mathematical review.
