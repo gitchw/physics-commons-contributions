@@ -1,0 +1,9 @@
+PASS favorable changes 360, output witnesses 459
+PASS negative control: prefix alone misses 27 witnesses
+PASS two separated decreases 10 labeled cases
+PASS negative control: a small decrease need not force a join
+PASS negative control: a near-root change can break an old stem
+PASS negative control: root-distance test excludes 50 edges vs cap 35
+PASS finite matching and degree checks 32767 graphs
+PASS path costs and edge inequalities for all distance tables
+Finite checks only. The infinite-volume results require proof.
