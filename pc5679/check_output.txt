@@ -1,0 +1,8 @@
+PASS disk force with gradient: F/pi=(1/4,0), sign-changing control rejected
+PASS axial line: F1=4/3, flat test=0, reverse rejected, 216 kernel pairs
+PASS circle differences vs area curl moments: 16 cases, both signs and zero
+PASS original momentum vs head and scaled curl: 18 cases, sign/scale mutations detected
+PASS compact stream: horizontal energy/pi=44/35, opposite sign rejected
+PASS closed cycle residual/pi: 0, 1/64, 1; constant curl fails for positive drag
+PASS diffuse control: sum=1, sum of squares=1/4096; no PDE inferred
+Auxiliary checks only. The existence proof requires expert review.
