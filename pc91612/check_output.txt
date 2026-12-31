@@ -1,0 +1,19 @@
+interior      0.138598537 < 0.14 (exact comparison)
+w derivative  0.597765424 < 0.60 (exact comparison)
+z derivative  0.278009323 < 0.28 (exact comparison)
+side          0.483014112 < 0.49 (exact comparison)
+whole         0.756684499 < 0.76 (exact comparison)
+m=2 n=2->3 normalized order-two slope = 7/2
+m=2 n=3->4 normalized order-two slope = 7/2
+m=3 n=2->3 normalized order-two slope = -6
+m=4 n=2->3 normalized order-two slope = -13
+8 grids, two pinned counts each, signs and row-end terms passed
+interior quadratic coefficients d=2..5: [0, -3, -3, 1]
+unpinned component test: w0 = 1 + z + 6 z^2 + O(z^3)
+extremal phase and negative axis passed for m=2..101
+rejected same bounds with Q=480 (interior)
+rejected reversed splitting (leading sign)
+rejected omitted row-end term (row ends)
+rejected skipped join (straight row cut)
+rejected half-angle shift (extremal phase)
+PASS: supplementary arithmetic and finite-graph tests only
