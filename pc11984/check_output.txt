@@ -1,0 +1,5 @@
+PASS local models m=0,1,2,3 on 324 integer nodes, 15 polarizations each
+PASS Hopf radial identity on 625 integer nodes and invariance of all three forms
+PASS negatives: conjugated derivative, omitted shear term, reflected sheet, wrong chirality
+PASS local obstructions: double positive sheet with a branch, collapsed slice
+Scope: exact local algebra and examples only. Global proof requires expert review.
