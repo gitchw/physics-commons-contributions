@@ -1,0 +1,17 @@
+PC-91578 | rational upper bounds rounded upward
+G0 2.133928307 G1 2.134152092
+level 1 1.125732344
+level 2 0.575384197
+level 3 0.303563584
+level 4 0.159164155
+level 5 0.082892566
+level 6 0.043054570
+level 7 0.022176275
+tail entropy 0.025616083 tail caps 0.000089525
+total 4.471825387 < 179/40
+PASS | strict asymptotic inequality
+REJECT | missing cap cost | missing cost
+REJECT | insufficient budget | strict margin
+REJECT | equality | strict margin
+REJECT | incomplete angular grid | angular grid
+REJECT | nonpositive tail argument | tail domain
