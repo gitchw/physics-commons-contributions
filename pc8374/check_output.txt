@@ -1,0 +1,16 @@
+PASS exact conjugacy, inverse and determinant at 30 rational triples
+PASS negative control: dropping the coordinate half kick detected
+PASS exact flow coefficients through h^4 at 99 rational states
+PASS negative control: reversing the sign of the squared force detected
+PASS exact lobe coefficients divided by sqrt(2): 24/5, -2/7
+PASS moving-frame mean identity on polynomial graph: 5/672
+PASS negative control: area-preserving kick with nonzero flux detected
+PASS sampled periods vs elliptic AGM: 4.442945 4.482796 4.622126 5.264700 7.070232 10.313810
+PASS negative control: uniform angle differs from uniform time
+PASS diagonal W1 by quantiles and CDF: 0.0521404, 0.0521406
+PASS negative control: using only the first coordinate loses sqrt(2)
+PASS speed at 0.72 R by derivative and finite difference: 1.393664, 1.393664
+DIAGNOSTIC radial=96 angular=384 mass=1.0001040 L~0.4810475
+DIAGNOSTIC radial=192 angular=768 mass=1.0000281 L~0.4809174
+DIAGNOSTIC radial=384 angular=1536 mass=1.0000076 L~0.4808606
+Finite diagnostics only. The estimates and limits require the written proof.
