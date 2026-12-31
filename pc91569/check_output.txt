@@ -1,0 +1,23 @@
+Local algebra and floating-point consistency checks only. No official verifier.
+PASS exact: pi*harmonic(2)=-2/15, deficit/lambda=1/480, pi^2*slope/J=-1/960
+PASS loop: q=0.25 Breit=0.0004119013 Feynman=0.0004119013
+PASS loop: q=2 Breit=0.0198943679 Feynman=0.0198943679
+PASS loop: q=6 Breit=0.0861583042 Feynman=0.0861583042
+PASS negative control: reversed loop sign rejected
+packet R=  8  960*pi^2*A1/(J*R)=-1.0223151  bad_diag_test=-0.559651
+packet R= 48  960*pi^2*A1/(J*R)=-1.0084059  bad_diag_test=-0.559253
+packet R=192  960*pi^2*A1/(J*R)=-1.0010147  bad_diag_test=-0.559242
+PASS packet: free n=2 cancels, slope near -1, finer grid consistent
+PASS negative control: zero diagonal with unbounded Hessian gives negative R^2 term
+angular n=   2  pi*k_n/(2E)=0.780808  limit=0.785398
+angular n=1024  pi*k_n/(2E)=-0.076348  limit=-0.076348
+L=1.000000  C(0)-d/15=-0.00013702  k2(512,2048)=(-0.044766,-0.178741)
+L=2.921351  C(0)-d/15=+0.00000000  k2(512,2048)=(-0.000785,-0.000779)
+L=5.842702  C(0)-d/15=+0.00020833  k2(512,2048)=(+0.064825,+0.268528)
+PASS controls: growing mode, subcritical, equality, supercritical
+PASS exact tensor: T00=34/25, missing-factor value 151/100 rejected
+PASS exact tensor: moving unequal masses, both orders, D=0 and D=-2/5
+mixed n=  2  pi*K_n/(2R)=1.1029206918  limit=1.1107207345
+mixed n=768  pi*K_n/(2R)=-0.2246551787  limit=-0.2246209535
+PASS synthetic mixed masses: conservation, interchange and growing mode
+PASS. Exact constructive stress-tensor inputs and the all-state QEI remain unverified.
