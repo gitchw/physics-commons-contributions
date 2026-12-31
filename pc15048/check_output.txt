@@ -1,0 +1,8 @@
+PC-15048 local checks only. No official checker or existence test.
+REJECT slice threshold equality - no strict slice margin
+REJECT reverse rotation - wrong conjugate sign
+REJECT doubled kernel term - side kernel coefficient outside tail allowance
+Rates in A: core 1/144 residual 1/48 cutoff margin 1/240
+REJECT overly narrow strip - insufficient core rate
+REJECT overly fast mode growth - k times radius need not vanish
+PASS: slice, conjugate, two kernel comparisons, powers, 5 negatives.
