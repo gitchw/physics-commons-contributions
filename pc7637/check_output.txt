@@ -1,0 +1,5 @@
+ricci_symbol PASS (116 cases) | negative control rejected
+axis_test PASS (13 cases) | negative control rejected
+window_test PASS (10 cases) | negative control rejected
+distortion_test PASS (139 cases) | negative control rejected
+Scope limited to finite identities and a hyperbolic model. Expert review required.
