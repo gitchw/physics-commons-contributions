@@ -1,0 +1,20 @@
+PASS  common metric scaling
+REJECT  scale k by a single inverse power
+PASS  determinant and trace speeds
+REJECT  halve the H squared term
+PASS  adjoint cancellation and shear
+REJECT  reverse the adjoint sign
+PASS  bend Jacobi equation and shear
+REJECT  drop a factor in the second derivative
+PASS  signed offset boundary term
+REJECT  reverse the jump sign
+PASS  rotation quadratic form and rank
+REJECT  double the shear weight
+PASS  three-dimensional Fourier degree
+REJECT  assign order minus one
+PASS  barrier and summation margins
+REJECT  use slow switch decay
+PASS  two-metric interpolation
+REJECT  lose only one weak derivative
+9 checks passed | 9 defective controls rejected
+Scope: selected algebra and exponent checks only. Expert review is required.
