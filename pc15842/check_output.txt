@@ -1,0 +1,10 @@
+PASS 18 affine exponent margins for all d >= 3
+PASS inverse derivative recurrences for all orders
+PASS 343 determinant-one frame identities
+PASS full rank, triangular reconstruction and means on two exact cyclic models
+PASS negative control - rejected inverse recurrence
+PASS negative control - rejected parameter determinant
+PASS negative control - rejected unit determinant
+PASS negative control - rejected missing normalization
+PASS negative control - rejected translation sign
+Scope: algebra and exponent checks only. Expert proof review required.
