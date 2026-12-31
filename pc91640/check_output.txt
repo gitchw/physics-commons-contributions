@@ -1,0 +1,13 @@
+p=1.01  gaps, limits, variable supports, equality and controls  PASS
+p=1.10  gaps, limits, variable supports, equality and controls  PASS
+p=1.25  gaps, limits, variable supports, equality and controls  PASS
+p=1.50  gaps, limits, variable supports, equality and controls  PASS
+p=1.75  gaps, limits, variable supports, equality and controls  PASS
+p=1.90  gaps, limits, variable supports, equality and controls  PASS
+p=1.99  t=1e-20  coefficient error 0.199739656
+p=1.99  t=1e-100  coefficient error 0.005017233
+p=1.99  t=1e-200  coefficient error 0.000050172
+p=1.99  gaps, limits, variable supports, equality and controls  PASS
+1344 dense complex joint probes, 336 transverse and conditional tests.
+Controls detected entangled equality, strict increase within the copy span and stationary descent.
+Numerical diagnostics only. See proof.md for the theorem and remaining case.
