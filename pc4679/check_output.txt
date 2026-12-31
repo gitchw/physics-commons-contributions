@@ -1,0 +1,12 @@
+PASS physical pullback at a tilted state: 28 exterior coefficients and fixed vector
+REJECT omitting the rotating frame term
+REJECT omitting the outer angle correction
+PASS Kepler radius, angular momentum, Liouville coefficients, frame correction
+REJECT using inner vertical momentum as C-G before the Darboux change
+REJECT near miss at periapsis
+PASS multipole mass factors, quadrupole tensor and 105/64 octupole factor
+REJECT dropping the oscillatory torque for equal masses
+PASS normalized secular jet (q_JJ, a2, b1) = (-21, 3, -15)
+REJECT deleting the linear drift at the equal-mass crossing
+PASS diagonal scaling, determinant power 16 and tube exponent > 1/24
+Algebra checks only. The dynamical proof requires expert review.
