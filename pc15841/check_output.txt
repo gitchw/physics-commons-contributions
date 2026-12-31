@@ -1,0 +1,14 @@
+PASS rational signed kernel, R=4, moment(4) = -1/2576
+REJECT positive bump reproduces quadratics
+PASS exact two-shear defects via quadrature and direct conjugation: 9 nonzero cases
+REJECT wrong sign in the smoothed defect
+REJECT fifth-order decay for a fourth-order kernel
+PASS scaled derivatives of quartic smoothing error, j=0..4
+PASS variable-Jacobian torus, direct iterates vs endpoint derivatives and normalized metric: 20 cases including n=0
+REJECT dropping the scalar from the metric equation
+PASS exact relative Hessian via sampled quartic jets: 18 cases including condition number 10^18 and reflection
+REJECT omitting the inverse derivative in the relative Hessian
+REJECT the resonant commuting kink has matching one-sided slopes
+PASS finite Liouville truncation j=2..6 and resonant kink
+REJECT unit-constant exponent-three lower bound on truncation
+PASS finite checks only. No machine verdict on the theorem.
