@@ -1,0 +1,6 @@
+PASS rank-three ellipsoid, all four top and bottom slots, t = [4109, 16477, 37063, 76772]
+PASS divisor expansion and densities for 5292 binary profiles
+PASS signed-coordinate identity on 9452 positive columns
+PASS formal q=1 matching at n=2r for r=2,...,12
+PASS negative controls for density, subdivision, missing partner, rational tie and half-integral match
+Finite checks only. No Floer-theoretic or dynamical verification.
