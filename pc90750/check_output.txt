@@ -1,0 +1,12 @@
+Lattice remainder after w+3w^2 < 18w^3 for 2d >= 60
+At d=30 both trial bounds lie strictly between 0.01751 and 0.01752
+r in [147,192]/1000: 24 comparisons, floor of minimum lower Bernstein bound in millionths = 232
+r in [192,225]/1000: 36 comparisons, floor of minimum lower Bernstein bound in millionths = 31
+r in [225,260]/1000: 28 comparisons, floor of minimum lower Bernstein bound in millionths = 232
+Both slope tests pass throughout. Jump >= 0.003 in J, order cutoffs 0.128 and 0.150.
+Two-neighbour check passes for all eleven coefficients
+Biased one-neighbour angular check passes
+Scalar one-neighbour and both covariance checks pass
+Negative control d=3: information upper > 0.237, both actual trials < 0.221 at J=6.8, r=G'(.95)
+Negative control d=29: extrapolated central comparison fails
+PASS: author arithmetic checks only
