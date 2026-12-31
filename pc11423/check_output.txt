@@ -1,0 +1,8 @@
+PASS rational derivative comparisons 96
+PASS excluded triples and block counts (4, [1, 5, 25, 121, 585, 2829, 13681])
+PASS triangular index cases 171700
+PASS pairs, failures, obstructed failures, covariance numerator, bound (48400, 17536, 6880, -101570, 782146)
+PASS negative derivative - determinant
+PASS negative return_blocks - missed spanning exclusion
+PASS negative coupling - exchange is not involutive
+PASS finite consistency tests only. Expert review required.
