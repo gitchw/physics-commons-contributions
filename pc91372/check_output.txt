@@ -1,0 +1,18 @@
+Scores in ln(2) units, variances in ln(2)^2, errors below/at/above 1/2
+PASS 7 projector rank, symmetry, idempotence and marginal checks
+PASS DMC 1: vertices=1, C=1, V=[1,1], a=0,0,0
+PASS qubit 1: vertices=1, C=1, V=[1,1], a=0,0,0
+PASS DMC 2: vertices=1, C=1, V=[1,1], a=1/4,1/4,1/4
+PASS qubit 2: vertices=1, C=1, V=[1,1], a=1/4,1/4,1/4
+PASS DMC 3: vertices=1, C=1, V=[1,1], a=1/2,1/2,1/2
+PASS qubit 3: vertices=1, C=1, V=[1,1], a=1/2,1/2,1/2
+PASS 135 conditional mixture comparisons at n=2 and low-score prices
+PASS dimension four: vertices=2, C=2, V=[1,4], a=1/4,1/2,1/4
+PASS n=16: 9 atoms, upper bound 1/2
+PASS n=64: 33 atoms, upper bound 25/132
+PASS n=256: 129 atoms, upper bound 27/344
+REJECT proposed capacity radius exceeded
+REJECT input marginal
+REJECT output marginal
+REJECT classification mismatch for median restricted to maximum variance
+PASS exact examples and negative controls only. No official checker.
