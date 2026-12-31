@@ -1,0 +1,30 @@
+f3(8) > 25116457/442047375 > 0
+f4(8) > 119876077/820945125 > 0
+f5(8) > 1794160997/8045262225 > 0
+f6(8) > 11613281353/40226311125 > 0
+f0(8) > 367729/8037225 > 0
+f0(15/2) < -6873137/469762048 < 0
+f1(15/2) < -4525234339/36171677696 < 0
+f2(15/2) < -304450659/10334765056 < 0
+f1(8) < -85674107/736745625 < 0
+f2(8) < -268737823/6630710625 < 0
+Disk signs PASS. Counting through the sixth position at equality
+would give 6. The strict count used at the endpoint is 5.
+sectors=2 admissible=1 min_blocks=2
+sectors=4 admissible=3 min_blocks=3
+sectors=6 admissible=12 min_blocks=4
+sectors=8 admissible=55 min_blocks=5
+sectors=10 admissible=273 min_blocks=6
+Negative control PASS. Two alternating blocks on four rays cross.
+Permutation incidences PASS t=1..7. Weighted optima t=3: [0, 3, 6]
+Negative control PASS. Two null vectors can span a positive direction.
+64 monomial quotients PASS. Negative control g=(x,y^3) on (0,t)
+has norm/distance=t^2, despite a nonzero x derivative.
+m=4 previous=0 weighted_plane=0 weighted_space=0
+m=5 previous=1 weighted_plane=0 weighted_space=1
+m=6 previous=6 weighted_plane=4 weighted_space=4
+m=9 previous=84 weighted_plane=24 weighted_space=24
+m=15 previous=2976 weighted_plane=288 weighted_space=288
+m=30 previous=6809088 weighted_plane=215040 weighted_space=215040
+m=60 previous=15393148108800 weighted_plane=152945295360 weighted_space=152945295360
+Finite checks passed. PDE and general arguments require expert review.
