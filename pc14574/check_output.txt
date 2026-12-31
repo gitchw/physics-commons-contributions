@@ -1,0 +1,73 @@
+Degree >= 55: lower and upper exponential errors verified.
+Degree >= 55: row bounds 171161/500000, 5307/15625. Lower bound 325089/500000 > 13/20
+Total-sector midpoint checks. Entries are shift -> number strictly below.
+N=2 L=2 dim=2  99/100 -> 1, 101/100 -> 2
+N=3 L=3 dim=3  37/50 -> 0, 19/25 -> 1
+N=4 L=16 dim=64  66357/100000 -> 5, 33179/50000 -> 6
+N=5 L=14 dim=70  62940603/100000000 -> 0
+N=5 L=15 dim=84  31470301/50000000 -> 0, 62940603/100000000 -> 1, 13/20 -> 1
+N=5 L=17 dim=119  16/25 -> 1, 13/20 -> 2
+N=5 L=19 dim=164  31470301/50000000 -> 0, 62940603/100000000 -> 1
+N=5 L=20 dim=192  31470301/50000000 -> 1, 62940603/100000000 -> 2
+N=5 L=22 dim=255  31470301/50000000 -> 2, 62940603/100000000 -> 3
+Negative controls: 13/20 for every non-15 relative level fails by L=17.
+Counting every level below the lower bracket as positive fails at L=20.
+degree  dim  nullity  negative pivots of lower enclosure at 16/25
+     0    1        0     0
+     1    1        1     1
+     2    2        1     1
+     3    3        2     2
+     4    4        2     2
+     5    5        3     3
+     6    7        4     4
+     7    8        5     5
+     8   10        5     5
+     9   12        7     7
+    10   14        7     7
+    11   16        9     9
+    12   19        9     9
+    13   21       11    11
+    14   24       11    11
+    15   27       13    14
+Simple first level in (0.62940602, 0.62940603)
+    16   30       13    13
+    17   33       15    15
+    18   37       15    15
+    19   40       17    17
+    20   44       17    17
+    21   48       19    19
+    22   52       19    19
+    23   56       21    21
+    24   61       21    21
+    25   65       23    23
+    26   70       23    23
+    27   75       25    25
+    28   80       25    25
+    29   85       27    27
+    30   91       27    27
+    31   96       29    29
+    32  102       29    29
+    33  108       31    31
+    34  114       31    31
+    35  120       33    33
+    36  127       33    33
+    37  133       35    35
+    38  140       35    35
+    39  147       37    37
+    40  154       37    37
+    41  161       39    39
+    42  169       39    39
+    43  176       41    41
+    44  184       41    41
+    45  192       43    43
+    46  200       43    43
+    47  208       45    45
+    48  217       45    45
+    49  225       47    47
+    50  234       47    47
+    51  243       49    49
+    52  252       49    49
+    53  261       51    51
+    54  271       51    51
+All 55 relative traces match consecutive original total-trace differences.
+PASS (author checks, no official verifier)
