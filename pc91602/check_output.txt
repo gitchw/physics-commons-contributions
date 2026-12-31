@@ -1,0 +1,12 @@
+PC-91602 local checks | exact arithmetic | 10 potential terms, 93 differences
+PASS 512 masks at p = 83/100 | f on occupied centres: 119969/1200000 to 225311/200000
+PASS min g at k = 2: 549/20000 | min excess drift margin on nonempty masks: 1/6250
+PASS p = 1 endpoint check (algebra only)
+PASS initial N = 14, rotations, weight sum = 171/8, prefactor = 285, triangles r = 0..20
+PASS arms m = 2..32, order and exterior controls, fill ranks, added weight bound = 9/46
+REJECT reverse drive alone (drift)
+REJECT reuse this certificate at p = 4/5 (drift)
+REJECT remove all correction terms (drift)
+REJECT invalid translation (unequal shapes)
+REJECT wrong singleton sign (increment)
+PASS all local checks and negative controls. The probability arguments are in proof.md.
