@@ -1,0 +1,12 @@
+PASS constraint propagation by polynomial grid (1125 nodes), R' = 23/162 on sample
+PASS rejected mutation at scalar curvature derivative
+PASS exact 9-cycle, rate gaps, transverse zeros at 1 and 4, Codazzi
+PASS odd-era samples, both transverse derivatives and prefix schedule to length 5
+PASS rejected mutation at era permutation
+PASS exact metric jet at t=1, z=0, vacuum and dual test
+PASS exact metric jet at t=1, z=1, vacuum and dual test
+PASS exact metric jet at t=1, z=-1, vacuum and dual test
+PASS central spatial Ricci in fibre direction
+PASS rejected mutation at twist offsets
+PASS rejected mutation at 4D Ricci
+Local algebra only. Infinite-time existence requires the written proof.
