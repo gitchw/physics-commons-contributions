@@ -1,0 +1,9 @@
+PASS pair probabilities and reversed-imaginary-phase negative control
+PASS scalar forward/backward consistency < 1e-12
+PASS negative control, dropping p produces error > 1e-3
+Two measured stages, d=640, r=64, trials=12, arguments=3
+Mean absolute transform error 0.000616, missing-p control 0.136463
+Maximum squared lift norm 1.676200
+PASS split Poisson counts and noncommuting adaptive compression
+PASS window inversion and alternating-sign negative control
+All local diagnostics passed. These are not a proof or an official checker.
