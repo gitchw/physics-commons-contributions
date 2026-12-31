@@ -1,0 +1,15 @@
+fermion traces R*, (R*)^3 = 5/3, 125/27; a4 = 55/48, c4 = 25/24
+vacuum block c =   -40, simple-pole coefficient = 2475/11392
+vacuum block c =   -13, simple-pole coefficient = 225/4472
+vacuum block c = -25/2, simple-pole coefficient = 0
+vacuum block c =   -12, simple-pole coefficient = -75/1216
+vacuum block c =    -6, simple-pole coefficient = -975/128
+vacuum block c =  -9/2, simple-pole coefficient = -200
+crossing: singular endpoint and three inconsistent residuals rejected
+modes: Jacobi gives D^2/6 - 2 L(-2)/3; roots -1/2, 0 retained
+characters: theta vs Virasoro through q^40; q^(5/2) W(4)=0, A(4)=2
+gauging: all intermediate outer Laurent coefficients agree
+u^0 through u^20: 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 2
+negative: keeping only outer k=0 first fails at u^10, got 2
+zero modes: empty, vacuum and defining doublet tests passed
+PASS: local arithmetic checks only, no official verifier or 4d existence test
