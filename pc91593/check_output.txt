@@ -1,0 +1,13 @@
+PASS scalar lemma: 600 complex trials, ties, zero caps and weights
+PASS negative: 5 exact one-row witnesses refute factor 1
+PASS quantum: 80 causal factors, 40 Choi and coherent overlap tests
+PASS negatives: product projector, dephased b, missing rank factor
+PASS ports: 24 instruments at M=1,2,4, kernels and zero weights
+PASS averaged fidelity lower bound and wrong-conjugation negative
+PASS exact types: 4096 strings, 816 joint types, both cap regimes
+PASS 200 prefix laws including equality and biased-prefix negatives
+PASS example: 10 explicit matrices, 1000 subthreshold rates, threshold
+PASS negative: fixing the two labels loses the symmetric zero-rate optimum
+Zero-rate feedback base = 129/625, one-way upper base = 81/625
+PASS entangled family: 10 complex matrices, 1000 subthreshold rates, threshold
+PASS finite diagnostics only. No official checker or proof certification.
