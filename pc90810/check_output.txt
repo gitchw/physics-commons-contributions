@@ -1,0 +1,21 @@
+ground shift -1.000000000  curvature correction -0.166666667
+PASS complex recoil integral (4 cases), angular rates and thresholds
+PASS boundary rates, canonical weights and folded Cauchy transform
+PASS creation and removal residuals on 35 occupations
+NEGATIVE dropping earlier removals gives max error 0.0549562
+PASS time and resolvent normalization at three gaps
+beta  scaled mobility  scaled difference from 1/2 times beta
+   5    0.578855860     0.3942793
+  10    0.569609271     0.6960927
+  20    0.536598795     0.7319759
+  50    0.515007700     0.7503850
+ 100    0.507569996     0.7569996
+ 256    0.502973295     0.7611635
+ 512    0.501489298     0.7625205
+probe 0  extrapolated slope 0.7638776  target 0.7638889
+probe 1  extrapolated slope 0.3394952  target 0.3395062
+probe 5  extrapolated slope 0.0623543  target 0.0623583
+NEGATIVE omission of angular gain gives slope at 512 of 0.2079316
+NEGATIVE eps=0.01  small probe values 1.570796 158.624721 9.901e-07
+NEGATIVE eps=0.0001  small probe values 1.570796 15709.533807 9.999e-13
+PASS local consistency checks only. No official checker or DC verdict.
