@@ -1,0 +1,6 @@
+PASS 1250 rational square tests, residual, second axis, wrong shear rejected
+PASS odd flux on 225 points, 51 chords, even-test cancellation rejected
+PASS 50 taper scales, join bounds, untilted taper and half-line rejected
+PASS 100 Cantor stages, antipodal mass 2, half normalization rejected
+PASS 100 five-leaf jet tests, dropping the join error rejected
+Scope: finite algebra checks only. The analytic proof needs expert review.
