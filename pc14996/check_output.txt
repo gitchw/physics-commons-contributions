@@ -1,0 +1,7 @@
+first visits: 1995 accepted, 2379 repeat visits rejected
+address order: 236196 comparisons passed, 243 corruptions rejected
+surrounded-ray rule: 1024 shift/reset histories passed
+common-growth control: one prescribed bound fails after a shared prefix
+binary64 log lifts: 26082 checks passed, oversized branch rejected
+attracting control c=-2: separating line verified analytically, 101 samples consistent
+PASS: finite diagnostics only. No official checker or proof certification.
