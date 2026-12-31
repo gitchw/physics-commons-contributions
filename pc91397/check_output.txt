@@ -1,0 +1,16 @@
+3+3 unit menus: 4096 tables, 85 orbits, 66 tight orbits, 3220 tight tables (Q)
+three labels, three copies: orders=12,12 unrestricted=0 d=1152 rank=1152 (mod 1009) loss=11 gap=1
+endpoint search m=3: 3 copies need 3 colours, 2 copies allow 2
+rejected: ordered minimum
+with point-to-point edge: orders=12,12 unrestricted=0 d=1225 rank=1225 (mod 1009) loss=11 gap=1
+asymmetric weighted: orders=8,8 unrestricted=0 d=166 rank=166 (Q) loss=15/2 gap=1/2
+rejected: Choi normalization
+rejected: no strict violation
+rejected: PSD
+rejected: two-output dependence
+rejected: Bob output
+rejected: Alice output
+perfect matching (Yu): orders=2,2 unrestricted=0 d=12 rank=12 (Q) loss=97/52 gap=7/52
+two balanced components: d=48 rank=47 (Q)
+rejected: insufficient saturating rank
+PASS: exact checks of finite examples and controls
