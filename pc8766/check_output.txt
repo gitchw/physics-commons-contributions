@@ -1,0 +1,10 @@
+finite minimum - 12 paths, 4096 fields, max squared sum 13
+negative test passed - discarded overlapping run
+last steps at first entry - 3764 suffixes
+negative test passed - shell too thin
+negative test passed - lowered huge exterior edge
+two visits - 384 splice checks
+negative test passed - missing high-edge premise
+product integration - both sides 2720/81 close fields 21
+negative test passed - reversed likelihood sign
+PASS - auxiliary finite tests only. No official checker or proof certification.
