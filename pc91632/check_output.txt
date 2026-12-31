@@ -1,0 +1,13 @@
+PASS angular commutator on 70 Laurent monomials and harmonic background
+PASS dilation coefficients and Hill mean
+PASS radial square on 9 profiles and centered primitive on 1 profile
+PASS angular and Newton factors, squared spectral coefficient = 729/8
+PASS lower = 45/28 upper squared = 200/81 squared gap = 7225/63504
+REJECT reversed curvature -> angular commutator
+REJECT reversed interaction -> dilation coefficients
+REJECT omitted inverse square -> radial term
+REJECT wrong primitive factor -> interpolation coefficient
+REJECT overstated belt bound -> angular bound
+REJECT weaker bound loses separation -> strict contradiction
+REJECT missing sphere factor -> Newton factor
+PASS 7 negative tests. Analytic arguments require expert review.
