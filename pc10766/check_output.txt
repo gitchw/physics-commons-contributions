@@ -1,0 +1,16 @@
+PASS - scaled center separation after common factor = 7/12
+PASS - coefficient magnitude, kick power and small twist inequality
+PASS - polar displacement has positive d-exponent 1/2
+PASS - scaled interpolation derivative has positive d-exponent 1/6
+PASS - accumulated angular Taylor error has positive d-exponent 1/2
+PASS - accumulated radial remainder has positive d-exponent 3/2
+PASS - accumulated angular remainder has positive d-exponent 2
+PASS - hyperbolic square, translation determinant and crossing margins
+REJECTED as expected - coincident scaled centers
+REJECTED as expected - scaled interpolation derivative
+REJECTED as expected - accumulated radial remainder
+REJECTED as expected - translations of rank less than two
+REJECTED as expected - missing side crossing
+PASS - rational-grid and accumulated rotation error margins
+REJECTED as expected - rotation error too large
+PASS - finite arithmetic only. Analytic inputs and existence require review.
