@@ -1,0 +1,11 @@
+Q and T series through t^30: OK
+det(first seven quadratic columns) = 11256058217869567066112/45
+two dependencies, rank 14, first minor sign = -1
+positive shifted coefficients, floors after monic normalization = [9289989910348, 913938177585, 38521372719, 901742963, 12661701, 106644, 498, 1]
+phase relations and signed deletion minors = [2, -3, 4, -5, 6, -7, 8]
+Gram-preserving parity permutations = 8 of 576
+algebraic negative controls rejected: 5 of 5
+explicit block: phase exclusions and all 568 forbidden permutations separated
+fifth-order derivative terms: -20/9 + 4/3 = -8/9
+periodic lift: raw and corrected a^4 coefficients = -3, extra factor rejected (-1), total negative controls 6 of 6
+independent curvature-integral comparison for W1 and W2: 16 rows agree
