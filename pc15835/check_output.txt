@@ -1,0 +1,7 @@
+period 56: crossing error 1.710E-82, min endpoint distance 2.009E-2, field error 1.099E-14
+period 395: crossing error 9.956E-82, min endpoint distance 2.601E-3, field error 3.773E-12
+period 780: crossing error 2.180E-82, min endpoint distance 1.301E-3, field error 1.069E-10
+Rejected: itinerary
+Rejected: parallel crossing or height
+Rejected: scaled field
+PASS (numerical cross-check only)
