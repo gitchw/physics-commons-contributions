@@ -1,0 +1,18 @@
+S146/S165 vs limit 37 samples, max u*gap 0.2346412
+REJECT double the profile scale X
+REJECT half the required Fourier grid spacing
+Fourier grid 10 columns, 256 nodes, retained trace 5.0 retained min modulus 0.0008528
+Pair tests 180 nonzero splits and 6 coincidences
+REJECT swap only one party
+REJECT omit the odd-sector sign correction
+REJECT assume global even implies local even
+Partial traces 7 including product, Bell-like, tied and dilute cuts
+REJECT drop one necessary check for the chosen words
+Syndrome test 8 distinct words, excluded mass 0.002031042
+Integer schedule 1048576 copies, 4 vertices, 31 steps
+REJECT omit the reverse Bell factors
+Sparse blocks 2620 weighted strings, including zero and single types
+REJECT assume C participates in every single event
+REJECT merge triple events into the blank C label
+REJECT decode singles using only presence bits
+PASS finite diagnostics only. No official checker or proof certification.
