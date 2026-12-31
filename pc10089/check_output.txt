@@ -1,0 +1,14 @@
+PASS  Gaussian Fourier sums at four noise levels, (3), angle and fine probes
+NEG   1 - cos(X)/2 has larger expectation after a uniform angle
+PASS  Exact tree determinants for 3, 8 and 15 nonroot grid points
+NEG   A direct diagonal bound by 3 fails before tree subtraction (7)
+PASS  Connected determinants versus directed cycles for orders 2 to 7
+NEG   Summing all permutations without fixing a root overcounts
+PASS  Covariance bracket near zero and integrability with a half-power gain
+NEG   The bare 4pi pair and the 6pi pair with just one power are marginal
+NEG   An independent fair choice of additive shift 0 or 7 changes full tests
+PASS  Gradient signs and the small-shift fallback in (13)
+NEG   The heat error envelope alone need not preserve half the step
+PASS  Dyadic estimate for p = 2, 3, 6 and three mass scalings
+NEG   With m = 1/L the terminal error term 1/(mL) stays at one
+Finite checks passed. The continuum argument requires mathematical review.
