@@ -1,0 +1,6 @@
+PASS graph projection and phase derivative: 250 tests
+PASS projective rotation and recapping: 18 exact tests
+PASS Fermat line cancellation: 56 exact tests
+PASS simultaneous positivity and strict cutoff
+PASS six negative controls rejected
+Finite checks only. The Floer argument requires expert review.
