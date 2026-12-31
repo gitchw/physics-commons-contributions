@@ -1,0 +1,25 @@
+PASS Shifts: three orthogonal cut completions, compression minimum 1/16
+REJECT delete one kernel product
+REJECT delete one bit position
+REJECT understate the frame bound
+PASS balanced Shifts bound: L = 289, k = 6920
+PASS t = 2^-263: floor(log2(k)) = 2110
+REJECT omit singleton correction
+PASS 81 colorings, 8 column patterns, 24 frame tests, 252 POVM vertices
+PASS N = 1 floor(log2(1/t_N)) = 262
+PASS N = 2 floor(log2(1/t_N)) = 1347
+PASS parameter inequalities N = 1..5 and 250 parity identities
+REJECT omit response correction
+PASS finite model: 121 positive terms, 216 Born probabilities, including all four product zeros
+PASS qubit UPB: m = 3 rows = 4
+PASS qubit UPB: m = 4 rows = 6
+PASS qubit UPB: m = 5 rows = 6
+PASS qubit UPB: m = 6 rows = 8
+PASS qubit UPB: m = 7 rows = 8
+PASS qubit UPB: m = 8 rows = 12
+REJECT coincident complementary vectors
+PASS sample constructions for m = 3..24
+PASS partition and relative-width checks 6066
+PASS general parity and resource bounds m=3..10
+PASS two near points and one far point, corrected triple entries 729
+PASS finite checks only. The general result requires the proof.
