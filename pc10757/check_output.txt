@@ -1,0 +1,29 @@
+Finite checks only. No decision of genericity or proof verification.
+Affine ODE returns (numerical, absolute gaps rounded to five decimals)
+  d=2 b=0 a=0.000 order gap=0.00000
+  d=2 b=0 a=0.002 order gap=0.00000
+  d=2 b=1 a=0.000 order gap=4.99840
+  d=2 b=1 a=0.002 order gap=4.88175
+  d=3 b=0 a=0.000 order gap=0.00000
+  d=3 b=0 a=0.002 order gap=0.00000
+  d=3 b=1 a=0.000 order gap=1.09315
+  d=3 b=1 a=0.002 order gap=1.10712
+  d=4 b=0 a=0.000 order gap=0.00000
+  d=4 b=0 a=0.002 order gap=0.00000
+  d=4 b=1 a=0.000 order gap=0.32475
+  d=4 b=1 a=0.002 order gap=0.31458
+Local direction count only (split examples need not be generic)
+  d=2 affine zeros=4 directions=3 branches=11
+  d=3 affine zeros=9 directions=4 branches=22
+  d=4 affine zeros=16 directions=5 branches=37
+  d=6 affine zeros=36 directions=7 branches=79
+  radial leading field rejected by the direction test
+Fixed points, binary returns and surface controls
+  double root, two simple branches, split and commuting controls passed
+  nonlinear=False distinct normalized contacts=1
+  nonlinear=True distinct normalized contacts=16
+  deleted=0 surviving depth-11 nodes=2048
+  deleted=2 surviving depth-11 nodes=1536
+  overlap and early blockage detected
+  mod-2 rank gains: separate holes 3, nested pair 1, filled face 0
+PASS
