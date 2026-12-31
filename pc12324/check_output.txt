@@ -1,0 +1,30 @@
+power covariance: -3 <= -3
+power radius/spacing: -33/2 <= 0
+power source: 10 <= 10
+power mismatch stress: -18 <= -18
+power cutoff tensor: -36 <= -18
+power quadratic projection: -39/2 <= -18
+power sampling and ramps: -18 <= -18
+power linear interaction: -18 <= -18
+power corrector: -18 <= -18
+power corrector derivative L2: 25 <= 69
+REJECT crude primitive: -3 > -18
+DECAY 1 core -3/2 Q -3
+DECAY 6501/6500 core -6407/4334 Q -19447/6501
+DECAY 101/100 core -21/202 Q -247/101
+DECAY 93999907/93000000 core -25947/187999814 Q -226004929/93999907
+REJECT decay 94/93 core 0 Q -113/47
+REJECT decay 94000093/93000000 core 25947/188000186 Q -225995071/94000093
+REJECT decay 3/2 core 91/2 Q 47/3
+PASS finite differences in core, exterior, cutoff and tail
+REJECT reversed travel direction
+PASS area quadrature for impulse and radius derivative at 3 radii
+REJECT unit impulse without rescaling
+PASS segment and orbit modes for odd and even direction parameters
+PASS one lap and occupation for constant and two variable radii
+REJECT unweighted occupation at variable radius
+PASS source versus divergence with both ramps and varying radius
+REJECT opposite divergence sign and missing radius derivative
+PASS compact-test values on two sample shears
+REJECT zero final shear as a witness
+PASS local diagnostics only. No PDE proof or official verdict by code.
