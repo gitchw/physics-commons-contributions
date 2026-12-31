@@ -1,0 +1,12 @@
+PASS 14 vertices, 0 < vertical scale <= 1/100, strict exits > 1/25000
+PASS 87 open sectors from triangular facets cover the circle
+REJECT directions limited to one open half-plane
+PASS weak lift height 584571570711493049117385257864557924042001530791167189/614881867001330721057150241212066289047549074117700000
+PASS projected centroid (0,0), 12 zero maximal derivatives in dot units
+NEGATIVE direct compression at 1/100 gives unstable labels [0, 7, 8, 9, 10, 11, 12]
+PASS 15 vertices after adding one point, same scale interval and strict bound
+REJECT omitted point - strict margin
+REJECT misplaced point - strict margin
+REJECT duplicate - duplicate label
+REJECT flattened - flat hull or nonextreme label
+PASS arithmetic only, delta^2/40 = 1002001/4000000000000000
