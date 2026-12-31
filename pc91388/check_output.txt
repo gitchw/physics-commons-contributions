@@ -1,0 +1,29 @@
+$ python -B -S verify.py
+counts in pattern order: 9 9 9 7 7 29 49 49 163 163
+masks before frame deletion: 494
+frame origin and differences: 5 3 2 12 8 20 36 69 133 261 517 1029 2053 4677 8901 17029 299013 339973 364549 401413 569349 1089541 2113541 4227077 8392709 16781317
+rows, sites, order: 468 25 493
+site exponents mod 32: 4 4 20 20 20 20 23 7 23 23 23 23 6 7 17 6 7 17 17 23 17 4 21 30 30
+changed edges: 95
+target pair masks: 3 12 20 24 36 40 48 129 130 132 136 192 257 258 260 264 320 513 514 516 520 576 640 768 1152 1280 1536 2049 2050 2052 2056 2112 2560 3072 4097 4098 4100 4104 4160 4224 4352 5120 6144 8320 8448 8704 10240 12288 16385 16386 16388 16392 16448 16896 17408 20480 24576 65600 65664 69632 81920 262145 262146 262148 262152 262272 266240 270336 327680 524352 524416 528384 540672 786432 1048577 1048578 1048580 1048584 1048704 1052672 1056768 1114112 1572864 8388736 8392704 8396800 8454144 8519680 12582912 16777344 16781312 16785408 16842752 16908288 20971520
+dual terms by degree: 267 1352 4814
+phase checks by degree 1..5: 25 300 2300 12650 53130
+rank after any row deletion: 25
+dual residue mod 8: 4
+negative test passed: phase degree 1
+negative test passed: phase degree 1
+negative test passed: phase degree 2
+negative test passed: dual row
+negative test passed: dual residue
+negative test passed: axis rank
+PASS
+
+$ python -B -S cross_check.py
+direct rank checks: 468
+row expansion passed for order 493
+weighted initial charge mod 16: 8
+row expansion passed for order 719
+Titov counts in pattern order: 9 9 9 7 7 105 105 105 182 182
+Titov rows, sites, order, changed edges: 694 25 719 5
+savings in triple patterns, patterns ending in 8, total: 38 188 226
+PASS
