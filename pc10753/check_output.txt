@@ -1,0 +1,11 @@
+PASS  two cross-axis orientations, nonlinear return and shooting derivative
+PASS  two unequal winding counts, three parameters and inverse transport
+PASS  cancelled powers and opposite-axis reconstruction
+REJECT  extra turn keeps the axial endpoint coordinate but moves the mark
+PASS  multiplier -1 is allowed
+REJECT  double circuit has multiplier 1 and the power gap fails on a real wall
+REJECT  derivative agreement alone and a displaced gate center
+REJECT  tangency at s=0 in the regular plaque intersection test
+PASS  sampled nonvanishing top pair
+REJECT  bounded-length simple loops can escape at a common top zero
+Completed local checks only. No official checker and no numerical proof.
