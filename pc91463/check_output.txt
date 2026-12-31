@@ -1,0 +1,59 @@
+joint square upper 2.6987705118, Z variation upper 0.0168625179
+strip component 1: scaled derivative upper 0.7497238075
+strip component 2: scaled derivative upper 0.5147385293
+strip component 3: scaled derivative upper 0.5994980277
+PASS: auxiliary strip bounds
+q [0.00000000, 0.01562500]  W' lower 3.37640
+q [0.01562500, 0.03125000]  W' lower 2.25288
+q [0.03125000, 0.04687500]  W' lower 1.73341
+q [0.04687500, 0.06250000]  W' lower 1.39896
+q [0.06250000, 0.07812500]  W' lower 1.15832
+q [0.07812500, 0.09375000]  W' lower 0.97125
+q [0.09375000, 0.10937500]  W' lower 0.80654
+q [0.10937500, 0.12500000]  W' lower 0.65739
+q [0.12500000, 0.14062500]  W' lower 0.51192
+q [0.14062500, 0.15625000]  W' lower 0.36382
+q [0.15625000, 0.17187500]  W' lower 0.20911
+q [0.17187500, 0.18750000]  W' lower 0.04554
+q [0.18750000, 0.20312500]  bracketed, 0.27 < H_min < 0.28, W'' upper -10.18649
+q [0.20312500, 0.21875000]  W' upper -0.10968
+q [0.21875000, 0.23437500]  W' upper -0.29290
+q [0.23437500, 0.25000000]  W' upper -0.48329
+q [0.25000000, 0.26562500]  W' upper -0.67830
+q [0.26562500, 0.28125000]  W' upper -0.87472
+q [0.28125000, 0.29687500]  W' upper -1.06910
+q [0.29687500, 0.31250000]  W' upper -1.25786
+q [0.31250000, 0.32812500]  W' upper -1.43760
+q [0.32812500, 0.34375000]  W' upper -1.60522
+q [0.34375000, 0.35937500]  W' upper -1.75813
+q [0.35937500, 0.37500000]  W' upper -1.89428
+q [0.37500000, 0.39062500]  W' upper -2.01222
+q [0.39062500, 0.40625000]  W' upper -2.11106
+q [0.40625000, 0.42187500]  W' upper -2.19040
+q [0.42187500, 0.43750000]  W' upper -2.24246
+q [0.43750000, 0.45312500]  W' upper -2.28326
+q [0.45312500, 0.46875000]  W' upper -2.30544
+q [0.46875000, 0.47656250]  W' upper -2.32771
+q [0.47656250, 0.48437500]  W' upper -2.32556
+q [0.48437500, 0.49218750]  W' upper -2.31727
+q [0.49218750, 0.50000000]  W' upper -2.30568
+q [0.50000000, 0.50781250]  W' upper -2.29093
+q [0.50781250, 0.51562500]  W' upper -2.27312
+q [0.51562500, 0.52343750]  W' upper -2.25234
+q [0.52343750, 0.53125000]  W' upper -2.22860
+q [0.53125000, 0.53906250]  W' upper -2.20181
+q [0.53906250, 0.54687500]  W' upper -2.17175
+q [0.54687500, 0.55468750]  W' upper -2.13791
+q [0.55468750, 0.56250000]  W' upper -2.09928
+q [0.56250000, 0.57031250]  W' upper -2.05373
+q [0.57031250, 0.57812500]  W' upper -1.98739
+min qU 1.13832, max L_HHH -0.114629, max right P2 -2.27738, min left P2 5.33367
+limit half-height [0.02507329, 0.02518548], small-step coefficient [0.296591, 0.519000], large-step coefficient [0.986078, 1.001951]
+PASS: peak convexity inequalities, limiting level and both expansions
+PASS: positivity of d', one simple zero of W', overlap at T=9
+negative control 1 rejected: positive sign
+negative control 2 rejected: negative sign
+negative control 3 rejected: Taylor range
+negative control 4 rejected: second exponent needs 2*.032+.04
+negative control 5 rejected: joint integral needs 1.6+.5
+negative control 6 rejected: curvature signs
