@@ -1,0 +1,13 @@
+PASS period-four matchings = 1920, frozen templates = 12
+PASS full-period overlap distinguishes all 12 templates in 16 phases
+PASS negative control: one full star does not determine a template
+PASS negative control: two template exteriors force a unique 4x4 filling
+PASS 5x5 template-pinned completion counts = [8, 8, 8, 8, 13, 13, 13, 13, 60, 60, 60, 60]
+PASS 6x5, 12 template boundaries: fillings=1295, exactly one=0
+PASS negative control: an 8x4 fiber has two separated non-template atoms
+PASS 10x4, 12 template boundaries: fillings=7204, both=12, exactly one=4, max HS^2=5/18
+PASS 12x4, 12 template boundaries: fillings=45843, both=12, exactly one=36, max HS^2=55/144
+PASS lozenges per vertex = 12, intersecting neighbors = [28, 28, 28]
+PASS spare butterflies in 12 templates, 1024 marked translations
+PASS negative control: half the stated collar fails the containment test
+PASS 160 split and padded multiplicity tests
