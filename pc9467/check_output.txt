@@ -1,0 +1,8 @@
+PASS  Z[C5] unit and inverse multiply to 1 in both orders, unit is not +/-t^j
+PASS  negative: 2-t has augmentation 1 but regular determinant 31
+PASS  negative: proposed inverse of 1-t+t^2 fails for 2-t
+PASS  n=3..64: the two relative vanishings cover exactly k=0..n-1
+PASS  negative: injective boundary [2] has H_n=0 and H^n=Z/2
+PASS  collar scale verified, opposite log-shift fails at all 6 samples
+PASS  negative: unit translation on T*S^1 preserves the two-form, period=1
+Scope: finite algebra and example checks only. No official checker.
