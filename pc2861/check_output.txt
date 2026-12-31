@@ -1,0 +1,12 @@
+PASS cubic endpoint values 1405/4096 and -4532216/1953125
+PASS 40 exact bisections give [16681930755843/10995116277760, 4170482688961/2748779069440]
+PASS simultaneous first variations at two simple parabolic points
+PASS 64 exact fixed-point ratio checks on real model germs
+PASS split critical values for multiplicities 2 through 8
+PASS 15 disk derivatives and strict Harnack integration identities
+PASS orbit comparison sum including zero derivative
+PASS rejected same-sign bracket (missing sign change)
+PASS rejected opposite cuts (unmatched parabolic directions)
+PASS rejected omitted quadratic term (disk derivative)
+PASS rejected dropped restart term (block sum)
+Local arithmetic only. No official or numerical dynamics verdict.
