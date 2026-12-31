@@ -1,0 +1,21 @@
+Arithmetic modulo 1009 for ranks, integers for counts and grid
+cubic m=4, 30 distinct simple chart roots, 60x80 matrix, rank=54
+integer elimination: 54x54 minor = 13 modulo 1009
+homogeneous coefficient check: rank=54, stacked rank=54, 30/30 row spans agree
+negative: last axis has singular fixed equations diag(0,9,-10), excluded
+negative: first 26 chart points alone cannot certify 54, rank=52
+quadratic m=3, 7 points, rank=6
+quadratic m=4, 15 points, rank=20
+quadratic m=5, 31 points, rank=45
+shadow m=4 r=2: top=19 low=10 sum=29 vs 27
+shadow m=5 r=3: top=91 low=14 sum=105 vs 102
+shadow m=6 r=4: top=373 low=18 sum=391 vs 375
+shadow m=7 r=5: top=1437 low=22 sum=1459 vs 1383
+shadow m=8 r=6: top=5438 low=26 sum=5464 vs 5145
+shadow m=8 r=4: top=1472 low=26 sum=1498 vs 987
+chart tests m=4 r=2: 7 characters, missing ranks=2
+chart tests m=5 r=2: 15 characters, missing ranks=0
+chart tests m=5 r=3: 75 characters, missing ranks=0
+negative: quadratic power map at [1,1,0] is simple with zero shifted trace
+negative: cubic power map violates Fact 2 on all 81 affine grid points
+PASS: local certificate and examples only. No official machine checker.
