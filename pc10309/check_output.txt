@@ -1,0 +1,13 @@
+PASS  flux, square, weighted determinant, chord endpoints and odd trace
+PASS  raw tanh energy, bending, and second moment including zero jump
+PASS  5 angles x 10 moments x 3 observations from walls and raw profiles
+PASS  angular flux balances, cumulative laws, atoms and one-sided limits
+PASS  uniform versus endpoint gradient moments, normal fractions 3*pi/16 and 0
+PASS  identical bending fractions 64/125 can have unequal gradient moments
+PASS  support function, taper margins, join bounds, well variance and scaling
+PASS  24 gap stages, tail lengths, raw bisector integrals and axis mass
+PASS  weighted chord equation, kernel rescaling and rotated tensor contraction
+PASS  rejected unweighted chord sampling
+PASS  rejected missing atom/tail, doubled atom, half cost, linear split and bad shift
+PASS  rejected reversed ridge flux and pointwise balance across shared atoms
+Finite checks only. No continuum proof or official checker verdict.
