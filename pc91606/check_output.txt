@@ -1,0 +1,12 @@
+PASS shell balance, homogeneity, weighted triangles and ball aggregation
+PASS conditional moments and Gram bounds through degree 9
+PASS vertex expansion on asymmetric polynomials in 3, 4, 7, 14, 23 coordinates
+PASS frozen variances on powers up to 128 near a simplex vertex
+PASS b_13 = 68694986435/8416939474944 tail = 11/28 complete-graph gap >= 1/100
+PASS both route directions, path loads and final constants
+REJECTED flat piston density
+REJECTED jump outside triangle
+REJECTED missing ordered cross terms
+REJECTED unrestricted tiny return energy
+REJECTED omitted inverse permutation
+PASS all local checks. These tests do not certify the infinite-dimensional proof.
