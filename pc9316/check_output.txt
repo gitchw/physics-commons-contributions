@@ -1,0 +1,22 @@
+masses=(1.0, 0.012, 0.008) N=48 slope interior=0.021637 whole-grid=0.0221
+masses=(1.0, 0.012, 0.008) N=96 slope interior=0.021637 whole-grid=0.02192
+masses=(1.0, 0.012, 0.008) N=192 slope interior=0.021638 whole-grid=0.02181
+masses=(0.008, 0.012, 1.0) N=48 slope interior=1.5939 whole-grid=-2.527
+masses=(0.008, 0.012, 1.0) N=96 slope interior=1.5595 whole-grid=716.5
+masses=(0.008, 0.012, 1.0) N=192 slope interior=1.5512 whole-grid=4.098
+masses=(1.0, 1.0, 1.0) N=48 slope interior=2.9097 whole-grid=3.086
+masses=(1.0, 1.0, 1.0) N=96 slope interior=2.908 whole-grid=3.016
+masses=(1.0, 1.0, 1.0) N=192 slope interior=2.9076 whole-grid=2.974
+delta=1e-3 max light cost=2.1970113 light H/U=[-3.4536501,-2.6174278] heavy H/U=-8.749E-4..-8.745E-4
+delta=1e-9 max light cost=2.1637078 light H/U=[-3.0041640,-2.9958437] heavy H/U=-8.750E-10..-8.750E-10
+delta=1e-21 max light cost=2.1633744 light H/U=[-3.0000004,-2.9999996] heavy H/U=-8.750E-22..-8.750E-22
+equal masses H/U=-1.4000 (heavy-middle node test fails as expected)
+costs naive=1.48096 < budget=1.60714 < two-stage=1.73394
+squared passages: [1, -1, 1, -1] zero impact rejected
+reflected spiral local degrees (middle one tangent): [-1, -1, 1]
+spin d=0: determinant < 1e-7 (degenerate control)
+spin d=0.0001: absolute frame determinant 3.02467e-09
+spin d=0.01: absolute frame determinant 2.86326e-05
+spin d=0.45: absolute frame determinant 1.35994e-02
+spin d=1.5: absolute frame determinant 2.72629e-02
+PASS: auxiliary checks only. No official checker or orbit certificate.
