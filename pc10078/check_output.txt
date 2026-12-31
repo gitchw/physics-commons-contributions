@@ -1,0 +1,18 @@
+PC-10078 | offline algebra only | no official checker
+PASS      heat, weights, time integrals and exponent margins
+REJECTED  zero cutoff slack at delta=1/8
+REJECTED  remainder slower than mode
+PASS      ordered stress coefficients and cell reconstruction
+REJECTED  missing V tensor y
+REJECTED  background stress counted twice
+REJECTED  reversed image sign
+REJECTED  exterior stress omitted
+PASS      finite-source low/high recurrence and terminal condition
+REJECTED  positive backward sum
+REJECTED  shifted backward exponent
+PASS      Fourier projection on 124 frequencies x 9 tensor entries
+REJECTED  pressure projection omitted
+PASS      force rescaling and energy work on exact shear ODE
+REJECTED  force divided by viscosity only once
+REJECTED  wrong sign of force work
+DONE      no profile, spectrum or PDE existence certified
