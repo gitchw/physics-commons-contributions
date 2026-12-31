@@ -1,0 +1,20 @@
+PASS rough symmetric ring N=47 W=15 cells=19, no nonidentity shift
+PASS negative: band hole
+PASS negative: nonstochastic
+PASS negative: omitted seam
+PASS negative: wrong pole
+PASS exact column, pole, energy and current, lambda = 1/16
+PASS negative: wrong pole
+PASS exact column, pole, energy and current, lambda = 1/4096
+PASS negative: missing sign
+PASS deterministic two-sign identity for a wrapped interval
+PASS negative: fixed zero seam flux
+PASS independent primal and dual energies with optimized circulation
+PASS residual inequality on a repeated eigenspace and nearby vectors
+PASS negative: missing radius squared
+PASS mixed energy normalization, endpoints and spectral compression
+PASS Lorentzian reciprocal and positivity
+PASS rank inclusions, inner and outer: 7007 552
+PASS negative: submicroscopic lower bound
+PASS exact height range for the scale inequality
+Supplementary finite checks only. No asymptotic or official verdict.
