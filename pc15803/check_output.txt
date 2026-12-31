@@ -1,0 +1,16 @@
+PASS rational bounds: w < 1/80, d <= 0.017296, excluded < 0.04
+PASS negative control: auxiliary radius 1e-5 exceeds the proof budget
+PASS spectra: free, both endpoints, two empty-window countertests
+PASS angle vs currents: rho=0.71, c=0.08, q=0, histories=57, vacuum supports=14, value=1.002394382+0.000000000i
+PASS angle vs currents: rho=0.71, c=0.16, q=0, histories=57, vacuum supports=14, value=1.009589632+0.000000000i
+PASS angle vs currents: rho=0.71, c=0.08, q=1, histories=57, vacuum supports=0, value=0.002164240+0.000000840i
+PASS angle vs currents: rho=0.03125, c=0.08, q=0, histories=57, vacuum supports=14, value=1.000000007+0.000000000i
+PASS negative control: omitting disconnected vacuum families changes Z
+PASS magnetic projection: L=4, length=0, norm2=0.00000000
+PASS magnetic projection: L=4, length=1, norm2=0.34375000
+PASS magnetic projection: L=5, length=2, norm2=0.43781818
+PASS magnetic projection: L=6, length=3, norm2=0.47119609
+PASS magnetic projection: L=5, length=5, norm2=0.20000000
+PASS winding: closed currents need not have zero direction sum
+PASS negative controls: zero momentum excluded, harmonic flux necessary
+Local diagnostic checks only. No official checker exists for PC-15803.
