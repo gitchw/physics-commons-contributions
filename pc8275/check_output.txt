@@ -1,0 +1,13 @@
+PASS 13 moving graphs, direct vertical integration, mass and momentum < 1e-9
+PASS graph and harmonic variations, both linearizations < 3e-13
+REJECT missing gravitational flux and missing shape transport
+PASS exact harmonic traces and central differences, modes 1, 2, 3, 6
+REJECT treating the unbordered first harmonic as invertible
+PASS tangent family moment slope at a=0.001 and degeneracy at a=0
+PASS lifted flat energy at zero, near-zero and ordinary frequencies
+REJECT inverting the lifted derivative on all nonconstant torus modes
+PASS 4096 factorial products and 64 pairs of derivative weights
+PASS exponent margins at order 800, tail 116/3 and quadratic 6
+REJECT closing these bounds at high order 600
+REJECT dropping an arbitrary order-delta frequency shift at time 1/delta
+Consistency tests only. No numerical check of Euler existence or validity.
