@@ -1,0 +1,8 @@
+Prime and integer PPT identity OK
+Jacobian determinants mod 7001: [6512, 4708, 3727, 3418, 6207, 244, 3088, 5543, 400, 4117, 949]
+Alice six-subsets: 3003
+Bob nine-subsets with anchor: 2002
+Anchor determinant 4. Kernel rank >= 15 and range rank >= 45
+Affine constraints 11. Product span 19. Infinity cubic rank 4
+Controls OK: wrong weight, nonroot, duplicate ray, pivot, lift, failure accounting
+PASS (finite certificate only)
