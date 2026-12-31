@@ -1,0 +1,24 @@
+Local consistency checks only. No official checker.
+Mass scaling, flat heat and exchange
+  t=0.00  flat pair=0.50000000  pair exchange=0.03125000
+  t=0.02  flat pair=0.49997500  pair exchange=0.03123906
+  t=0.50  flat pair=0.48477181  pair exchange=0.02525731
+  t=2.00  flat pair=0.32402714  pair exchange=0.00226070
+  Gaussian center normalization passed for three mass and order choices
+Occupation tests
+  exact occupation expansion through (8,6) agrees with graded cycles
+  [4,2]=-1/50  [2,2]=13/72  rejected bosonic trimer
+Synthetic infinite spectra including a threshold and cancellation
+  shifts 0.25,0.80  heat=0.13062500  S moment=0.13062500
+  shifts 0.00,1.00  heat=0.25000000  S moment=0.25000000
+  rejected deleted threshold mode, gap=0.42545906
+  shifts 0.70,0.70  heat=0.00000000  S moment=0.00000000
+  shifts 0.90,0.20  heat=-0.15750000  S moment=-0.15750000
+  rejected divisor-preserving multiplier, shift=-0.14104740
+  discrete factor=0.750000  square-root cut=0.375000
+Static impurity 3+1, t = 0, 0.5, 1.25, 3
+  levels / limit  0.062500000 0.040242608 0.006867238 0.000024922
+  X,N,Smax,M=(6, 24, 12, 72)  0.062493876 0.040242206 0.006867359 0.000024930
+  X,N,Smax,M=(8, 48, 18, 144)  0.062499981 0.040242609 0.006867238 0.000024922
+  rejected reversed reflection at S=1 (-0.0447876 vs 0.0664437)
+PASS
