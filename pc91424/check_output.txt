@@ -1,0 +1,18 @@
+python -B verify.py
+PASS scaled moments, width, crossings, slope jumps, loss coefficient 2/70875
+PASS horizontal-belt derivatives, curvature bounds and reflection algebra
+PASS volume and tilt identities, gap bound, tent and all pivot constants
+PASS independent coarse split: 43/486000, 1/16000 and 1/40000
+rejected loss coefficient
+rejected mode curvature
+rejected homogeneity
+rejected log margin
+PASS four negative controls. Analytic arguments require separate review.
+
+python -B examples.py
+w, half-width, slope, ratios for multiplier shift, left/right jumps, penalized loss
+0.5 0.01 2.548947058e-55 1.000319043 0.9997692233 0.9997692233 1.000654104
+0.5 0.005 0.0 1.00007974 0.9999422765 0.9999422765 1.000163463
+0.674423704 0.01 -0.199953034 1.000316942 0.9947096122 1.004706328 1.000589306
+0.674423704 0.005 -0.1999882582 1.000079215 0.9974271584 1.002426748 1.000147269
+PASS four numerical examples. The loss check uses a common multiplier.
