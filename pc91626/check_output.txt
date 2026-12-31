@@ -1,0 +1,7 @@
+Ball size 94 | Fourier orbits 162 | overlap orbits 993
+Gluing checks 14976 | reduced words 3070
+All three parent directions agree up to permutation
+Positive leading minors 94 | determinant digits 996
+Certified coefficient 612151094934 / 1000000000000
+Rejected singleton leakage, unit visibility and a corrupted overlap
+PASS (local certificate only)
