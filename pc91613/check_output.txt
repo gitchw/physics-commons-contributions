@@ -1,0 +1,9 @@
+Rectangular constant, alternative Werner seed and radius: PASS
+Werner hypotheses (7 sizes), endpoint constants: PASS
+Embedded example: rank 523776 unnormalized PT eigenvalue -85/256
+Fourth moment inside, gap above scalar ceiling: PASS
+Fourth-moment boundary and both sides (12 cases): PASS
+SR-2 two-copy controls (Z, unit vector): 1 23/24 0 -1/2
+Negative control outside hypothesis: PASS
+Complex Wick quadrature (81 samples, two matrix identities): PASS
+All finite checks passed. No all-copy conclusion from sampling.

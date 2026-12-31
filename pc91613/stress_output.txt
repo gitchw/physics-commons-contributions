@@ -1,0 +1,3 @@
+Dual checks: 24 cases, 48 linear solves, 144 quadratic tests: PASS
+Dense shared-unitary two-copy SR-1/SR-2 checks: 30 cases: PASS
+Numerical regressions only. Absolute/relative comparison tolerance 2e-8.
