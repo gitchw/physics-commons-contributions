@@ -1,43 +1,32 @@
-# A protected perturbation of the conserved current
+# Longitudinal current curvature at the proposed Toner–Tu scaling
 
-## Statement and scope
+## Result and scope
 
-Consider the proposed Jentsch–Lee (JL) scaling of the **physical** density
-fluctuation $r$ and perpendicular momentum $u$ in the ordered phase. The
-unit of parallel distance grows as $b^\zeta$, that of perpendicular distance
-as $b$, the time unit as $b^z$, and both field units as $b^\chi$. We use
-[JL, main text (1)–(2), supplement (66)–(70)](https://arxiv.org/pdf/2402.01316v1).
-In particular we keep the coefficient of $\partial_t r$ equal to one.
+We study an infinitesimal restoration of a quadratic term $c r^2$ in
+the longitudinal particle current. Here $r$ is the physical density
+fluctuation. With the coefficient of $\partial_t r$ held at one,
+the **tree-level rescaling** of $c$ in the units proposed by
+[Jentsch and Lee (JL), main text (1)–(2), supplement (66)–(70)](https://arxiv.org/pdf/2402.01316v1)
+is $b^{z+\chi-\zeta}$. Its power is $1/40$ in two dimensions and
+$1/20$ in three. Section 2 explains why a particular unrescaled
+one-insertion projection keeps its bare coefficient. Section 3
+shows why the tree power **does not decide stability**. The
+sound and advection coefficients in these units both diverge
+faster. The stability inference in the first version is withdrawn.
 
-**Result.** In the tangent flow obtained by restoring a longitudinal
-current $c r^2+F(u)$, the coefficient of $\partial_x r^2$ in continuity
-is multiplied by exactly $b^{z+\chi-\zeta}$, with no shell correction. Here and below a tangent coefficient is the
-derivative of a coupling with respect to the strength of the restoration.
-The result allows concurrent perturbations of the momentum equation,
-including nonlinear pressure and terms induced by eliminating the
-parallel momentum. Precise hypotheses and a geometric completion follow
-below. At the proposed scaling the multiplier is
+An explicit [second-order calculation](noise.md) with both internal
+density lines at nonzero transverse wave numbers shows the role of
+external momentum. For a Gaussian contraction with the JL propagators,
+the coefficient of parallel wave number squared in the additional
+density noise depends on $\bar c^2 v^2/K$ in a local expansion,
+and on $\bar c^2 v/K$ at fixed nonzero transverse and parallel
+wave numbers. Here $K=\bar\kappa_1$ and $v=|\bar\lambda_g|$.
+These combinations have opposite scaling trends. This is a result
+for one graph at zero external frequency.
 
-$$
- b^{(d-1)/40}
- =
- \begin{cases}
- b^{1/40}&d=2,\\
- b^{1/20}&d=3 .
- \end{cases}
-$$
-
-Thus this scaling fails a linear attraction test in the enlarged
-space of couplings in **both** dimensions. There is a growing quotient
-of the tangent flow. We do not require the bare monomial by itself to
-be a right eigenvector. We give an independent test in terms of a
-density harmonic for which the same growth occurs pathwise.
-
-The conclusion concerns the proposed normalization and infinitesimal
-perturbations. It assumes neither existence of a continuum fixed point
-nor that the published truncation is exact. [The separate calculation](reduced.md)
-resolves a stability test *within* the reduced limiting equations in
-three dimensions and a projection issue in two.
+A [separate calculation](reduced.md) treats a graph and a Jacobian
+in the printed reduced equations with the current absent. It
+places no constraint on the flow of $c$.
 
 ## 1. Which perturbation is being tested?
 
@@ -90,10 +79,10 @@ right-hand side, and give its rescaling **plus unspecified graphs**.
 Their $w_2$ multiplies a direction vector. The leading longitudinal
 term agrees on changing from angle to transverse momentum. We use
 their allowed current, without assuming any conservation law for the
-angle. The point to prove is the fate of the graphs at the *reduced*
-theory, where an exclusion of density interactions holds.
+angle. The next section concerns a single vertex projection at the
+reduced theory with no nonlinear density terms.
 
-## 2. Shell identity
+## 2. A single insertion before rescaling
 
 Take the derivative at $\epsilon=0$ of the following family of slow
 equations. All terms shown on the left have the same sign convention
@@ -115,8 +104,8 @@ include arbitrary density powers. It can, for example, contain
 $\nabla_y r^2$, $r\partial_xu$ and $u\partial_x r$ simultaneously.
 A perturbation to the noise in the momentum equation alone is also
 allowed, provided the fast law remains normalized and differentiable
-at zero restoration. All arguments are to first order in the restoration, to all
-orders in the reduced interactions.
+at zero restoration. This section treats the first variation only.
+It uses no expansion in the reduced momentum interactions.
 
 Use a translation invariant Fourier cutoff and split spatial modes
 into slow and fast sets, symmetric under sign reversal and the same for
@@ -173,60 +162,105 @@ and incoming density momenta $p,q$. This holds at **any** retained
 external momenta with retained sum for the whole-momentum case.
 For unrestricted $J_y$ it holds when $(p+q)_y=0$ by the divergence
 factor. The same reasoning applies to a single elimination of the
-union of all shells. It consequently controls feedback from all the
-new vertices generated in intermediate steps.
+union of all shells before rescaling. This argument isolates the
+coefficient of one monomial in a constrained action. It gives no
+bound on the effects of that monomial inside a correlation or
+response function.
 
-One can equivalently use a quadratic, field-independent regulated
-Legendre transform at fixed mean fields. The unperturbed dependence
-on $r,\hat r$ is bilinear, so shifts of these fields are compensated
-by linear source shifts. Connected fluctuations at fixed other mean
-fields are independent of the two means. In the density response
-equation the regulator contribution cancels by subtraction, leaving
-the mean of $E_r$. Its variation again gives the identity above.
-The Wilson argument alone suffices.
+## 3. Tree-level rescaling at nonzero transverse wave number
 
-## 3. Exponent and mixing
-
-After restoring the cutoff, divide by the coefficient of
-$\partial_t r$. The ratio of the nonlinear term's scale to that
-kinetic scale is $b^{2\chi-\zeta}/b^{\chi-z}$. First-order changes
-of normalization cannot multiply a nonzero background curvature
-because the latter vanishes. In particular the large **linear**
-sound and advection parameters of JL have not been used to divide
-away the perturbation.
-
-More generally, in a current whose highest density power is a
-pure $c_p r^p$ with $p\ge2$, and all other longitudinal terms of
-lower density degree, the same top coefficient has exponent
+Use the JL transverse cutoff $k$, parallel wave number unit
+$k_{\parallel}=k\sqrt{\mu_\perp/\mu_x}$ and time unit
+$\tau=\gamma/(\mu_\perp k^2)$. Let $U_{0}$ and $R_{0}$ be the
+momentum and density units of JL supplemental (67), so that
+$R_{0}/U_{0}=\sqrt{\gamma/\kappa_1}$. In this paragraph the dimensional
+momentum equation has coefficients $\gamma,\lambda_g,\kappa_1$
+before division by $\gamma$. For $r=R_{0} r'$ and $u=U_{0} u'$, divide
+each equation by its time-derivative prefactor. The two off-diagonal
+derivatives have equal coefficients,
 
 $$
- y_p=z+(p-1)\chi-\zeta
-     =\frac{(d-1)(1-13(p-2))}{40}.
+ \tau k U_{0}/R_{0}=\tau k\kappa_1 R_{0}/(\gamma U_{0})=\sqrt K,
+ \qquad K=\frac{\kappa_1\gamma}{\mu_\perp^2 k^2}.
 $$
 
-The bound is sharp on that projection. Higher powers have negative
-top exponents but can feed lower powers. For a pure transverse
-pressure insertion $\hat u\cdot\nabla_y r^2$ the two density legs
-also exhaust the insertion. Its response must be slow by momentum
-conservation when their sum is slow. With the JL choice of zero
-kinetic anomalous dimension $\eta_\gamma$ for momentum, the
-corresponding exponent for this insertion alone is $z+\chi-1=0$. This says nothing
-about nonlinear marginal flow or mixing from vertices with two
-density legs **and** extra fields.
+The parallel coefficients are
 
-For precision, at a fixed rescaled reduced theory let $T_b$ be the
-linearized shell map and $\Pi$ extract the normalized axial quadratic
-coefficient. For a perturbation $v$ above, simultaneous elimination
-gives $\Pi T_b^n v=b^{ny_2}\Pi v$ for every $n$. This also gives a
-left eigenfunctional on the invariant linear span of its iterates.
-In any norm controlling that projection, the growth rate on this
-span is at least $y_2$ per logarithmic scale. Even if the reduced
-theory is described by a trajectory with diverging linear couplings,
-the unrescaled identity holds at each cutoff. Power-law field and
-time units as in JL give the same asymptotic exponent. There is no
-assumption about exchange of limits in a loop integral here.
+$$
+ v=\tau k_{\parallel}|\lambda_g|/\gamma
+   =\frac{|\lambda_g|}{k\sqrt{\mu_\perp\mu_x}},
+ \qquad \bar c=\tau k_{\parallel} R_{0} c .
+$$
 
-## 4. A completion and an observable
+For completeness, with physical covariance $2D$ times the
+space-time delta function, the rescaled momentum forcing has
+strength $2D_{\rm s}$, where
+
+$$
+ D_{\rm s}=\frac{D k^{d-1} k_{\parallel}}{\tau(\mu_\perp k^2 U_{0})^2}
+     =\frac1{S_{d-1}},\qquad
+ U_{0}^2=\frac{k^{d-2}D S_{d-1}}{\gamma\sqrt{\mu_\perp\mu_x}} .
+$$
+
+Here $S_{d-1}$ is the sphere area factor of the supplement.
+The Jacobian in the first expression converts the delta function.
+This checks that the noise normalization introduces no extra power.
+
+For a Fourier mode with $P$ the transverse wave vector and $Q$
+the parallel wave number, keep $P\ne0$. Use a positive advection
+coefficient, reflecting $x$ and hence also changing the sign of
+$c$ if required. The dimensionless two-field part of
+the JL inverse response, in the density and the momentum along $P$,
+and the indicated restored term are
+
+$$
+ \begin{pmatrix}
+ -i\omega&i\sqrt K\,|P|\\
+ i\sqrt K\,|P|&-i\omega+m|P|^2+Q^2+i v Q
+ \end{pmatrix}
+ \binom{r'}{u'_L}
+ +\binom{i\bar c Q\,[(r')^2]_{P,Q,\omega}}{0},
+ \qquad m=\mu_\perp^L/\mu_\perp.
+$$
+
+The square denotes a convolution. Other nonlinearities and forcing
+are suppressed in this display only. Its linear determinant is
+$(-i\omega)(-i\omega+m|P|^2+Q^2+i vQ)+K|P|^2$.
+The two large parameters thus enter the internal frequencies and
+the weights with which density noise is transmitted.
+
+Set $\delta=(d-1)/40$. JL propose
+$\chi=-13\delta$, $z=1+13\delta$, $\zeta=1-\delta$ and equal
+field exponents. Under their power laws, on increasing the
+transverse length by $b$, the following factors result for fixed
+dimensional $c$ and the proposed reduced scaling of the linear terms.
+
+| Quantity | Power of $b$ | $d=2$ | $d=3$ |
+|---|---|---|---|
+| $\bar c$ relative to $\partial_t r$ | $z+\chi-\zeta=\delta$ | $1/40$ | $1/20$ |
+| $\sqrt K$ in the two sound terms | $z-1=13\delta$ | $13/40$ | $13/20$ |
+| $v$ in parallel advection | $z-\zeta=14\delta$ | $7/20$ | $7/10$ |
+| $\bar c/\sqrt K$ | $-12\delta$ | $-3/10$ | $-3/5$ |
+| $\bar c/v$ | $-13\delta$ | $-13/40$ | $-13/20$ |
+
+In particular $v^{13}/K^7$ has zero power. JL use a limit at
+diverging $v,K$ in main text (19)–(24). A component of a vertex
+normalized to the kinetic term can increase while both ratios
+in the last rows decrease. No fixed linearized map with a bounded
+projection controlling the physically relevant corrections has
+been constructed here. The tree power alone cannot determine how
+a perturbation changes this limit.
+
+For a direct example, [the noise note](noise.md) evaluates the
+order-$\bar c^2$ connected Wick contraction of two residuals on
+a finite transverse band. With $Q^2$ factored out, at zero frequency
+the local coefficient scales as $b^{4\delta}$ under this substitution.
+For fixed $0<|P|<1$ and fixed $Q\ne0$, the corresponding power
+is $-10\delta$. The limits in external momentum and the large
+linear parameters cannot be interchanged in this example. Neither
+power incorporates the other graphs of the restored theory.
+
+## 4. A slaved current and an axial identity
 
 The quadratic slaving expansion by itself would leave a question
 about tied higher terms in a rotation-covariant current. Here is an
@@ -292,8 +326,7 @@ including the finite Itô scheme. Alternatively a difference quotient
 of the projected continuity equation only requires continuity of
 the paths in the restoration parameter at zero. No unforced
 or zero-noise solution is substituted for the reduced flock. A
-constant change of frame can shift the phase but cannot generate
-this second harmonic. A finite linear relaxation lag in the restored
+constant change of frame only shifts the phase of a harmonic. A finite linear relaxation lag in the restored
 longitudinal flux, $\tau\partial_t w+w=c r^2+F+Lr$ with matched
 zero initial half-difference, replaces $t$ by
 $t-\tau(1-e^{-t/\tau})$. Such a lag leaves the long-time exponent
@@ -306,20 +339,19 @@ couplings at nonzero transverse momenta in momentum variables.
 
 Taking $A=A_0 b^\chi$, $k=k_0 b^{-\zeta}$ and $t=t_0 b^z$ in
 commensurate boxes and dividing the harmonic by $b^\chi$ gives
-the claimed multiplier. The order of operations matters. This is
-a derivative at zero restoration followed by a large-scale limit.
-It supplies a physical check on the vertex even though the
-unperturbed axial density modes alone have no decay.
+the tree-level factor in section 3. The derivative here is taken at
+zero restoration **before** the large-scale limit. This is a special
+$P=0$ test. For a modulation with $P\ne0$ the pressure gradient
+changes the momentum history already at zero restoration, so the
+three-run cancellation does not extend to such a modulation.
 
 ## 5. What remains open
 
-This instability is against an infinitesimal longitudinal flux
-curvature in the stated enlarged dynamics. It does not determine
-the asymptotic density structure factor, the ultimate exponents at
-fixed nonzero restoration, or the complete spectrum on the
-zero-curvature subspace. Currents with coefficients of $r^2$ that
-depend on other fluctuating fields can acquire genuine vertex
-corrections. Establishing the basin of a fully rotation-invariant
-microscopic flow with all such terms would require additional work.
-The sign of the projected growth alone also cannot exclude a
-different fixed point with some of the same exponents.
+We have a first-variation identity, its tree-level rescaling and
+a calculation for one two-insertion contraction. The large linear
+parameters enter differently in different momentum regimes. To
+determine stability would require control of the interacting density
+and momentum response, including feedback and mixing of the restored
+couplings. The results here do not determine attraction or repulsion
+in either dimension, the asymptotic structure factor, or the
+universality class of a generic number-conserving flock.

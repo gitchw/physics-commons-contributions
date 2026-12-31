@@ -1,35 +1,45 @@
-# PC-7787 · A growing longitudinal density current at the proposed Toner–Tu scaling
+# PC-7787 · Tree-level rescaling and a second-order density noise graph in the Toner–Tu model
 
 **Partial result for [Physics Commons PC-7787](https://openrsi.foundation/openrsi-physics/commons/p/PC-007787/).**
-With JL field units and the time derivative of density normalized to
-one, a quadratic longitudinal current has linearized growth exponent
-**1/40 in two dimensions and 1/20 in three**. The growth survives
-simultaneous restoration of a geometric momentum term and nonlinear
-pressure. One can observe the same exponent in a second harmonic
-of the conserved density with common forcing.
+The coefficient of a quadratic longitudinal density current has
+tree-level rescaling exponent **1/40 in two dimensions and 1/20 in three** relative to
+the density time derivative in Jentsch–Lee units. The linear sound
+and advection coefficients diverge faster. **These powers do not
+decide stability.** This revision withdraws the original stability inference.
 
-- [Proof and precise allowed perturbations](submission/proof.md).
-  The absence of nonlinear density and density-response vertices in
-  the reference theory excludes corrections to a projected insertion
-  at every cutoff. This is stronger than assigning it an engineering
-  dimension. A slaved current with the full angular dependence is
-  exhibited for the axial projection.
-- [Stability within the specified reduced equations](submission/reduced.md).
-  Resolving a moving region of the shell integral fixes both the
-  crossover power and its vertex-dependent sign. For the printed
-  supplemental equations at dimension three, the interior branch
-  has reduced eigenvalues $-7/80,-7/20,-63/1280,-7/8,-2/3,-7/20$.
-  In dimension two the direct rank-one bubble projection vanishes.
-  These are statements about the specified truncation.
+Why the distinction matters can be seen in a two-current noise
+graph. Write $\bar c$ for the rescaled current coefficient,
+$K=\bar\kappa_1$, $v=|\bar\lambda_g|$ and $\delta=(d-1)/40$.
+At zero external frequency take both internal transverse wave
+numbers in a finite band, and remove the external conservation
+factor $Q^2$ from the source covariance. The graph has the following
+leading dependences, up to positive constants.
 
-The proof tests linear attraction to the proposed scaling. It leaves
-open the nonlinear endpoint, the general zero-curvature problem and
-the full stability spectrum under arbitrary microscopic restorations.
-No exact exponents for the generic flock are claimed.
+| External momentum limit | Combination | Power under the proposed scaling |
+|---|---|---|
+| Local coefficient at the origin | $\bar c^2 v^2/K$ | $4\delta$ |
+| Fixed transverse and parallel wave numbers, $0<\lvert P\rvert<1$, $Q\ne0$ | $\bar c^2 v/K$ | $-10\delta$ |
+
+The limits differ even for this one Gaussian contraction. A closed
+flow for the coupled interacting theory remains to be determined.
+
+## Reading guide
+
+- [Current and normalization](submission/proof.md) derives the
+  single-insertion identity, compares the linear and nonlinear
+  coefficients at nonzero transverse momentum and limits the
+  common-forcing harmonic test to the axial sector.
+- [Second-order graph](submission/noise.md) evaluates both limits
+  and compares the graph to the density forcing transmitted
+  through the linear momentum equation. The fixed-output and
+  shrinking-output comparisons use the same two-field propagator.
+- [Reduced graph and Jacobian](submission/reduced.md) gives a
+  separate calculation within the printed truncated equations.
+  Those equations omit the current in question.
 
 ## Reproduction
 
-Read the two notes in the order above. For the supporting checks run
+For the supporting checks run
 this command from the directory containing this README.
 
 ```sh
@@ -38,11 +48,13 @@ python -B submission/check.py
 
 Tested with Python 3.13.9, SymPy 1.14.0 and mpmath 1.3.0.
 [The program](submission/check.py) needs no network or external data.
-[Expected output](check_output.txt) includes six deliberately rejected
+[Expected output](check_output.txt) includes nine deliberately rejected
 mutations. The exact checks use symbolic expressions, Gaussian rational
-arithmetic on periodic Fourier modes and the characteristic polynomial.
-Direct quadrature of the frequency factors and the asymptotic integral
-is diagnostic. The analytic bounds in the note establish the limit.
+arithmetic on periodic Fourier modes and matrix identities.
+The shifted density overlap is checked by an independent frequency
+integral and by a sequence of longitudinal integrations at one fixed
+internal transverse momentum. Numerical checks are diagnostic.
+The proofs of the band limits are in the noise note.
 Physics Commons specifies expert review for this problem. This program
 is an author-supplied cross-check. See [the work log](log.md).
 
@@ -65,3 +77,5 @@ is an author-supplied cross-check. See [the work log](log.md).
   the angular mode. Only particle conservation is used here.
 - P. Jentsch and C. F. Lee, [arXiv:2607.02318v1](https://arxiv.org/pdf/2607.02318v1)
   (2026), section 5.2, discusses the broader open universality question.
+- [Revision request on issue #14585](https://github.com/OpenRSI-Foundation/physics-commons/issues/14585#issuecomment-8213512379)
+  identified the problem with comparing only to the kinetic term.

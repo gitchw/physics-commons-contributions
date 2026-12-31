@@ -1,11 +1,11 @@
-# A stability calculation inside the reduced truncation
+# A shell integral and a Jacobian in the reduced equations
 
-The test in [the density proof](proof.md) uses only the proposed
-exponents. Here we ask a separate question. Is there an attracting
-solution of the **reduced** limiting equations to which one could
-apply that test? We compute the previously implicit longitudinal
-correction on the proposed scaling trajectory and the complete
-six-variable spectrum of one branch.
+This calculation concerns the **unperturbed truncation**. It gives
+the parallel diffusivity graph along a particular asymptotic path
+and the characteristic polynomial of the resulting six-variable
+system. There is no longitudinal density-current coupling in this
+system. The polynomial cannot answer the question raised in
+[the main note](proof.md).
 
 ## 1. Equations taken as input
 
@@ -142,7 +142,7 @@ $1/(\gamma M^2)$, and the projection onto $\mu_x$ divided by
 $\mu_x$ supplies $1/M$ apart from its half. Their product times
 $DS_{d-1}$ is precisely the common factor in $l_i l_j$.
 Absorbing Fourier factors into couplings changes the constant used
-in the ratio coordinate below. We give the spectrum in coordinates
+in the ratio coordinate below. The Jacobian below is expressed in coordinates
 which do not require its numerical value.
 
 ## 3. The nonuniform limit
@@ -261,50 +261,39 @@ The simultaneous sign of the three $l_i$ is immaterial.
 The assumptions on $H$ are self-consistent on this branch since
 $v$ grows as the length to power $7/10$ and $K$ to power $13/10$.
 
-To compute stability, use $(b,m,a,\log s,\log X,t)$ as local
-coordinates, permissible since $X>0$ and $(1-a)(a-b)>0$ there.
-The first three rows are triangular at equilibrium, with diagonal
-$-7/80,-7/20,-63/1280$. In particular their derivatives with
-respect to the final three coordinates vanish. In the next two rows
-hold $b,m,a$ fixed, so $P$ is proportional to $s$ and
-$\dot X/X=\dot s/s+\dot R/R$ for this diagonal block. Terms from
-$\dot a,\dot b$ have zero derivatives within the block. It equals
+In coordinates $(b,m,a,\log s,\log X,t)$ the Jacobian of (4)
+at this point has a first triangular block with diagonal
+$-7/80,-7/20,-63/1280$. These coordinates are valid locally
+because $X>0$ and $(1-a)(a-b)>0$. The derivatives of these
+first three rows with respect to the last three coordinates vanish.
+In the next two rows hold $b,m,a$ fixed, so $P$ is proportional to
+$s$ and $\dot X/X=\dot s/s+\dot R/R$ for this diagonal block.
+The contributions from $\dot a,\dot b$ have zero derivatives
+within the block. It is
 
 $$
  \begin{pmatrix}-7/8&-1/8\\0&-2/3\end{pmatrix}.
 $$
 
-The last diagonal derivative is $-7/20$. All six eigenvalues
-therefore have negative real part. The field is smooth near the
-solution, giving local exponential attraction within (4). For
-example, put its Jacobian in Jordan form and scale successive
-basis vectors so the off-diagonal entries are smaller than half
-the least absolute decay rate. The derivative of the squared norm
-in this basis is negative by a fixed multiple of that norm squared
-in a sufficiently small neighborhood, since the remainder is
-quadratic. No differentiability of the asymptotic error in (1) is
-needed for this conclusion about (4).
+The final diagonal derivative is $-7/20$, so the characteristic
+polynomial of this particular Jacobian is
 
-The result for (4) is compatible with a growing current projection
-in the enlarged problem. The former contains no such coupling.
-We have not assumed that the full finite-cutoff equations have the
-same spectrum, or that the evolution on $t=0$ or $R=0$ is governed
-by this interior equilibrium.
+$$
+ (w+7/80)(w+7/20)^2(w+63/1280)(w+7/8)(w+2/3).
+$$
+
+This algebraic calculation differentiates (4) directly. It neither
+differentiates the error term in (1) nor describes any of the
+density-dependent directions absent from (4).
 
 ## 5. Two dimensions
 
-At $d=2$ one cannot simply divide by $d-2$ in SM (39). Instead use
-the longitudinal prescription SM (47) directly at transverse rank
-one. At $q_\perp=0$ the first real bracket of SM (58) is then
-identically zero. The tadpole is constant in $Q$. Thus this
-particular projection gives $X=0$ at every finite $K,v$ in the
-displayed ansatz. With $\eta_\gamma=0$, a finite nonzero rescaled
-parallel diffusivity at the proposed exponents would require
-$X=2\zeta-z=5/8$. These statements are incompatible within that
-projection. This is a direct rank-one obstruction, distinct from
-continuing a transverse projector from $d>2$ or inferring a
-two-dimensional result from an unstable numerical integration.
-Higher graphs outside the ansatz, including ones involving the
-cubic potential, are not ruled out. The $1/40$ current exponent
-in the main proof tests the proposed scaling even if the rank-one
-truncation does not realize it.
+At $d=2$ one cannot divide by $d-2$ in SM (39). Instead take the
+longitudinal prescription SM (47) directly at transverse rank one.
+At $q_\perp=0$ the first real bracket of SM (58) is then identically
+zero. The tadpole is constant in $Q$. The projection of this graph
+therefore gives $X=0$ at every finite $K,v$ in the displayed ansatz.
+For comparison, $2\zeta-z=5/8$ for the proposed exponents. The
+direct rank-one graph alone cannot supply that value. This statement
+only concerns the specified graph. Higher graphs and the changes
+caused by restoring the current are outside this calculation.

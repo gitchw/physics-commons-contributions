@@ -1,13 +1,21 @@
-d=2  y=1/40  2*zeta-z=5/8
-d=3  y=1/20  2*zeta-z=1/4
+d=2  tree(c,sqrtK,v)=(1/40, 13/40, 7/20)  noise/local,fixed=(1/10, -1/4)  ratios/fixed,narrow=(-1/5, 3/20)
+d=3  tree(c,sqrtK,v)=(1/20, 13/20, 7/10)  noise/local,fixed=(1/5, -1/2)  ratios/fixed,narrow=(-2/5, 3/10)
 REJECT remove longitudinal density curvature
 REJECT field-dependent curvature in this test
-PASS d=2  15 modes, coupled periodic variation, zero mass drift
-PASS d=3  45 modes, coupled periodic variation, zero mass drift
+REJECT omit diverging advection in coefficient ratios
+PASS density Sylvester identity, local integral, inverse frequency and Jacobians
+REJECT omit external shift in second density line
+PASS direct frequency integral at P=1/4, Q=1/2
+noise slice v=16384  fixed/limit=1.556077667  narrow/limit=1.622781454
+noise slice v=34359738368  fixed/limit=1.058519821  narrow/limit=1.077847671
+noise slice v=72057594037927936  fixed/limit=1.007147687  narrow/limit=1.009730959
+noise slice v=1180591620717411303424  fixed/limit=1.001782477  narrow/limit=1.00243274
+PASS d=2  15 modes, axial identity in coupled periodic variation, zero mass drift
+PASS d=3  45 modes, axial identity in coupled periodic variation, zero mass drift
 REJECT leak axial gradient into transverse pressure
 PASS real-bracket contraction, including rank one
 REJECT reverse lambda3 sign in second bracket
-PASS d=3 exact equilibrium and charpoly = (3*w + 2)*(8*w + 7)*(20*w + 7)**2*(80*w + 7)*(1280*w + 63)/983040000
+PASS d=3 current-free system, equilibrium and charpoly = (3*w + 2)*(8*w + 7)*(20*w + 7)**2*(80*w + 7)*(1280*w + 63)/983040000
 REJECT freeze running advection/compressibility ratio
 REJECT TL conjugated denominator
 REJECT LT conjugated denominator
