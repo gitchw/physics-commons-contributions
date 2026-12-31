@@ -1,0 +1,9 @@
+PASS  9 comb integrals vs Fourier series, mass, support and cancellation
+PASS  negative controls for missing m, reversed phase and wrong pole mask
+PASS  moving and fixed words, 9 optical returns, cover threshold
+PASS  flat mirrors are singular, repeated-period numerator rejected
+PASS  raw time integrals, wedge symmetry, multiplicities and both endpoints
+PASS  distinct counting rejected, sparse blocks defeat all-cutoff inference
+PASS  exact exponents, 402 rounded cutoffs, 36 elimination trials
+PASS  6 adverse parameter choices and equality at the depth threshold
+PASS  finite checks only, no physical spectrum or proof certification
