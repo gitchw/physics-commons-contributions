@@ -1,0 +1,9 @@
+PASS negative controls | direct vs chained | shared seed | monotone jump
+PASS loop tests | 4095 nonempty patterns | ratios 1/1024 and 1/4
+PASS negative controls | one loop can spoil 12 scales | slow tail matters
+PASS branching geometry | 249 ratios | failed split keeps its center
+PASS remote returns | 186624 profiles | untruncated outer interval needed
+PASS local mass | 46656 finite future-minimum profiles
+PASS shifted grids | 6111 gaps | entropy and overlap | single grid fails
+PASS power bookkeeping | window 8 | Holder 9/5 <= 2 | gap 5 | final 15
+Finite checks only. The continuum proof requires expert review.
