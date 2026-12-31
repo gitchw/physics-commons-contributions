@@ -1,0 +1,12 @@
+PASS norm, cone, oscillation, diameter and tube constants
+PASS polarization on 6561 pairs and determinant identity on 81 mixtures
+PASS companion differential on 160 exact local jets of both signs
+PASS two-sided choice of one-sided interpolation on 108 monomials
+PASS strict exponential margins at branch growth 249/1000 of chi
+PASS negative test - rejected cone separation
+PASS negative test - rejected diameter divisor
+PASS negative test - rejected convex determinant sign
+PASS negative test - rejected endpoint-only determinant test
+PASS negative test - rejected transverse sign
+PASS negative test - rejected borderline growth rate
+PASS finite checks only. No dynamical hypotheses or infinite limits certified.
