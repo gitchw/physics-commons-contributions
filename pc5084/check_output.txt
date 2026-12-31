@@ -1,0 +1,9 @@
+PASS  period 3: exact factorization and invariant cubic (degree test)
+PASS  period 2: root -3/4, derivative 1/4
+PASS  period 3: both conjugate derivatives, q instead of q^2 and wrong sign rejected
+PASS  cardioid A=1/4, d=i; 42 exact real cubic jet identities
+PASS  zero cubic opening rejected despite A=1 and fifth-order gap
+PASS  negative cubic opening gives overlap, not an exterior strip
+PASS  two rescaled half-planes, 9 complex samples, tolerance 0.002
+PASS  exp(pi*w) boundary collision detected despite nonzero derivative
+Scope: auxiliary checks only. No certification of analytic arguments or external theorems.
