@@ -1,0 +1,11 @@
+PASS  direct binary substitutions: 2840 triples, even m=4..32
+PASS  survivors: 15, exactly (m, m/2, m)
+PASS  negative controls: wrong residue and wrong base divisor rejected
+PASS  32640 subset bounds and 254 torus bounds through d=256
+PASS  involution class sizes through d=100: only exception (6,3)
+PASS  reserve-coordinate transport in 15 cyclic models
+PASS  negative control: paired shifts alone miss full tuples
+PASS  negative control: mark transitivity need not imply fiber transitivity
+PASS  cubic-root circle integral: 9 rational tangent swaps
+PASS  negative control: invariant root, unequal traces 31/25 and 21/25
+Finite checks only. No official checker or formal proof verification.
