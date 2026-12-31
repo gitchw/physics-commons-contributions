@@ -1,0 +1,10 @@
+PASS | 16 affine flux entries, 729 trace inversions
+PASS | polynomial Piola identity on 27 points, 625 quaternion samples
+PASS | scaling in (11), (16), (18)-(20) and final mass bound
+REJECTED as intended | wrong scalar curvature sign
+REJECTED as intended | incorrect dipole radial derivative
+REJECTED as intended | incorrect trace coefficient
+REJECTED as intended | transposed cofactor in row divergence
+REJECTED as intended | omitted quaternion conjugation
+REJECTED as intended | missing metric distance factor
+PASS | 6 negative controls, supporting algebra only
