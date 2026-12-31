@@ -1,0 +1,15 @@
+PASS exact mass, normalization, core, three crossings and strict overlap
+PASS rational delay cover, expansion >= 25/23 and 4 < (25/23)^65
+PASS both signs, crossing toy strips, moments 1 through 7
+PASS both signs, inverse jet multiplier through order 32
+REJECT mass
+REJECT offset
+REJECT cover gap
+REJECT opposite endpoint
+REJECT expansion
+REJECT insufficient order
+REJECT orientation
+REJECT missing radial weight
+REJECT wrong jet power
+PASS 9 negative controls
+Finite checks only. See proof.md for the all-frequency existence proof.
