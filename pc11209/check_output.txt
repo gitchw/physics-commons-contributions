@@ -1,0 +1,11 @@
+PASS exact multi-affine identity (3), grid size 2048
+REJECT wrong off-diagonal sign on 1024 grid points
+REJECT missing slope correction on 896 grid points
+PASS positive gradient and stationary cancellation, 60 samples through gap fraction 1e-75
+REJECT Q*b/W >= 1/2 at fraction 1e-75 for A=1000, B=999
+PASS scalar quadrature refinement and both monotonicities, 21 samples
+REJECT proposed lower bound 1e-8 for W(1,exp(-30)) at A=4, B=1
+REJECT real eigenvector in mixed-sign example z=1/4
+REJECT bounding the isolated log term by a*L(a) with unit constant
+static ratios for e=1e-3,1e-6,1e-9 2.73676e+01 1.41617e+04 9.55237e+06
+Local checks only. No official checker, proof certification or flow simulation.
