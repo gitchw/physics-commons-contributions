@@ -14,6 +14,12 @@ All these groups are cyclic. Across 65–71 gates, prime orders at least five re
 
 [Proof and fixed-point table](proof.md) · [Exact auxiliary verifier](check.py) · [Captured output](check_output.txt) · [Method log](log.md)
 
+## Correction to Section 7 at 66 gates
+
+The [review of #16379](https://github.com/OpenRSI-Foundation/physics-commons/issues/16379#issuecomment-8260321611) pointed out that the original proof reused weights from a triple intersection at three different points. Line sums and intersection products alone admit a positive solution. Section 7 gives one explicitly.
+
+The corrected argument also compares two distinct gates in each subgroup's fixed triple. Their normalized squared overlap is $1/12$, forcing the three squared coordinate magnitudes on **each** line to satisfy $\sum_i p_i^2=7/18$. The resulting bounds contradict the required products at the two separate intersections with the fourth line. This rules out $C_3\times C_3$ at 66 and preserves the stated symmetry restrictions.
+
 ## Method and dependencies
 
 The complementary projection to the 65 moment functions has constant diagonal. We compress it to character vectors supported on single orbits, and use the Haar moments of squared matrix entries to test the implied constraints. An explicit cubic identity disposes of order 13. A sign count handles fixed gates at order seven, and two exact subdivision checks certify a quadratic inequality at order five. At 66, a putative elementary abelian group of order nine would force inconsistent weights on four lines in an affine plane.
@@ -30,6 +36,6 @@ From this directory run
 python -I -B check.py
 ```
 
-Python 3.9+ standard library, single process, no network or downloads. Compare lines with [check_output.txt](check_output.txt). The script checks the finite reductions and certificates described in the proof. It constructs the known 72 projective gates with exact arithmetic and tests all 6,561 coefficients of the two-copy twirl, including failure tests with deleted or reweighted gates. It does not certify the written group arguments. The official task is assessed by expert review.
+Python 3.9+ standard library, single process, no network or downloads. Compare lines with [check_output.txt](check_output.txt). The script checks the finite reductions and certificates described in the proof. It constructs the known 72 projective gates with exact arithmetic and tests all 6,561 coefficients of the two-copy twirl, including failure tests with deleted or reweighted gates. At 66 it tests the old counterexample, the within-triple overlap identity, the line incidences and the bounds used in the repair. The group arguments require written review. The official task is assessed by expert review.
 
 Codex assisted with the derivation, exact checks and writing. No session export is included.

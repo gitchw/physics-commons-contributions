@@ -417,16 +417,139 @@ def bernstein(n):
     print(f"PASS Bernstein replay N={n}, leaves {leaves}, depth {depth}")
 
 
-def lines():
-    # One affine line for each direction, including all choices of shifts.
+def pairing(h, point):
+    return (h[0]*point[0]+h[1]*point[1]) % 3
+
+
+def orbit_overlap(weights, powers):
+    # <g,hg> in Q[omega], then its squared norm. The input weights
+    # are squared coordinate magnitudes, not sampling probabilities.
+    terms = [mul((p, 0), ROOTS[e]) for p, e in zip(weights, powers)]
+    z = tuple(map(sum, zip(*terms)))
+    norm = mul(z, conj(z))
+    require(norm[1] == 0, "real norm")
+    return norm[0]
+
+
+def character_lines():
+    points = tuple(product(R, repeat=2))
     forms = ((1, 0), (0, 1), (1, 1), (1, 2))
+    families = [[{a for a in points if pairing(k, a) == b} for b in R] for k in forms]
+    # A quadratic on the unit simplex is determined by its values at
+    # the three vertices and the three edge midpoints.
+    probes = [(Q(i, 2), Q(j, 2), Q(k, 2)) for i, j, k in product(R, repeat=3)
+              if i+j+k == 2]
+    tested = 0
+    for k, family in zip(forms, families):
+        for line in family:
+            require(len(line) == 3, "line length")
+            for h in points:
+                powers = [pairing(h, a) for a in sorted(line)]
+                if (h[0]*k[1]-h[1]*k[0]) % 3 == 0:
+                    require(len(set(powers)) == 1, "subgroup phase")
+                    continue
+                require(sorted(powers) == [0, 1, 2], "outside subgroup")
+                for p in probes:
+                    require(2*orbit_overlap(p, powers) == 3*sum(x*x for x in p)-1,
+                            "within-triple quadratic")
+                require(orbit_overlap((Q(1, 2), Q(1, 3), Q(1, 6)), powers) == Q(1, 12),
+                        "nonuniform line with required overlap")
+                require(orbit_overlap((Q(1, 3),)*3, powers) == 0,
+                        "uniform line has zero overlap")
+                tested += 1
+    require(tested == 72, "line and element pairs")
+    print("PASS N=66: 12 character lines x 6 outside elements, overlap identity,")
+    print("     (1/2,1/3,1/6) gives 1/12 and (1/3,1/3,1/3) gives zero")
+    return families
+
+
+def times_u(x, y):
+    # Pairs encode a+b*u over Q, u>0 and u^2=1/12.
+    a, b = x
+    c, d = y
+    return a*c+b*d*Q(1, 12), a*d+b*c
+
+
+def line_counterexample():
+    # A,B in the first half and C,D in the second. P is the triple point.
+    def positive(x):
+        a, b = x
+        if a >= 0 and b >= 0:
+            return a > 0 or b > 0
+        if a <= 0 and b <= 0:
+            return False
+        return a*a > b*b*Q(1, 12) if a > 0 else a*a < b*b*Q(1, 12)
+
+    u, v, third = (0, 1), (0, Q(4, 3)), (Q(1, 3), 0)
+    A = (u, third, (Q(2, 3), -1))
+    B = A
+    C = (v, (Q(1, 4), 0), (Q(3, 4), -Q(4, 3)))
+    D = (third,)*3
+    for row in (A, B, C, D):
+        require(all(map(positive, row)) and tuple(map(sum, zip(*row))) == (1, 0),
+                "positive line summing to one")
+    # The first three intersections are at P. The other three are distinct.
+    for x, y, den in ((A[0], B[0], 12), (A[0], C[0], 9), (B[0], C[0], 9),
+                      (A[1], D[0], 9), (B[1], D[1], 9), (C[1], D[2], 12)):
+        require(times_u(x, y) == (Q(1, den), 0), "intersection product")
+    require(D[0] != v and D[1] != v, "cannot reuse triple weights")
+    actual = orbit_overlap([x[0] for x in D], R)
+    require(actual == 0 and actual != Q(1, 12), "regression")
+    print("PASS negative: positive assignment passes all 4 sums and 6 products")
+    print("     but fails the required within-triple overlap on the fourth line")
+
+
+def lines():
+    families = character_lines()
     tally = {3: 0, 4: 0}
-    for shifts in product(R, repeat=4):
-        top = max(sum((a*x+b*y-r) % 3 == 0 for (a, b), r in zip(forms, shifts))
-                  for x, y in product(R, repeat=2))
-        tally[top] += 1
-    require(tally == {3: 72, 4: 9}, "concurrence")
-    print("PASS N=66 affine-plane check: 72 triples, 9 quadruples among 81 choices")
+    splits = 0
+    for group in product(*families):
+        incidence = [tuple(i for i, line in enumerate(group) if a in line)
+                     for a in product(R, repeat=2)]
+        meeting = max(incidence, key=len)
+        tally[len(meeting)] += 1
+        if len(meeting) == 3:
+            d, = set(range(4))-set(meeting)
+            # Pair D with each possible same-half partner C.
+            for c in meeting:
+                a, b = set(meeting)-{c}
+                x, = group[a] & group[d]
+                y, = group[b] & group[d]
+                z, = group[c] & group[d]
+                require(len({x, y, z}) == 3, "three distinct intersections on D")
+                splits += 1
+    require(tally == {3: 72, 4: 9} and splits == 216, "concurrence")
+    print("PASS N=66: 72 triples, 9 quadruples, 216 triple/half partitions")
+    line_counterexample()
+
+    # Triple products u^2=1/12, uv=1/9 give v^2 != 1/12.
+    u2, cross = Q(1, 12), Q(1, 9)
+    require(cross**2/u2 != u2, "four concurrent lines")
+    moment = (1+2*u2)/3
+    cap = Q(5, 9)
+    require(moment == Q(7, 18) and cap > Q(1, 3)
+            and cap**2+(1-cap)**2/2 > moment, "weight cap")
+    # Evaluate F(t) = a - b*u by comparing rational squares.
+    for t, expected in ((Q(1, 5), Q(103, 450)), (Q(1, 2), Q(5, 36))):
+        a, b = t*t-t+moment, 1-t
+        # Compare 2F against the original sum of three squares minus 7/18.
+        weights = ((0, 1), (t, 0), (1-t, -1))
+        s, r = map(sum, zip(*(times_u(w, w) for w in weights)))
+        require((s-moment, r) == (2*a, -2*b), "root polynomial")
+        require(a == expected and a > 0 and b > 0 and a*a < b*b*u2, "root cut")
+    require(u2 > Q(103, 360)**2 > Q(5, 18)**2, "strict signs")
+
+    # Independently bound the gap |x-y| directly from the line moments.
+    lo, hi = Q(288, 1000), Q(289, 1000)
+    gap = Q(8, 25)
+    require(lo**2 < u2 < hi**2 and 2*(moment-u2)-(1-lo)**2 > gap**2,
+            "gap between the two weights")
+    small_max, large_min = (1-lo-gap)/2, (1-hi+gap)/2
+    require(0 < small_max < Q(1, 5) and large_min > Q(1, 2), "root separation")
+    require(cross/small_max > cap and 1-2*cross/large_min > cap,
+            "fourth line, all root choices")
+    print("PASS N=66: weights <5/9, roots separated at 1/5 and 1/2 by two checks,")
+    print("     small root forces one D weight above cap, two large roots force the third")
 
 
 if __name__ == "__main__":
