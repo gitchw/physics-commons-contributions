@@ -1,0 +1,52 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-14983",
+  "models": [
+    "gpt-6.3-astra (xhigh)"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "started": "2026-12-30T06:16:21Z",
+  "ended": "2026-12-31T11:45:18Z",
+  "complete": false,
+  "events": 213,
+  "events_with_time": 85,
+  "omitted": [
+    "This is a partial extract of recorded tool events from the original problem-specific Codex research thread. It excludes dialogue, private content, unrelated activities, internal state, environment details and other sessions.",
+    "The tool interface provides turn bounds and durations. Individual UTC timestamps are retained only where the command itself emitted them. Times are given to the second. Untimed calls are left untimed. The tool interface may truncate long arguments or results.",
+    "Commands retain selected operation names, public source URLs, filenames and verbatim excerpts matching the pinned mathematical materials. Outputs retain selected matching passages, UTC markers or recorded execution metadata. Repeated passages and unapproved text are omitted. These are excerpts, not runnable commands.",
+    "Web entries retain selected requests only. Search results and third-party full text are omitted. Local sequence numbers and call identifiers pair the retained events."
+  ],
+  "turns": [
+    {
+      "started": "2026-12-30T06:16:21.000Z",
+      "ended": "2026-12-30T06:35:41.000Z",
+      "retained_calls": 39,
+      "first_seq": 1,
+      "last_seq": 68,
+      "incomplete_source_page": false
+    },
+    {
+      "started": "2026-12-31T11:12:34.000Z",
+      "ended": "2026-12-31T11:36:37.000Z",
+      "retained_calls": 60,
+      "first_seq": 69,
+      "last_seq": 183,
+      "incomplete_source_page": false
+    },
+    {
+      "started": "2026-12-31T11:39:58.000Z",
+      "ended": "2026-12-31T11:45:18.000Z",
+      "retained_calls": 15,
+      "first_seq": 184,
+      "last_seq": 213,
+      "incomplete_source_page": false
+    }
+  ],
+  "material_commit": "f6e1a1ce9598f22bb9fb9db0c83f16b1330256c5",
+  "source_kind": "Selected tool records from the original Codex research session via its item history. No dialogue is included.",
+  "time_note": "Turn boundaries are recorded in UTC. A tool output time is a UTC marker printed within that operation. No individual times were imputed from neighbouring operations.",
+  "pinned_work": "https://github.com/gitchw/physics-commons-contributions/tree/f6e1a1ce9598f22bb9fb9db0c83f16b1330256c5/pc14983",
+  "removed": {},
+  "unreadable_lines": 0
+}
