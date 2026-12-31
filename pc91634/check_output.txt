@@ -1,0 +1,12 @@
+PASS 330 local families, 28 cuts each, 462 cuts with multiplicity 20
+PASS logarithm, exponential, derivative and convexity endpoints
+NEGATIVE x=3/2 breaks the uncorrected scalar bound as expected
+PASS E <= 2275/7652, g^2 <= 3483/10000000, beta^2 = 14105/972
+PASS strict separation before multiplying by 11 = 310315231/841720000000
+NEGATIVE dropping the rounding term fails the certificate as expected
+NEGATIVE replacing 1/4000000 by 1/3100000 fails this estimate
+NEGATIVE trace 16 permits zero rounding cost
+PASS six exact spectra of a rank-31 test projector, average h = 3 log 2
+PASS rotated projectors, X has eigenvalue 5003/5002 above one
+PASS noncommuting lifts, overlap = 3/2 by both contractions
+Finite checks passed. The proof of the theorem is in proof.md.
