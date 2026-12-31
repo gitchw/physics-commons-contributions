@@ -1,0 +1,12 @@
+PASS: coordinate curvature jets, all 16 Ricci entries, sectional sign
+PASS: averaged first-derivative action equals (5) identically in nine indeterminates
+PASS: scalar current, stream equation, matching flux, boundary b^2-1
+PASS: b=0 gives -1, b=3/5 gives -16/25, |b|=1 gives 0 before profile cost
+REJECTED: reversed Riemann term
+REJECTED: removed radial-angular component
+REJECTED: reversed source sign in (4)
+REJECTED: missing vertical matching term for general b
+PASS: constant-mode sum of squares for ten independent entries
+REJECTED: omitted radial off-diagonal potential
+PASS: exact local identities and five negative controls
+Scope: algebra only. No geometric, analytic or official checker verdict.
