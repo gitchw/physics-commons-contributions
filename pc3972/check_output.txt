@@ -1,0 +1,13 @@
+PC-3972 auxiliary checks only
+Poisson integral: 5 modes, 7 curvature samples, center x ~ 0.4802197
+corner quadrature: unit sector mass 0.22065 vs 0.22064, linear ratio 0.50
+disk Green function: 9 odd source pairs, relative tolerance 0.003
+negative control rejected: level one implies fixed positive mass
+exact rank CDF and prescribed start: 30 paths
+negative control rejected: rank CDF
+negative control rejected: incompatible tie
+radial diagnostic: 3 starts, plateau law, target 0.075666, tolerance 2e-6
+negative control rejected: insufficient stretch
+convex-order enumeration: 18 admissible (law, floor) pairs
+negative control rejected: naive clipping
+PASS. No orbit convergence, PDE proof or official verdict tested.
