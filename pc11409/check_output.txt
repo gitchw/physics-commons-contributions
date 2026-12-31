@@ -1,0 +1,14 @@
+PASS growth, shifts, translation, moving inverses and targets
+PASS finite tail matching and log modulus comparison
+PASS fixed disks, tangent and translated boundaries, real increments
+REJECT extension of nonnegative increment below -1
+PASS chart boundaries and fixed point
+REJECT neutral, repelling, repeated, broken and wrong-strip examples
+PASS lift grid including near-neutral and extreme real parts
+REJECT oversized displacement
+PASS n=5 k=3 c(s=-1)=0.0612461+0.1983279i c(s=-1-2pi*i)=0.0614320+0.1961085i
+PASS n=5 k=4 c(s=-1)=0.1021945+0.1851349i c(s=-1-2pi*i)=0.1022017+0.1839709i
+PASS period-five forward cycles, derivatives, matching and sampled lifts
+PASS singular orbit samples after 150 steps for both lifts
+REJECT neutral and repelling five-cycles, shifted logarithm labels
+Finite floating-point examples only. No certification of the theorem.
