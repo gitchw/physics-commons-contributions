@@ -1,0 +1,24 @@
+minor 7 central None p,z 29 7 rows (2, 3) det 21
+minor 15 outer 12 p,z 31 7 rows (2, 4) det 10
+minor 15 outer 13 p,z 31 7 rows (2, 4) det 24
+minor 21 outer 13 p,z 43 9 rows (2, 4) det 25
+minor 21 outer 14 p,z 43 9 rows (2, 4) det 8
+minor 21 outer 15 p,z 43 9 rows (2, 4) det 26
+minor 21 outer 16 p,z 43 9 rows (2, 4) det 1
+minor 21 outer 17 p,z 43 9 rows (2, 4) det 23
+minor 21 outer 18 p,z 43 9 rows (2, 4) det 18
+minor 21 outer 19 p,z 43 9 rows (2, 4) det 19
+minor 20 products None p,z 41 2 rows (3, 7, 9) det 40
+minor 24 products None p,z 73 7 rows (5, 7, 11) det 63
+minor 30 products None p,z 31 3 rows (7, 11, 13) det 19
+small totient lists checked
+rejected: three products at k=18 with only two difference rows
+ordered forcing and translated pair sums, N=12: 67
+rejected: ignore second-order tail at the anchor
+rejected: reverse completion sign
+rejected: retain anchor as a phase row
+cotangent orders 1..12 and first curvature rows, n=2..27
+rejected: wrong derivative sign in U
+direct quadratic and cubic phase rank, N=12 mod 1009: 21
+rejected: full phase rank on a reflection axis
+PASS (finite algebra only)
