@@ -1,0 +1,11 @@
+integer grid: 6 points, 2040 cells, 16800 brute paths
+integer grid: 4 points, 920 cells, 3120 brute paths
+negative test rejected: strictness on a grid
+negative test rejected: wrong boundary order
+negative test rejected: centered disk pin
+disk: r=11/24, c=0.8201203, tau=1.6070013, slack=0.0341228
+n=48, sampled shift/edge errors 0.614577 0.219453
+n=480, sampled shift/edge errors 0.0611972 0.0228668
+n=4800, sampled shift/edge errors 0.00611614 0.00229591
+negative test rejected: non-specular path
+PASS: auxiliary finite checks only
