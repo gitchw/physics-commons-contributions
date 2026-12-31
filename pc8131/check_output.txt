@@ -1,0 +1,16 @@
+Exact ordered actions vs integer lifts: 756 lists (CP^2 to CP^4)
+Identity and evenly spaced phases: PASS (n = 2 through 9)
+FS area, phases in tenths (0, 2, 5) integral 1.16666667 exact 7/6
+FS area, phases in tenths (0, 0, 3) integral 0.70000000 exact 7/10
+FS area, phases in tenths (0, 0, 0) integral 0.00000000 exact 0
+FS area, phases in tenths (1, 2, 9, 9) integral 0.70000000 exact 7/10
+Negative test: fixed real cut 9/10 rejected, cyclic width 1/5
+Negative test: third iterate width 1/2 exceeds running minimum 0
+Exhaustive return-window checks: 2236 PASS
+Negative test: new orbit residue invalidates a small-arc inference
+Cover and collar area checks: 20 PASS
+Negative tests: extra degree factor and max-period cutoff rejected
+Negative test: width 1/k leaves area 1, so shrinking alone is insufficient
+Finite chain homotopy representative checks: 8 PASS
+Negative test: a low-action boundary output gives the wrong area bound
+PASS finite examples only. No analytic moduli-space claim is machine checked.
