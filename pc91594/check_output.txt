@@ -1,0 +1,10 @@
+Block ranks: 63 44
+Mixed rank modulo 1000003 = 107
+Linear marginals transported and quadratic marginals zero (mod prime).
+Forward, backward and wrapping arc test passed.
+a_12 = -32412737/17179869184   variance upper bound = 624359/10036224
+Rejected disconnected blocks - deficient block rank
+Rejected constant multiplier - inconsistent
+Rejected unsigned backward step - signed arc count
+Rejected altered Taylor coefficient - sign induction
+Local checks passed. The continuum claim requires the proof.
