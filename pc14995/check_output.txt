@@ -1,0 +1,10 @@
+PASS rational margins for tiling, trapping disk, lifts, growth and shadowing
+PASS 16 exact subdivision tests with finite sample offsets
+PASS 90 floating inverse tests at reduced C=400 and 10 root-cut tests
+PASS 1188 surrogate transitions, 570 shadow bounds, 504 gap exits
+REJECT zero auxiliary shift: the radicand vanishes at v
+REJECT central strip at height zero: its center maps to v
+REJECT wrong visit sign: magnitude bounds alone allow exterior to interior
+REJECT unmodified surrogate R(d-s): misses terminal coordinate zero
+REJECT contraction bound 1/2: error budget no longer forces the endpoint test
+PASS finite checks only. No evaluation of the limiting function or formal proof.
