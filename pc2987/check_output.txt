@@ -1,0 +1,17 @@
+PASS | det(zI-X) = z^4 + z^3 - r
+REJECT as intended | wrong exceptional intersection sign
+PASS | z^4 + z^3 - 3 mod 2, quadratic remainder z
+REJECT as intended | z^4+z^3-2 has no rational root
+PASS | two simple-root lifts through degree 7 and mutation tests
+PASS | mu=1/5, m=3, sufficient C=4/3
+PASS | mu=1/3, m=4, sufficient C=2
+PASS | mu=2/3, m=4, sufficient C=5/2
+PASS | projective bounds d=1,2,5
+REJECT as intended | unweighted z^2-T^(2g) lacks the root T^g
+REJECT as intended | a gain beyond 2B still obeys the cubic multiplication bound
+REJECT as intended | a one-dimensional W always has a nonzero coordinate kernel
+REJECT as intended | a leading chain term is invariant with boundaries
+PASS | tied levels, opposite endpoint changes 7/3 and 0
+REJECT as intended | a nonfixed return at 6 must have least period 6
+PASS | least-period control and prime 7
+Finite checks only. No official checker or formal proof verification.
