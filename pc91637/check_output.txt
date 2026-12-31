@@ -1,0 +1,12 @@
+PASS Bell and lattice witnesses, floor 0.005157813727
+PASS scope control, one communicated bit reaches the target
+PASS two-block phase lift with zero moments and a broken-edge control
+PASS transpose, self-adjoint unitarity and top singular space
+PASS negative controls, E12 paired with E12 gives 0 versus 0.4
+PASS 32 complex pairs, conjugate transpose rejected
+PASS 8 complex two-branch channels, direct evolution versus (5)
+PASS identity and independent-coin errors rejected, 60-step decay checked
+PASS four-dimensional equality space, both product rules and (3)
+PASS mixed entangled memory, correlated return and invisible dephasing
+PASS initialization changes first output and recovers limiting target
+All local checks passed. The theorem requires the written proof.
