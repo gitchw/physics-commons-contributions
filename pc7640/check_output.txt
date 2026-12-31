@@ -1,0 +1,13 @@
+A.6/A.7 and reversal in dimensions 1..9, individual sign tests: 90
+Negative: simultaneous half-turns fail the antipodal test in 2..9
+Edge types in dimensions 2..9, preserved / rejected: 60 450
+Negative: reversing without the angular shift misses every center
+Single-sphere signed reversals in dimensions 2..10, free / rejected: 60 4028
+Negative: order four alone does not imply freeness
+Order-16 action, twist = True nonidentity elements fixing points: 0
+Order-16 action, twist = False nonidentity elements fixing points: 4
+Five-torus: 16 elements, all 15 nonidentity maps free, no invariant covector
+Negative: including the all-ones odd word would give inversion fixing zero
+Skew lattice: all 16 sheets reached by generator loops
+Negative: omitting either recentering or scaling fails equivariance
+PASS: exact finite checks only. Dynamics require the written proof.
