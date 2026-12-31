@@ -1,0 +1,8 @@
+Lower states 700179, child terms 7742364
+Negative test, constant potential rejected
+200 iterations, all rows passed, additive drift > 3.7448
+Upper states 767795, child terms 12046952
+Negative test, constant potential rejected
+170 iterations, all rows passed, relative drift < 1.6515
+Log comparison passed, speed upper bound 4.445
+PASS
