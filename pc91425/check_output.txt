@@ -1,0 +1,17 @@
+Basis 1: D=32 E=34 N=46, geometry, moments and nine phases pass
+Basis 2: D=32 E=34 N=46, geometry, moments and nine phases pass
+Basis 3: D=32 E=34 N=46, geometry, moments and nine phases pass
+Basis 4: D=32 E=34 N=46, geometry, moments and nine phases pass
+Basis 5: D=34 E=34 N=46, geometry, moments and nine phases pass
+Modulo 10007: phase matrix (813, 400), ranks 380 through N=45, 395 through N=46
+Five independent top lines, all phase residuals zero mod 10007
+Quartic coefficient matrix (980, 1085), rank 980 mod 10007
+Control: repeating a basis member reduces the parameter rank to four
+Exact combination: D=30 E=34 N=46, separation rank 14
+Control (4,34): rejected by horizontal moments
+Control (32,4): rejected by depth moments
+Control (12,34): rejected by top moment
+Control (4,4): rejected by constant phase
+All certificates and controls passed.
+Direct ZC recurrence modulo 65537: ranks 380 and 395
+Quartic products via exponent tuples modulo 65537: rank 980
