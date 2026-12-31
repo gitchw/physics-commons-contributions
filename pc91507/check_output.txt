@@ -1,0 +1,17 @@
+PASS central charge and thinning on 1770 rational pairs
+NEGATIVE outside the range the slope can reverse, equal inputs prevent deletion
+PASS incidence radius implications on 12276 cases
+NEGATIVE deleting the inverse cutoff factor misses a counted loop
+PASS 4096 pairs of sample times in the cyclic bridge windows
+NEGATIVE quarter-duration windows miss opposite times
+PASS winding on 81 points and adjacent-circuit ray inequalities
+NEGATIVE a distant surrounding hole defeats local agreement without a carpet witness
+NEGATIVE centers 2.5 radii apart need not give intersecting circuits
+PASS deletion factor for 192 conditional product tests
+NEGATIVE reusing the same mark can make the joint event impossible
+NEGATIVE a persistent marked loop destroys the lower bound after conditioning
+PASS grid summability at epsilon=2^-110 and 1000 intersection counts
+NEGATIVE three 80%-good tests may exhaust the required half by their failures
+PASS model power gain at exponent 5/4
+NEGATIVE linear scaling gives no shrinking length sum at exponent 1
+DONE auxiliary checks only. Continuum proof requires expert review.
