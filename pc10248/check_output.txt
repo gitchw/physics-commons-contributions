@@ -1,0 +1,14 @@
+PASS  (4) singleton, circular scaling, fast pass. Reject dropped tails
+PASS  ordered blocks of sizes 1, 2, 3, 5 and gap signs. Reject repulsion
+PASS  (3) singleton, binary and four-body chords. Reject flipped spin
+PASS  distinguish center and particle speeds in a leading profile
+PASS  (1),(2),(5),(6) single max scaled remainders 0 0
+PASS  (1),(2),(5),(6) two    max scaled remainders 0.013304 0.17711
+PASS  (1),(2),(5),(6) mixed  max scaled remainders 9.4607 0.38338
+PASS  reject reversed log and tide signs
+PASS  (7)-(10) chart, raw Jacobian, neutral and saddle modes
+PASS  reject radial sign and omitted rotation term
+PASS  (11)-(13) zero, isotropic, anisotropic, both spins. Reject torque sign
+PASS  (14)-(17) manufactured inverses, Jordan case, exact exponent margins
+PASS  reject backward sign, duplicate Jordan mode, endpoint weight and uncorrected forcing
+Local checks passed. Finite tests only. The existence proof is analytic.
