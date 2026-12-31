@@ -1,0 +1,15 @@
+PC-11494 | finite identity checks only | no official checker
+origin gamma=0.2 direct=82.176033 plane=82.176031 reversed-sign rejected
+origin gamma=1.0 direct=93.897846 plane=93.897846 reversed-sign rejected
+speed=0.01 frequency=22.727142 plane_gain_over_mu=22.727142
+speed=2.00 frequency=35.522559 plane_gain_over_mu=35.522559
+speed=6.00 frequency=87.824968 plane_gain_over_mu=87.824968
+power inequalities=3960 subthreshold rates rejected, endpoint gaps vanish
+angular data D=5 J=11 shifts=3 degrees 0..10 agree, harmonic 11 detected
+polynomial comparison P=256 upper=0.077242 P=8 estimate insufficient
+shrinking velocity ball at fixed mass, decay fails for gamma=0
+stretched-exponential plane tests=54
+two circles fourth moment=0.375 uniform-area substitute rejected
+cyclic free transport (mean_v max_x, max_x mean_v, mean_xv) (5,1,1) -> (5,5,1)
+spatial-average substitution rejected
+PASS | no numerical claim about the threshold or nonlinear evolution
