@@ -1,0 +1,11 @@
+PASS  rational moving-frame checks (3 points, 9 directions)
+PASS  rejected omission of the frame rotation
+PASS  exact stretch, great-circle and speed identities
+PASS  non-dynamically-convex example at epsilon=1/10, delta=1/100
+PASS  Jordan blocks at both endpoints and a rotation counted
+PASS  both hyperbolic signs rejected, including the doubled negative case
+PASS  r=1, c1 at pi for the ellipsoid, fixed-frame RK4 matrix error < 2e-8
+PASS  r=3, c2 at pi for the ellipsoid, fixed-frame RK4 matrix error < 2e-8
+PASS  resonances at both signs of tau=0.01 reject a unit-circle return
+Scope: auxiliary checks only. No proof, capacity computation for perturbed
+domains, or official verdict is supplied by this program.
