@@ -1,0 +1,8 @@
+Band identities and sign certificates passed
+Exact diagnostic substitutions passed: 90
+Scaled identities, exact interpolation tuples: 396
+Required weighted mean > 331/1260
+Under S <= 67/200 the same mean < 261121/1000000
+Strict gap: 99377/63000000
+Negative controls rejected for the intended reasons: 7
+Local algebra check only. The continuum argument is in proof.md.
