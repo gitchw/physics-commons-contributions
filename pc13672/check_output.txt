@@ -1,0 +1,12 @@
+PASS direct pencil vs Hill transform, 72 rational jets
+PASS flat positive-carrier dispersion, 132 crossings, both modes
+REJECT dropping the diagonal difference at fixed alpha_c, PASS corrected bound
+PASS linear two-mode model, edges, growth, closure and small coupling
+PASS paired second order and cyclic third order, 28 orders
+PASS both branch coefficients, 20 rational depth parameters
+REJECT reversed energy term in the branch coefficient
+REJECT reversed phase_sign
+REJECT reversed potential_sign
+REJECT reversed flux_sign
+REJECT wrong flat offset, wrong determinant sign, missing negative modes
+PASS algebra checks only. No Euler spectral computation or official verdict.
