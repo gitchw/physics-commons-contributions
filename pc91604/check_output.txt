@@ -1,0 +1,9 @@
+PASS 8 exact meridional jet tests, 72 projected Ricci entries
+PASS negative control: reversed rotation sign rejected in all 8 tests
+PASS 8 local flux variations with angular lapse and nonround leaf jets
+PASS negative control: omission of the pointwise divergence rejected
+PASS shifted polynomial: 2835 21837 67241 92695 56280 12000
+PASS 8 exact rotating points, mixed Ricci, NEC eigenvalues and density
+PASS negative control: NEC fails at r=101/100, equator, a=1/30, j=0
+PASS negative control: NEC fails at r=101/100, equator, a=1/15, j=1/10
+Local algebra checks only. The global argument requires expert review.
