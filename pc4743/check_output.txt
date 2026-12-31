@@ -1,0 +1,8 @@
+PASS 2  Projector span and isotropy in d=2..8. Axes alone fail.
+PASS 6  Dirichlet sine products, n=16..256. Cross terms vanish.
+        First-coordinate absolute errors at n=16 and 256: 29956/7538115 1536764/463967381955
+        Wrong sign and omission of one ordering both detected.
+PASS 7  Centered variations and two kernel derivatives.
+        Reconstructed 35 symmetric values using 20 distinct sums.
+        Collisions and inclusion of the distinguished particle detected.
+Local consistency checks only. The continuum proof requires review.
