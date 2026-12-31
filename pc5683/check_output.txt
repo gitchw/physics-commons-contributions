@@ -1,0 +1,13 @@
+PASS | explicit open box bounds
+PASS | entropy jump and orientation
+PASS | asymmetric three-row matching
+PASS | four-ray reset and slice means
+PASS | rank-one chords and barycenters
+PASS | Taylor coefficients through degree three
+REJECTED as intended | reverse the entropy sign
+REJECTED as intended | flip the speed denominator sign
+REJECTED as intended | drop the final ray
+REJECTED as intended | omit the energy shift in (C)
+REJECTED as intended | replace 24 by 12 in (B)
+PASS | 6 algebra checks and 5 negative controls
+Scope: finite exact rational checks only. The existence proof is analytic.
