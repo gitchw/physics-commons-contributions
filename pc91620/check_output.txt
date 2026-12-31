@@ -1,0 +1,8 @@
+PASS exact Frobenius check: 126 nodes x 68 entries
+PASS negative control: altered fourth-order coefficient rejected
+PASS negative controls: positive entry and singular tail bound rejected
+PASS negative control: box crossing 7/10 retained
+roots=12 nodes=16066 leaves=8039 outside=892 odd=561 comparison=1411 sign_tail=3056 bounded_tail=2119 max_order=160 unresolved=0
+trace rectangles: roots=2 nodes=1674 leaves=838 sign_tail=838 bounded_tail=0 max_order=36 unresolved=0
+PASS sign change in second rectangle: (da,db)=(+,+) to (+,-)
+PASS PC-91620 partial mass ranges (author check)
