@@ -1,0 +1,12 @@
+PC-3964 finite diagnostics only. No PDE solution or official verdict.
+Lamb x=-1  speed~0.99999  strain~+1.9992
+Lamb x=+1  speed~0.99999  strain~-1.9992
+PASS  rear strain and negative control at front
+h=1.00  L1, Hessian L2, speed, slope ratios 1.00000 1.00000 1.00000 1.00000
+h=0.50  L1, Hessian L2, speed, slope ratios 0.12500 0.99842 0.25000 1.00000
+h=0.25  L1, Hessian L2, speed, slope ratios 0.01562 0.99220 0.06250 1.00000
+PASS  odd marker, critical norm and velocity scaling
+PASS  linear transport including time zero and rescaling
+PASS  72 threshold tests including both interval endpoints
+PASS  negative controls for a linear target and a horizon loss
+PASS  all finite diagnostics
