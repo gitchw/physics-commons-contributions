@@ -1,0 +1,13 @@
+Normal run
+PASS polygon  3*10^18*M = 661524271347543316
+PASS support caps  512 normal intervals, loss > 0.058 M
+PASS shells  64 radial bands and pair bound, both > 0.160
+PASS deletion  32 contact bands, 0.055 <= D <= 0.988
+PASS boundary  10347 boxes in (0.15454, 0.15462)
+PASS PC-91577 finite inequalities
+Exit code 0
+
+Negative control (--negative)
+PASS polygon  3*10^18*M = 661524271347543316
+FAIL false upper barrier 0.15
+Exit code 1
