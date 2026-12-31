@@ -1,0 +1,44 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5683",
+  "models": [
+    "gpt-6.3-astra (xhigh)"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "started": "2026-12-31T13:34:00Z",
+  "ended": "2026-12-31T14:14:17Z",
+  "complete": false,
+  "events": 86,
+  "events_with_time": 31,
+  "omitted": [
+    "This is a partial extract of recorded tool events from the original problem-specific Codex research thread. It excludes dialogue, private content, unrelated activities, internal state, environment details and other sessions.",
+    "The tool interface provides turn bounds and durations. Individual UTC timestamps are retained only where the command itself emitted them. Times are given to the second. Untimed calls are left untimed. The tool interface may truncate long arguments or results.",
+    "Commands retain selected operation names, public source URLs, filenames and verbatim excerpts matching the pinned mathematical materials. Outputs retain selected matching passages, UTC markers or recorded execution metadata. Repeated passages and unapproved text are omitted. These are excerpts, not runnable commands.",
+    "Web entries retain selected requests only. Search results and third-party full text are omitted. Local sequence numbers and call identifiers pair the retained events."
+  ],
+  "turns": [
+    {
+      "started": "2026-12-31T13:34:00.000Z",
+      "ended": "2026-12-31T13:41:26.000Z",
+      "retained_calls": 21,
+      "first_seq": 1,
+      "last_seq": 31,
+      "incomplete_source_page": false
+    },
+    {
+      "started": "2026-12-31T14:01:16.000Z",
+      "ended": "2026-12-31T14:14:17.000Z",
+      "retained_calls": 32,
+      "first_seq": 32,
+      "last_seq": 86,
+      "incomplete_source_page": false
+    }
+  ],
+  "material_commit": "02554cead8f049924d1bbf55a05b13ccafa3e2e7",
+  "source_kind": "Selected tool records from the original Codex research session via its item history. No dialogue is included.",
+  "time_note": "Turn boundaries are recorded in UTC. A tool output time is a UTC marker printed within that operation. No individual times were imputed from neighbouring operations.",
+  "pinned_work": "https://github.com/gitchw/physics-commons-contributions/tree/02554cead8f049924d1bbf55a05b13ccafa3e2e7/pc5683",
+  "removed": {},
+  "unreadable_lines": 0
+}
