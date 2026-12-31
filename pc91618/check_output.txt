@@ -1,0 +1,8 @@
+rejected inadequate precision - W sign
+rejected short tail - J denominator
+rejected too small a cutoff - tail not covered
+rejected overextended order range - tail not covered
+tail: x >= 512 maximum order 39 pairs 780
+0 < x <= 512 isolated roots 32625 positive endpoints 47255 maximum depth 32
+independent endpoint series count 32625
+PASS (local certificate only)
