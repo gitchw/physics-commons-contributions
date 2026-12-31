@@ -1,0 +1,14 @@
+PASS  all 62 words through order 4 vs direct 16-state chain
+PASS  killed moments 0..3 vs independent 1296-state chain
+m[0] = (0) + (1) p
+m[1] = (-1) + (2) p
+m[2] = (-1/5) + (3/5) p
+m[3] = (12/29) + (-41/145) p
+m[4] = (224003/427025) + (-12454/427025) p
+m[5] = (1512253183/1523198175) + (312159133/507732725) p
+PASS  reversal, total mass, ordinary and shifted Hankel minors through size 3
+PASS  0.441165 < q(1) < 0.441589 by Hermite bounds
+PASS  three dimension-3 root brackets and first weight > 0.54
+PASS  rejected missing time rescaling, endpoint substitution and single-bond law
+PASS  exact scalar inequalities in the one-sided concentration bound
+illustration  alpha=1.270559454  beta=0.559579910
