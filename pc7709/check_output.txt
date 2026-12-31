@@ -1,0 +1,24 @@
+Local diagnostics only. Python 3.13.9 NumPy 2.3.5 SciPy 1.16.3
+exact transverse cases: 288
+rejected: include equality at a=b=1, m<3
+rejected: omit spin at a=b=1, m<3
+p=1 a=1 b=2 mu=1.5  center=3.60353809 N0=1.2939717 T0=0.6832570
+n phase  N      h^3*E    h^3*T    h^2*(T-TF)  shift/f
+  full-grid count agrees, extrapolated max energy difference < 1e-6
+16 0.25    2376  1.527711  0.704144  +0.254119   3.8143
+  full-grid count agrees, extrapolated max energy difference < 1e-6
+16 0.75    2438  1.421126  0.653020  -0.377959   4.0307
+40 0.25   29128  1.500523  0.690870  +0.214427   1.3318
+40 0.75   29578  1.461890  0.671876  -0.324368   1.3416
+80 0.25  214192  1.493479  0.687222  +0.217424   1.0938
+80 0.75  216014  1.474652  0.677937  -0.293462   1.0953
+120 0.25  702036  1.489852  0.685485  +0.181548   1.0557
+120 0.75  706744  1.479068  0.680139  -0.255186   1.0439
+rejected: reverse the sign of the low-energy displacement
+first jump energy divided by w for 1-theta=h (limit 1/2)
+L=  80 ratio=0.555004
+L= 320 ratio=0.516306
+L=1280 ratio=0.504818
+L=5120 ratio=0.501401
+rejected: ignore the crossing when 1-theta=h
+PASS
