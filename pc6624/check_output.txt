@@ -1,0 +1,11 @@
+PC-6624 | auxiliary tests only | no official checking program
+PASS radial means and energy identity, 6 profiles x 3 radii
+NEGATIVE strict scalar bound fails for the single slit, H(1/4)=1/4
+NEGATIVE center zero alone fails, normalized log profile H(1/4)=4/9
+PASS 48 rational triangular products, determinant and both rates
+NEGATIVE dropping the tangent ratio fails, min entry=3/16 < 3/10
+NEGATIVE one fixed saddle passes and another fails, |tr|=7 and 3
+PASS 81 exact multiplier cases including equality and inversion
+PASS closing bounds, Lipschitz <= 3/8, image radius <= 5/8
+NEGATIVE replacing 1/8 by 1 loses the contraction certificate
+PASS finite tests only. No parameter classification or proof verdict.
