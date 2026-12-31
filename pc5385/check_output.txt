@@ -1,0 +1,13 @@
+PASS 64 exact radial checks (RN, signed mass derivative, flux)
+PASS 168 exact junction and square completions, time averaging
+PASS 35 rational tilted connection jumps from metric derivatives
+PASS 81 reversed-order maximizations, D=4..12
+PASS D=4 phi=1.5 c=1 split/B=1.3797342460, 10201 grid pairs
+REJECT ignore large cut mismatch
+REJECT reverse core sign
+REJECT claim strict gap at equality
+REJECT reuse 4D margin in 5D
+REJECT replace T by R cubed
+REJECT omit the 1/p in D=5
+REJECT three identical positive magnitudes on a spatial split
+PASS local formulas only. No saddle, contour or official verdict computed.
