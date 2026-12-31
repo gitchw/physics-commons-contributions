@@ -1,0 +1,11 @@
+PASS  exact polynomial bulk identities and translations, 21 points
+REJECT  wrong first-moment sign, momentum coefficient and frame shift
+PASS  side RMS powers 1/2 -> 0 -> -1/2 -> -1 -> -3/2 -> -2 -> -9/4 and worst flux power -1/4
+REJECT  endpoint harmonic barrier and premature p = -2 moment cutoff
+PASS  synthetic balanced columns can pass all three moment tests
+REJECT  one-sided defect, one transition, and zero area/x-moment with wrong y-moment
+PASS  floating-point Stokes wedge, 8 ray points, plus orientation and arc samples
+REJECT  wrong gravity sign, three other openings and weakening little-oh at critical growth
+PASS  39 samples of a tilted translated sector with positive gravity
+REJECT  missing velocity translation. The sector itself already has a corner.
+PASS  auxiliary checks only. No Euler existence or analytic proof is certified.
