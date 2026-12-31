@@ -1,0 +1,31 @@
+n=5: sine table, S, fstart within 1e-15 of exact values
+n=7: sine table, S, fstart within 1e-15 of exact values
+n=9: sine table, S, fstart within 1e-15 of exact values
+
+Primary: 17 closed intervals, max distance defect 3.439e-014, Y 1.605e-012, Z 0.14479, R 1.7894e-012, gap 1.01e-011
+Secondary: 64 closed intervals, max distance defect 7.517e-012, Y 2.995e-010, Z 0.22303, R 3.7625e-010, gap 1.19e-011
+Switch: b1 0.5071352784, f 1.1759891332, center gap 1e-011, primary slope bound 1.3044
+Endpoint: reflection defect 5.57e-014, horizontal and vertical margins 0.5364929 0.3268117
+Diagnostic only: sampled max force residual 6.231e-011, max COM sum 3.212e-015, min distance 0.631194
+PASS PC-91531 n=5
+
+Primary: 14 closed intervals, max distance defect 4.443e-014, Y 3.67e-012, Z 0.20435, R 4.2594e-012, gap 1.02e-011
+Secondary: 128 closed intervals, max distance defect 8.847e-013, Y 9.584e-011, Z 0.2764, R 1.3127e-010, gap 1.11e-011
+Switch: b1 0.4626780102, f 1.3083346136, center gap 1.02e-011, primary slope bound 1.5628
+Endpoint: reflection defect 9.3e-014, horizontal and vertical margins 0.3088701 0.3169883
+Diagnostic only: sampled max force residual 3.117e-010, max COM sum 6.994e-015, min distance 0.469874
+PASS PC-91531 n=7
+
+Primary: 13 closed intervals, max distance defect 6.086e-014, Y 7.513e-012, Z 0.2552, R 9.1782e-012, gap 1.03e-011
+Secondary: 160 closed intervals, max distance defect 2.056e-012, Y 6.344e-010, Z 0.52385, R 1.3311e-009, gap 1.09e-011
+Switch: b1 0.4415679373, f 1.3843151149, center gap 1e-011, primary slope bound 1.6949
+Endpoint: reflection defect 1.13e-013, horizontal and vertical margins 0.0849870 0.3084832
+Diagnostic only: sampled max force residual 1.302e-009, max COM sum 9.92e-015, min distance 0.397515
+PASS PC-91531 n=9
+
+n=5 fault 1 (exit 1)
+REJECT: inverse distance sign or size
+n=5 fault 2 (exit 1)
+REJECT: inclusion
+n=5 fault 3 (exit 1)
+REJECT: adjacent centers
