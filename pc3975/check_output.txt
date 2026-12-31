@@ -1,0 +1,11 @@
+PASS  exact powers at six p values including p=6/5, ceiling 1/84
+PASS  disk separation, curl polynomial, monotone core and zero circulation
+PASS  252 signed layer gaps and 1920 exact area inequalities
+PASS  polar stress, isotropic Hessian and zero-flux cancellation
+REJECT  critical power falsely included in L^(4/3)
+REJECT  core crosses sign change
+REJECT  nonzero radial flux cancels
+REJECT  first moment alone bounds mass with factor ten
+REJECT  upper rate endpoint admissible
+REJECT  wall exponent positive at gamma=1/s
+PASS  local algebra and negative controls only. Expert review required.
