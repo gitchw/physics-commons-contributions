@@ -1,0 +1,16 @@
+PASS pressure/flux and eliminated levels: 36 rational fixtures
+PASS top projection and recurrence (11): 240 rational fixtures
+PASS dilation, radial barrier and low-radius series inequalities
+PASS signed endpoint and bulk derivative terms
+PASS corrected radial margins, minima 2D 1/68 and 3D 27/224
+PASS scaled interior mass/gradient ratio
+PASS scalar completed square for the index comparison
+REJECT opposite interface normals
+REJECT wrong angular projection
+REJECT wrong dilation commutator
+REJECT positive part used instead of negative part
+REJECT nonpositive margin at cutoff 3/4, gradient 7/10
+REJECT nonpositive margin at cutoff 1, gradient 25/48
+REJECT wrong interior refraction
+REJECT reversed cross term in the index bound
+PASS all checks, including eight negative controls. Expert review required.
