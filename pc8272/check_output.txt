@@ -1,0 +1,10 @@
+PASS  24 deformed analytic trace derivatives, including sign changes
+PASS  512 high-low graph-system tests across both real branches
+REJECT  omitted or reversed half-order correction
+REJECT  division on the whole three-wave set or a b-independent high cutoff
+PASS  16 simple-zero slope samples including b=1/3
+PASS  23488 signed quartets with 72 nontransversal zero-phase cases, all paired
+REJECT  unrestricted four-wave division, including at high frequencies
+PASS  half-plane multiplier on three transverse boxes
+REJECT  reversed interaction sign
+Finite diagnostics only. The PDE estimate requires mathematical review.
