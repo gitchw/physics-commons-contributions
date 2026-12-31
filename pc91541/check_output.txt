@@ -1,0 +1,14 @@
+L=12 negative control: pi-twist positive eigenvalue <= 4/6825 < 1/1000 despite zero-flux gap >= 1/4
+Exact cycle checks L=4..13: kernel, gap inequality and rank jump passed
+Exact 4x4 torus: sign ranks (15,15) -> (16,16), m=2, ground rank 4
+Negative control: twisting only one map breaks the zero product
+Exact 16-state interacting check: forms, full gap, strings, sign passed
+Negative control: ground trace of zero occupation = 1/2, chosen sea = 0
+Complex rephasing: both forms and density detect a wrong transpose
+Exact collar obstruction: coefficient rank 1, augmented rank 2
+Floating geometry checks: periods, lower crossing, both disk signs passed
+PASS: finite illustrations only. No official checker or proof automation.
+L=16   2*pi*disk pump   mass -1: 0.999141   mass -3: 0.000238
+L=24   2*pi*disk pump   mass -1: 0.999965   mass -3: 0.000011
+L=32   2*pi*disk pump   mass -1: 0.999998   mass -3: 0.000001
+PASS: numerical disk control only, outside the theorem.
