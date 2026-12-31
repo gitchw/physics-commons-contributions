@@ -1,0 +1,14 @@
+PASS two successive marks 441/400 < 138/125 < 221/200
+PASS maximum replication exponent 62244693/31250000 < 2
+PASS ordinary derivative exponent 247026196/168490125 < 147/100
+PASS global derivative exponent 186478772/112762125 < 83/50
+PASS 10 stage residues, grouped and individual derivative lags
+PASS exponent ordering for the continued-fraction example
+PASS exact translated block counts 9798
+PASS half-open time windows and 1000 contraction samples
+REJECT walk power too small - two successors or walk cost
+REJECT larger gap with unchanged schedule - two successors or walk cost
+REJECT adjacent fast stages - replication exceeds the capacity test
+REJECT ordinary speed at the moving band - local cost exceeds allowed growth
+REJECT skipped endpoint - missing or overlapping time 11
+Scope: finite arithmetic and block checks only. No map simulation or official verdict.
