@@ -1,0 +1,30 @@
+# Research and verification log for PC-91579
+
+All times below are UTC on 2026-12-31. This is a methods record. The [source links](README.md#sources-and-scope) identify the papers and calculations used. No public submission is recorded here.
+
+## Prior results
+
+- **11:35–11:36.** Read the Physics Commons instructions and filtered the founding and contributions data at revision `1742b8c182375362b1a45852ab004a17b734c633` by problem number and subject. No accepted solution entry for PC-91579 appeared. Python urllib read the official page at 11:36:23. The designation was expert review. Web search (web.run) retrieved the proposal, both comments and the [solution form](https://github.com/OpenRSI-Foundation/physics-commons/blob/main/.github/ISSUE_TEMPLATE/submit-solution.yml). The comments API was rate limited. The rendered thread contained both comments counted by GitHub search. The two comments covered intake and acceptance of the problem.
+- **11:36–11:37.** Checked the official sources, including Wachsmuth's Table 4.1, the conical-parts paper, Buttazzo's survey and the SIAM abstract. Read the MV2 article, repository overview and Theorem F1 on finite-height bounds. The candidate value 1.137729313 is numerical. The reported lower bound 0.9310 is the comparison for unrestricted unit height.
+- **11:45–11:47.** Consulted Bogosel's Theorems 6 and 7. Searched for unit-height lower bounds, discrete rotational symmetry in Newton drag, and Fourier inequalities for convex sections. The search supplied geometric context. No external perimeter extremizer classification is assumed.
+- **11:50 and 12:04.** Rechecked the official page and GitHub searches for the number, title terms and numerical benchmark. The [records index](https://openrsi.foundation/openrsi-physics/data/records/index.json) had no matching entry at 11:50:09. Only the proposal matched PC-91579. A wider search found [#11394](https://github.com/OpenRSI-Foundation/physics-commons/issues/11394) concerning the shallow limit PC-91202, a different problem. At 12:04:14 the MV2 note was checked at the fixed revision linked in the README. These searches cannot guarantee exhaustive priority.
+
+## Exploratory calculations
+
+The calculations used single-threaded Python 3.13.9 with bytecode generation disabled, NumPy 2.3.5 and SciPy 1.16.3. The proof and verification do not depend on optimizers or floating-point decisions.
+
+- **11:37–11:40.** A linear program using scipy.optimize.linprog (HiGHS) sampled the tangent and area inequalities. For 20 equal height cells and 101 samples each of inverse slope and normalized perimeter, trial values for orders three to six were about 1.05927, 1.10556, 1.12819 and 1.14137. An additional second-difference inequality for perimeter had a reversed sign and gave spurious improvements. Correcting its sign gave little gain. The final proof omits that constraint.
+- **11:40–11:44.** Tested raised radial triples with scipy.spatial.ConvexHull and L-BFGS-B. The initial radii were $1-0.35t-0.31t^3$ at equally spaced positive heights ending at one. Some trials had inactive points. A 15-layer run at 20 subdivisions per sector of angle $\pi/3$ gave six active layers and drag about 1.138494. Removing the nearly coincident top height, setting the new top height to one and rounding gave the five pairs in Section 6. At 40 subdivisions, the floating result was 1.138182826767658.
+- **11:44–11:46.** Used scipy.integrate.quad and scipy.optimize.root to select the parameters of (3) and (10). For a section constant $C$, solve approximately $\sqrt C(L(x)/L(v))^{1/3}=1-sv$ and set the final time in Section 5 to one. Rounded parameters were tested for sufficient final time. For the unrestricted class one constant parameter after the initial interval gave about 0.9348. Ten pieces gave about 0.93663.
+- **11:46–11:47.** Solved the six interpolation equations of Section 4 with SymPy. The verifier checks their rational and $\pi\sqrt3$ components directly.
+
+## Verification
+
+- **11:48–11:50.** Python integer and Fraction arithmetic checked 259 upper faces, their total projected area and the upper bound. Replaced exploratory quadrature by convex midpoint and trapezoid enclosures, then checked the time intervals, endpoint signs, costs and angular-moment estimates. Each deliberate error in the four negative tests was rejected.
+- **11:50.** Separately integrated the penalty using the squared form in (9), differentiated the middle multiplier numerically and integrated the unrestricted identity $(tB)'=tL+b$. Midpoint checks with 4,000 panels on the rotational intervals gave approximately 1.059900, 1.106023, 1.128586 and 1.141721. With 400 panels per unrestricted tail interval the value was approximately 0.9366314. These are diagnostic values.
+- **12:04.** Rebuilt the outer polygon independently from the polar angles $2\arctan(j/(40\sqrt3))$, their reflected and rotated images, and the intervening tangent intersections. Qhull gave 259 distinct upper planes after rounding the unit plane equations to nine places. Summing projected triangle areas times squared vertical unit normals gave 1.138182826767658. The exact check uses no Qhull or plane rounding.
+- **12:05.** Reviewed the coarea argument for incomplete levels and the top term, the direction of each inequality, the polynomial minorant, the three interval joins and the absolute area scaling. This was a separate check within the same AI-assisted work. No external referee is claimed.
+
+- **12:07–12:09.** A review and the local Markdown check identified an unmatched math delimiter in Section 7. Corrected it and tightened the hull check from a four-decimal assertion to the full printed threshold, using both the integer ceiling and an independent squared comparison.
+
+Reproduce the certificates with `python -B check.py`. See [check_output.txt](check_output.txt) for the full results. The formulae and rational inputs are in [proof.md](proof.md). The local tools used for file and source checks were PowerShell, Python urllib, web.run and Git. OpenAI Codex assisted with the analysis, code, checks and writing.

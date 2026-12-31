@@ -1,0 +1,15 @@
+PASS elementary constants
+PASS area polynomial at all interpolation nodes
+PASS all profiles > 0.93663096
+PASS C3 > 1.05989507
+PASS C4 > 1.10602160
+PASS C5 > 1.12858550
+PASS third moment integral > 0.0128 for competitive C3 profiles
+PASS C6 or higher > 1.14172068
+PASS small modes > 1.13840215
+PASS negative test - short final interval
+PASS negative test - parameter order
+PASS D3 outer hull - 259 upper faces, exact area coverage
+J(outer) < 1.1381828268
+PASS negative test - nonunit normal
+PASS negative test - incomplete coverage
