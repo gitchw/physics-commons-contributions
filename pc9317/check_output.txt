@@ -1,0 +1,21 @@
+Euler exact hyperbola, both logarithmic tails, zero coupling PASS
+Lagrange exact hyperbola, both logarithmic tails, zero coupling PASS
+one-form coefficient, ordinary and zero differential PASS
+ordered class-size partitions checked 2241
+triangle Betti 1 facets 3 flag count 1
+spatial simplex Betti 2 facets 8 flag count 1
+mixed five Betti 6 facets 25 flag count 1
+coplanar with triples Betti 20 facets 25 flag count 1
+four on a line Betti 6 facets 25 flag count 1
+4D simplex Betti 6 facets 25 flag count 1
+line common kernel dimension 2 Betti 0
+flat and generic directions at large radius PASS
+spatial impulse, radial identity, chart and scaling PASS
+line impulse, radial identity, chart and scaling PASS
+three quadrature -49.480084 triple -49.480084
+three null time shift, transverse signs and order-two energy PASS
+four quadrature -0.061399 triple -0.061399
+four null time shift, transverse signs and order-two energy PASS
+NEGATIVE: coinciding velocities and zero pair impact rejected
+NEGATIVE: exceptional slice and doubled triple coefficient detected
+PASS finite checks only
