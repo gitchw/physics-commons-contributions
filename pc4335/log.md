@@ -1,0 +1,18 @@
+# PC-4335 work log (UTC)
+
+All dates are 2026-12-31. The record covers public sources, methods and reproducible checks. No integration or parameter scan was used.
+
+- 15:36–15:39. Read the project instructions, selected no. 4335 from the founding catalogue and filtered accepted solutions on the problem field at snapshot 38153a27249ce8e70b85b95fdbeb911bac08c906. No match. Retrieved the live [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-004335/) and [form](https://github.com/OpenRSI-Foundation/physics-commons/blob/main/.github/ISSUE_TEMPLATE/submit-solution.yml). Expert review. GitHub searches in OpenRSI-Foundation/physics-commons for "PC-4335", "PC-004335", "Generic scattering into single bodies" and "Kepler binaries" found no issue or separate proposal. A missing result record was not used as evidence of priority.
+- 15:38–15:42. Compared the original conjectures, all-single scattering and the four-body measure theorem. Searched for hyperbolic-elliptic motion, Birkhoff escape density, asymptotic velocities and superhyperbolic motions. Read the public discussion and pinned proof of #6086 including section 4.1. Compared the pinned summaries for #11261, #12819 and #14201. Related results are distinguished in the accompanying text. The public issue HTML and fixed raw files were accessible when the issue API returned 403.
+- 15:42–15:44. Checked the Marchal–Saari dichotomy as restated by Polimeni and Terracini and the finite-dimensional analytic gradient inequality. A velocity partition alone does not certify an ellipse. Positive measure of bounded motions does not certify interior. Direct use of a pointwise tidal work estimate at a fixed binary scale would require integrability of the inverse cube of the triple distance.
+- 15:44–15:45. Formulated a stronger sufficient condition using tidal potential cancellation, a scaled energy estimate and volume bounds in logarithmic time. The threshold 2/7 comes from comparing squared force error to scaled potential. No claim of sharpness.
+- 15:45–15:50. Verified the external theorem scope, including the distinction between bounded finite endpoints and noncollision singularities. Derived the bound for the scaled force, the repeated exponent improvement and the finite-time terminal-volume estimate. Checked that the rate for the volume gain survives the inverse phase scaling. Separated the four-body bounded-return argument from the category claim.
+- 15:51–15:52. Ran the standard-library command below under Python 3.13.9. The algebra tests passed, including the wrong-sign and wrong-time controls. The exact parabolic square rules out deleting the exception. Rechecked the problem page and issue form against the first retrieval. The page and form matched. Searches for both forms of the number and for "Kepler binaries" again returned zero issues, with no incomplete-result flag.
+- 15:52–15:54. Checked the scope of the positive-measure planetary KAM announcement and compared fixed versions of the three-body flux and threshold results and the four-body collision result. A phase-dependent return threshold, a collision orbit and a positive-volume family of invariant tori do not give a permanently bound open triple. Added the corresponding references to the README. Checked the open scattering example with transverse center velocities at both ends.
+- 15:54:59. Replayed the final algebra script and saved the output. No official machine checker exists. The local tests do not verify the analytic proof or establish priority.
+
+~~~text
+python -B -S verify.py
+~~~
+
+The source comparisons use public documents linked in the [README](README.md) and [proof](proof.md). AI-assisted research and drafting used OpenAI Codex. No private session material is included.

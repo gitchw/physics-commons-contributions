@@ -1,0 +1,9 @@
+PASS scaled work, dissipation and virial identities | wrong sign rejected
+PASS dyadic work <= -1/14 at lower edge | zero gain and dipole rejected
+PASS exponent iteration | 14 and 40 steps
+PASS capped rates, radial surplus and binary integrability | missing radial gain rejected
+PASS mass-weighted tidal cancellation | reversed potential sign rejected
+PASS exact square samples in both directions | wrong time law rejected
+NEGATIVE complete parabolic square: both growth tests hold, scattering fails
+NEGATIVE rotating square: bounded triples fail both growth tests
+Local algebra and examples only. No official checker or formal proof.
