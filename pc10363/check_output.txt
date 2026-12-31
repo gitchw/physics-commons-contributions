@@ -1,0 +1,13 @@
+PASS sector flux, energy, smoothing margin and uniform normalization
+REJECT constant width at varying density, same flux
+REJECT doubled Dirichlet cost
+PASS nonuniform circle R=64 E_rad/J=1.005078719 outer/J=1.004610174
+PASS nonuniform circle R=1024 E_rad/J=1.001269680 outer/J=1.001153655
+PASS nonuniform circle R=16384 E_rad/J=1.000317420 outer/J=1.000288483
+PASS mixed Hessian trace for 21 unequal-weight pairs
+REJECT opposite sign in one coordinate
+PASS simultaneous and one-particle derivatives, tolerance 1e-8
+REJECT omission of the velocity derivative in all three tests
+PASS finite weighted variance inequality at beta=1, N=2 through 5
+REJECT extension of the distance argument to beta=3
+DONE selected identities only. The asymptotic proof requires expert review.
