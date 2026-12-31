@@ -1,0 +1,11 @@
+Normalized three-qubit sets    30: 11, 31: 317, smaller: 0
+Expanded fixed-basis sets      30: 720, 31: 24600
+Degree triples per minimum     (10,11,11):6 (10,11,13):24 (10,12,12):12 (10,12,13):48
+Six low points and commuting count 18 checked on every normalized minimum
+Controls                       all 30 deletions fail, two-point enlargement spans
+Seven rows                     6 coordinate choices, all-unit control rejected
+25-point extension             neither sign case extends, relaxed 12-set hits 60 + 60
+Direct incidence test          30 neighbors, 15 points and 35 lines
+Tensor tests                   global phase invariant, nonorthogonal pair separated
+Kernel test                    GHZ signs agree on 248 strings, rank 2, XXXX separates
+PASS: local exact checks for the new lower bound. No official checker.
