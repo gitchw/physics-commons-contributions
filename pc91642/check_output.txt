@@ -1,0 +1,14 @@
+Ellipse normalization: 3 speeds accepted, 3 wrong speeds rejected
+Disk degeneracy: 4 speeds accepted
+Exact subset moments, m=2..11, all mixed k, rows: 165
+Complex variance, m=5, k=3, mean squared norm: 114/5
+Negative control: cyclic adjacent pairs 0 versus all pairs 4/3
+Negative control: affine triple cubes -4/7 versus all triples -48/35
+Strict pole inequalities, 3 <= n <= 60, reduced ratios: 22930
+Centered cube obstruction, n = 6 sum = 243/25
+Centered cube obstruction, n = 4 sum = 64/9
+Centered cube obstruction, n = 8 sum = 96/49
+Centered cube obstruction, n = 8 sum = 8448/1225
+Quartic c = 1 mod 101 (degree, gcd degree) = (12, 0)
+Quartic c = 0 mod 101 (degree, gcd degree) = (12, 4)
+PASS: auxiliary identities and controls only. No official checker.
