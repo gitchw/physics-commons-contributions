@@ -1,0 +1,9 @@
+Constants passed. Rational upper bound for the action series: 1/64
+Triangular strip: 6 vertices, 9 rows, Gram determinant 8019/128
+Deletion inequality: all 512 retained sets passed
+Negative test: 7-center wheel has zero unpadded volume, positive after padding
+Degree-three inequality: 6860 signed lattice cases passed
+Negative test: without the local term, signed force squared 0 becomes 4
+Dyadic window containment and overlap: 6144 slot/depth cases passed
+Square-grid cone words: 18 and 36 distinct hits, respectively
+PASS: auxiliary tests only. The theorem requires mathematical review.
