@@ -1,0 +1,12 @@
+PASS | cutoff joins, support and Cartesian strain identity (13 x 4)
+PASS | planar estimates, transition margin = 1/32
+PASS | two holes with radius 1/1200
+PASS | right seam = -1/2 and band margin = 1/16
+REJECT as expected | false zero winding
+REJECT as expected | mixed formula
+REJECT as expected | inner wall
+REJECT as expected | inner strain
+REJECT as expected | transition strain
+REJECT as expected | radius
+REJECT as expected | hole separation
+PASS | auxiliary algebra and 7 negative controls. No official checker.
