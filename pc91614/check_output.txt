@@ -1,0 +1,6 @@
+PASS 8193 adjacent-mode identities and 8 lacunary sums
+PASS 32 rational angular/derivative checks and 96 collar identities
+PASS interaction sign and nesting for all disjoint six-bit pairs
+PASS scalar denominator and scalar/Dirac order by elementary bounds
+PASS negative controls rejected: cubic only, wrong sum, inverse weight, reversed sign
+Local algebraic checks only. No CFT finite parts or hypotheses are tested.
