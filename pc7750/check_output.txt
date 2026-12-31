@@ -1,0 +1,8 @@
+PASS coupled p-system, both families, 8 fronts, 480 state tests
+PASS physical gradients, box fluxes, reflected signs, Euclidean ball scaling
+PASS wrong ratio rejected by negative density on the upper tail
+PASS 8 packet sizes, 2 times each, exact RH, entropy and variation checks
+PASS degenerate controls, linear contact and identical states give zero
+PASS three-state collision, visible outgoing ray and persistent middle sector
+PASS displaced graphs can miss the centered half-unit ball
+Supplementary tests only. No official checker or formal proof.

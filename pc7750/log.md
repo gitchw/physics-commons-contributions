@@ -1,0 +1,24 @@
+# PC-7750 research and verification log
+
+Times are UTC. The first entries give the times recorded during the source audit.
+This is a methods log for readers.
+
+2026-12-31 15:58:39–15:59:07 UTC — Read join.txt and the synchronized problem bank at revision 38153a27249ce8e70b85b95fdbeb911bac08c906. Used Python with -B, queried the founding collection by no = 7750 and the solutions mapping by problem. Corrected the initial list-style iteration to use mapping entries. No accepted solution attached to this problem.
+
+2026-12-31 15:59:30–15:59:49 UTC — Read the live PC-007750 page, official submit-solution.yml and public records index. Searched the Physics Commons GitHub repository via the issues API for PC-7750, PC-007750 and the title phrase “candidate shock set”. No matching proposal, solution or comment thread appeared. The source-number search also returned an unrelated review of PC-1663. Expert review applies.
+
+2026-12-31 16:00:09–16:01:31 UTC — Retrieved the four arXiv PDFs listed on the page with curl and read text extracted locally with Python -B and PyMuPDF. Checked the measure convention (2502.12840, (1.10)), threshold kernels (Section 3), compactness (proof of Theorem 5.2), 2606.23497v2 Theorem 1.8, 2507.18427 and 2601.03739 Theorem 6.5. Searched for later work on genuinely nonlinear systems, entropy concentration and rectifiability. The prescribed-curve trace result by itself does not supply the covering.
+2026-12-31 16:12:43 UTC — Examined the upper-density issue. A graph supporting a tangent need not pass through the dilation center. The small-rectangle argument uses an ordered pair of threshold fields and two conserved nonnegative combinations to obtain a lower mass bound back to every earlier scale. The proof keeps local finiteness of the common envelope explicit. Tested the sign convention in both time orientations.
+
+2026-12-31 16:14:32 UTC — Checked De Lellis, Otto and Westdickenberg, Sections 4.1–4.2, for the scalar factorization and centering issue. Repeated the public title/body/comment search. Used a locally finite countable weighted sum of individual variations to separate the diffuse-measure question from the covering argument. Reviewed the trace hypotheses for the tangent and the original solution independently.
+
+2026-12-31 16:19:03 UTC — Completed the written derivation through the moving-interval and fourfold dilation steps. Checked that both tail combinations are source-free, the moving-boundary sign in (15) is inward, and the estimate uses the earlier integral only through nonnegativity. Constructed the disjoint shrinking-packet example to test whether a BV assumption is permissible.
+
+2026-12-31 16:20:46 UTC — The first physical-gradient test at 16:20:12 UTC rejected a series implementation. In the auxiliary Goursat computation the z derivative in B Θ_z must advance the row index. Corrected the recurrence and passed both families. Exact interface enumeration at 16:20:35 UTC then exposed a missing 2a from the outer edges in the example variation. Corrected the displayed count and test to 4Na. Neither change affects the covering derivation.
+
+2026-12-31 16:22:34 UTC — Extended the proof to the pointwise condition (18) by using a common differentiation set on the full chart and restricting each limiting Young measure. Rechecked the four arXiv abstract links and the raw GitHub form. The separate optional main-commit metadata request returned HTTP 403. The form itself was retrieved twice with HTTP 200 and matched.
+
+2026-12-31 16:24:16 UTC — Ran python -B verify.py with both coupled characteristic families. All 8 physical fronts and 480 state tests passed, as did the wrong-ratio, linear-contact, zero-jump, three-sector collision, and displaced-graph controls. Enumerated 8 dyadic packet sizes at two times using exact rationals. Repeated the specialist literature search and found no matching small-rectangle covering theorem in the retrieved results.
+
+2026-12-31 16:24:16 UTC — Repeated the two problem-number queries and the title query in GitHub titles, bodies and comments at 16:23:37 UTC. No matches. A source-number search found a separate question on uniform decay for vanishing viscosity solutions (PC-7751, issue 9393). Checked its PROOF.md at 2c50b08aa37f0dde395f6cfc3775217830ff7d10 and both comments via the public issue page after a comments API 403. No decay estimate from that submission is used.
+2026-12-31 16:24:42 UTC — Replayed python -B verify.py and compared the output after normalizing line endings. Verified all 18 equation tags and the five-file inventory. Reviewed local and external links, the exact-rational variation count, graph-time normalization in (9), Goursat signs, the integration-by-parts estimate for strong compactness, and the open and closed ball inequalities in (16). No official computer checker exists for this question.
