@@ -1,0 +1,13 @@
+Kernel and basis norms for n=4..24, inverse through n=24,
+two endpoints and cubic coefficients for 13 shifts passed.
+N=  100  relative norm-squared error 3.740273e-01
+N= 1000  relative norm-squared error 3.276352e-02
+N=10000  relative norm-squared error 3.233437e-03
+Inner modulation, quadratic jet and phase identities passed.
+Rejected forward mutation (kernel scale).
+Rejected inverse mutation (endpoint).
+Rejected leading mutation (leading symbol).
+Rejected inner mutation (inner modulation).
+Rejected jets mutation (jet sign).
+Rejected phase mutation (half winding).
+All finite checks passed. The analytic argument needs review.
