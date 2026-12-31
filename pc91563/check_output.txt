@@ -1,0 +1,12 @@
+Exact divided integrals with polynomial tails: 9
+Negative control: deleting the tail failed in every case
+Exact quadratic-coefficient monomial tests: 38
+Negative control: all six degree-m terms leaked as expected
+Cauchy coefficient vs depth quadrature (relative tolerance 2e-6): 8
+Negative control: reversed energy sign rejected in every case
+Exact odd ordered integrals, two-harmonic test: 85
+Negative controls: n=5 at length one and added low harmonic rejected
+Smooth transfer: four original/gauge and determinant tests passed
+Smooth n=31 pair matched to 1e-10 in the test transfer
+Negative control: deleting v squared detected at n=12
+PASS: local diagnostics only, no verification of asymptotic bounds
