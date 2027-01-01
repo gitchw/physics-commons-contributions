@@ -1,0 +1,34 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-9316",
+  "models": [
+    "gpt-6.3-astra (xhigh)"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "started": "2026-12-31T16:42:28Z",
+  "ended": "2026-12-31T17:04:53Z",
+  "complete": false,
+  "events": 161,
+  "events_with_time": 56,
+  "turns": [
+    {
+      "started": "2026-12-31T16:42:28.000Z",
+      "ended": "2026-12-31T17:04:53.000Z",
+      "status": "completed",
+      "first_seq": 1,
+      "last_seq": 161
+    }
+  ],
+  "material_commit": "1afc74aa30bb56de5d24b9aa28e71676c394a61b",
+  "pinned_work": "https://github.com/gitchw/physics-commons-contributions/tree/1afc74aa30bb56de5d24b9aa28e71676c394a61b/pc9316",
+  "source_kind": "Original problem-specific Codex session accessed via its recorded item history. The public extract is in event order.",
+  "omitted": [
+    "This is a redacted selection. Only research progress messages intended for display, public search terms and source links, command fragments, timed markers, selected outputs and execution metadata are included. User messages, unrelated material, system content, private information, credentials, identifiers and device-specific paths are excluded.",
+    "Tool entries are excerpts. The operation names, filenames and source URLs are selected from their calls. Quoting of strings is decoded. Proof and code excerpts match the pinned files after trimming line edges. Unselected and repeated lines are omitted. Adjacent lines in one excerpt need not have been adjacent in the original. These fragments are not runnable commands.",
+    "Third-party search results and literature text are excluded. Some calls have only an exit code and duration retained. Search calls have no corresponding result in this extract. Local call identifiers pair commands and results.",
+    "Turn boundaries are in UTC. Per-event times are retained only for UTC markers printed by the commands in their outputs. They are displayed to the second. Missing times were not inferred. The item interface can truncate long text."
+  ],
+  "removed": {},
+  "unreadable_lines": 0
+}
