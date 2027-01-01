@@ -1,0 +1,42 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-2856",
+  "models": [
+    "gpt-6.3-astra (xhigh)"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "started": "2026-12-31T16:31:04Z",
+  "ended": "2026-12-31T16:56:45Z",
+  "complete": false,
+  "events": 133,
+  "events_with_time": 43,
+  "turns": [
+    {
+      "started": "2026-12-31T16:31:04.000Z",
+      "ended": null,
+      "status": "interrupted",
+      "first_seq": 1,
+      "last_seq": 42
+    },
+    {
+      "started": "2026-12-31T16:42:12.000Z",
+      "ended": "2026-12-31T16:56:45.000Z",
+      "status": "completed",
+      "first_seq": 43,
+      "last_seq": 133
+    }
+  ],
+  "material_commit": "dadf77be3acc9b242ed2ab2de2542ab13e928d95",
+  "pinned_work": "https://github.com/gitchw/physics-commons-contributions/tree/dadf77be3acc9b242ed2ab2de2542ab13e928d95/pc2856",
+  "source_kind": "Original problem-specific Codex session accessed via its recorded item history. The public extract is in event order.",
+  "omitted": [
+    "This is a redacted selection. Only research progress messages intended for display, public search terms and source links, command fragments, timed markers, selected outputs and execution metadata are included. User messages, unrelated material, system content, private information, credentials, identifiers and device-specific paths are excluded.",
+    "Tool entries are excerpts. The operation names, filenames and source URLs are selected from their calls. Quoting of strings is decoded. Proof and code excerpts match the pinned files after trimming line edges. Unselected and repeated lines are omitted. Adjacent lines in one excerpt need not have been adjacent in the original. These fragments are not runnable commands.",
+    "Third-party search results and literature text are excluded. Some calls have only an exit code and duration retained. Search calls have no corresponding result in this extract. Local call identifiers pair commands and results.",
+    "Turn boundaries are in UTC. Per-event times are retained only for UTC markers printed by the commands in their outputs. They are displayed to the second. Missing times were not inferred. The item interface can truncate long text.",
+    "The original first turn was interrupted. Its end time is unavailable. The next recorded turn continues the same problem."
+  ],
+  "removed": {},
+  "unreadable_lines": 0
+}
